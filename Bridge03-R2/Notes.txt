@@ -1,0 +1,35 @@
+BRIDGE 03    /    R2    /    23 DEC 2026    /    EDUCATIONAL ANALYSIS
+Read with Bridge03-R2.pdf. Twin Pratt bridge, deck and foundation study. Illustrative load cases. No field or professional verification. No construction, compliance or weight rating.
+
+Coordinate system and loads
+West x=0, east x=24 m. Frame A at y=0, B at y=4 m. The upper chord is 3 m above the beam centreline. In the span model, all reactions are forces on the bridge. Positive Z is up. The two separate analytical models share bearing force information only. The website combines their physical outlines schematically. Deck, bearing and footing offsets in the graphic are illustrative. The foundation footprint states no surveyed dimensions.
+
+DEAD consists of steel plus deck, without duplicating the R1 slab line loads. G-X120 adds the truck with its centre at x=12 m. Station suffixes are decimetres, M means west of zero. Rear axle 72 kN at centre minus 1.8 m, front 48 at centre plus 1.8 m. Each axle splits equally between tracks at y=1 and 3 m. G-EDGE_A and G-EDGE_B shift the 12 m truck by -0.5 and +0.5 m in Y. Each 0.40 by 0.50 m contact is integrated against bilinear cell functions. A wheel centred exactly on the end line uses a line footprint there. All 25 vehicle patterns recover their applied weight and both first moments. Treat the 23 centred stops as samples. No continuous envelope, dynamic impact, verified design vehicle or fatigue life.
+
+SIDE10 applies 2.5 kN in +Y at each top corner. BRAKE12 applies 6 kN in +X at AL4 and BL4. TRIAL combines these two with G-X138. Static, unfactored exercise. These do not establish wind or braking requirements.
+
+Read the exports
+Members gives the steel centreline register. Units m, mm² and kg. Joints I to J give orientation. Axial gives kN at I, positive in tension. A near-zero force does not mean a member can be removed. Steel gives the value with maximum magnitude at an output station by section and component across DEAD, 25 truck combinations and TRIAL. Axial and shear in kN, torsion and moment in kN·m. Separate component maxima need not occur together. normal_MPa combines co-located gross stresses. Geometry excludes corner fillets. No section class, connection, shear interaction, buckling resistance or fatigue approval.
+
+Positions and Equilibrium give bearing Rz in kN. West and east sum A and B. Equilibrium also includes SIDE10 and BRAKE12 separately. The *_hand values use total dead weight and moments of on-span axles, calculated independently of SAP reactions. Errors are largest absolute component of the 3D residual at the global origin. The displacement columns AL4z, BL4z, centre and min_mm use signed millimetres, including self-weight. Lowest refers to named nodes. AU3C is the I-end axial force in kN. Bearing-forces lists all six global reactions in kN and kN·m.
+
+Ground includes 27 results at each end. Case S-P-X120 combines footing and stem weight, soil including heel load, and the reversed G-X120 support actions. S-EMPTY includes the dead bridge. The pressure figure shows one colour sample per spring node, with A and B projected onto the centreline. N is compression, H the horizontal resultant, ratio H/N is friction demand only. ex and ey locate the vertical resultant relative to the base centroid. Kern index = 6|ex|/3 + 6|ey|/5. Rigid limits = N/15 times (1 ± index). q values in kPa. Bilateral springs use tributary areas including half-widths at edges. Positive computed contact across these trials does not verify geotechnical resistance. Spring compression omits consolidation. There is no site investigation.
+
+Shell lists signed maximum-magnitude corner results on the 250 mm deck and nominal foundation meshes. Local 1 and 2 run along X and Y on the slab and footing, along Y and Z on the stem. F and V are kN/m. M is kN·m/m. Link rows describe the analytical stem extension only. Mx+ and My+ sum absolute directional bending and absolute twist. Tx and Ty are illustrative tensile force indices per metre, max(0,Fii) + |F12| + (|Mii| + |M12|)/z with z = 0.110 or 0.095 m. They are not code reinforcement requirements. The deck normal force concentration, wheel punching, fatigue, cracking and support zone require a more realistic local model.
+
+Refinement gives all three meshes. Peak columns are absolute. Patch mean in kN·m/m uses the fixed square on B-501. Mesh gives the first two meshes only, changes signed relative to the absolute coarse value. Eigenvalues are sorted by the solver. The first positive factor in the continuous model is mode 17 in this run. R1's simplified independent truss and its viewer have different load paths. Their results cannot be applied to this model.
+
+Quantities are geometry-based before waste. Form areas are scenarios only, subject to actual contact and sequence. Steel tonnes exclude fabrication additions. Concrete includes neither backwalls nor wings. No reinforcement order is implied.
+
+Further work before any engineering use
+Confirm geometry, construction sequence, permanent loads, bridge classification and governing rules. Investigate actual bearings and expansion, cracked shell action, deck connections, deck and wall reinforcement with laps, shear, punching, anchorage, local stress and fatigue. Determine member and connection resistances, second-order response, imperfections and lateral bracing. Define water, scour, drainage, frost, fill, foundation limits, seismic and environmental actions and examine coupled soil interaction. Obtain competent site-specific engineering review.
+
+Reference reading
+CSI Analysis Reference Manual, shell and buckling formulations
+https://docs.csiamerica.com/manuals/sap2000/CSiRefer.pdf
+FHWA Shallow Foundations
+https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf
+FHWA Steel Bridge Design Handbook, fatigue
+https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf
+Ontario bridge standards, applicability to be determined for a real site
+https://www.ontario.ca/laws/regulation/970104

@@ -1,0 +1,11 @@
+sheet,item,count,each,total,unit,basis
+B-101,CH group,1,6782.4,6782.4,kg,32 steel frames in Members.csv at 7850 kg/m3
+B-101,WB group,1,4305.4905,4305.4905,kg,34 steel frames in Members.csv at 7850 kg/m3
+B-101,BR group,1,708.384,708.384,kg,8 steel frames in Members.csv at 7850 kg/m3
+B-101,FB group,1,2989.908,2989.908,kg,9 steel frames in Members.csv at 7850 kg/m3
+B-201,Deck,1,17.28,17.28,m3,24 x 4 x 0.18
+B-401,Footing,2,9,18,m3,3 x 5 x 0.60
+B-401,Stem,2,12,24,m3,1 x 5 x 2.40
+B-201,Deck form allowance,1,106.08,106.08,m2,Full soffit and all edges before steel deductions
+B-401,Footing form allowance,2,9.6,19.2,m2,Four vertical faces if formed
+B-401,Stem form allowance,2,28.8,57.6,m2,Four vertical faces if formed
