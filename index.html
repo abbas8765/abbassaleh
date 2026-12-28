@@ -674,6 +674,17 @@ footer a:hover,.story a:hover,.why a:hover,#raw:hover{text-decoration:underline}
  .controls .links{gap:8px}
  .controls .links a{font-size:12.5px}
 }
+
+.viewer svg#supportMarks{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}
+#supportMarks text{font:600 11px var(--text);fill:#173954;stroke:#f8fafc;stroke-width:3px;paint-order:stroke}
+#legend .baseNote{flex:1 0 100%;max-width:100%;font:13px/1.4 var(--text);text-wrap:pretty}
+#legend:has(.baseNote){padding:8px 14px 12px;gap:5px}
+@media(max-width:600px){#legend .baseNote{font-size:12px}}
+body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
+@media(max-width:510px){
+.shots:has(#steelImage:not([hidden])){gap:0 8px;justify-content:space-between}
+.shots:has(#steelImage:not([hidden])) button{font-size:clamp(12px,3.7vw,15px);padding-top:10px}
+}
 </style></head><body id="top">
 <svg width="0" height="0" aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
@@ -708,7 +719,7 @@ footer a:hover,.story a:hover,.why a:hover,#raw:hover{text-decoration:underline}
 <div class="tabs" role="tablist" aria-label="Projects"><button role="tab" id="tab-1" aria-controls="case" aria-selected="true" data-project="1"><b>01</b><span>Steel platform</span><svg aria-hidden="true" viewBox="0 0 82 54"><path d="M6 18 52 4l23 9-45 15L6 18v22l24 10V28m0 22 45-15V13M6 40l24-22m0 32L6 18m24 10 45 7m0-22L30 50M52 4v22L30 50M17 15l25 9M29 11l24 9M41 8l24 9"/><path d="m6 18 46-14m-22 24 45-15" stroke-width="3"/></svg></button><button role="tab" id="tab-2" aria-controls="case" aria-selected="false" data-project="2"><b>02</b><span>Conveyor gallery</span><svg aria-hidden="true" viewBox="0 0 82 54"><path d="m4 26 61-18 13 5-61 19L4 26v15l13 5 61-18V13M17 32v14l10-17 10 11 10-18 10 12 10-17 11 11M4 41l61-18V8M14 23l13 6m-3-9 13 6m-3-9 13 5m-3-8 13 5m-3-8 13 6"/><path d="m17 32 61-19M4 26 65 8" stroke-width="2.5"/></svg></button><button role="tab" id="tab-3" aria-controls="case" aria-selected="false" data-project="3"><b>03</b><span>Equipment foundation</span><svg aria-hidden="true" viewBox="0 0 82 54"><path d="M4 29 47 16l31 11-43 15L4 29v7l31 13 43-15v-7M35 42v7M20 26l6-2 5 2-6 2zM49 26l6-2 5 2-6 2zM35 34l6-2 5 2-6 2zM25 6v16l-3-4m3 4 3-4m26-13v16l-3-4m3 4 3-4m-17-6v19l-3-4m3 4 3-4"/><path d="m4 29 31 13 43-15" stroke-width="2.5"/></svg></button></div>
 <article id="case" class="stage" role="tabpanel" aria-labelledby="tab-1">
 <div class="bench">
-<div class="viewer visual" data-slot="viewer" role="group" aria-label="Interactive structural model"><div hidden id="beltMode"><button id="assembled">3D conveyor</button><button id="single">Force diagram</button></div><div class="pane"><div class="fig"><span id="code"></span><div class="viewbar" role="group" aria-label="Camera"><button data-camera="iso">3D</button><button id="plan" data-camera="plan">Plan</button><button data-camera="side">Side</button><button id="expand" title="Expand or close view" aria-label="Expand model" aria-pressed="false"><svg><use href="#expandIcon"/></svg></button></div></div><div class="vstyle3"><canvas id="view" tabindex="0" aria-label="Rotate the study with the arrow keys or drag. Zoom with plus or minus. Home resets the view."></canvas><div id="tags"></div></div><div id="legend"></div></div>
+<div class="viewer visual" data-slot="viewer" role="group" aria-label="Interactive structural model"><div hidden id="beltMode"><button id="assembled">3D conveyor</button><button id="single">Force diagram</button></div><div class="pane"><div class="fig"><span id="code"></span><div class="viewbar" role="group" aria-label="Camera"><button data-camera="iso">3D</button><button id="plan" data-camera="plan">Plan</button><button data-camera="side">Side</button><button id="expand" title="Expand or close view" aria-label="Expand model" aria-pressed="false"><svg><use href="#expandIcon"/></svg></button></div></div><div class="vstyle3"><canvas id="view" tabindex="0" aria-label="Rotate the study with the arrow keys or drag. Zoom with plus or minus. Home resets the view."></canvas><svg id="supportMarks" aria-hidden="true"></svg><div id="tags"></div></div><div id="legend"></div></div>
 <div class="tools"><span><svg><use href="#cube"/></svg>Drag to rotate</span><button id="turn" title="Rotate 30 degrees" aria-label="Rotate 30 degrees"><svg><use href="#turnIcon"/></svg></button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="detail">Detail</button><button id="reset" aria-label="Reset view" title="Reset view"><svg><use href="#orbit"/></svg></button></div><div hidden id="beltControls">
  <p id="caseNote">Move the boxes to explore point loads. The hand check uses a separate distributed load of 6.10 kN/m.</p><div class="loadhead"><div id="choices" role="group" aria-label="Select a box"></div><span id="totalLoad"></span></div>
  <div class="runner">
@@ -726,7 +737,7 @@ footer a:hover,.story a:hover,.why a:hover,#raw:hover{text-decoration:underline}
 <div class="role"><span>My part</span><p id="ownerLine"></p></div>
 <section id="evidence" aria-labelledby="question">
 <div class="evidence"><div class="story" data-slot="story"><div id="number"></div><h3 id="question"></h3><div id="story"></div><a class="sourceLink" id="openSheet" target="_blank" rel="noopener">Open drawing</a></div>
-<figure class="plate"><div class="shots" data-slot="image-tabs" role="group" aria-label="Choose a reference image"><button id="firstImage"></button><button id="secondImage"></button><button id="thirdImage" hidden></button></div>
+<figure class="plate"><div class="shots" data-slot="image-tabs" role="group" aria-label="Choose a reference image"><button id="firstImage"></button><button id="secondImage"></button><button id="thirdImage" hidden></button><button id="steelImage" hidden></button></div>
 <a id="pic" target="_blank" rel="noopener"><img id="shot" alt=""><svg id="modelPhoto" xmlns="http://www.w3.org/2000/svg" role="img" hidden><image id="rawScreen" width="1906" height="825"/></svg></a>
 <figcaption><span id="caption"></span><a id="raw" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></div>
 <div class="check"><div id="decision"></div><div class="why"><h3 id="miniTitle"></h3><p id="miniNote"></p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
@@ -744,7 +755,7 @@ footer a:hover,.story a:hover,.why a:hover,#raw:hover{text-decoration:underline}
 <li>I helped coordinate responses to City comments. After calls, I let the owner know what had changed and which decisions needed his input.</li>
 </ul></article>
 <article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured a wall for exterior siding, estimated how much lumber we needed and bought it for the crew. I helped cut and install the framing, tied rebar and compacted gravel.</p></article></div></section>
-<section id="about" class="about wrap"><h2>About me</h2><div><p>On site in Hamilton, I was the one measuring the wall and picking up the lumber. In Vaughan, I was often the one calling a consultant for a drawing or a report.</p><p>Those two jobs changed how I read a drawing. I want to know how the structure carries the load and what the crew needs to put it together.</p><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p></div></section>
+<section id="about" class="about wrap"><h2>About me</h2><div><p>Growing up, I was always curious about how the bridges and buildings around me were put together. That’s what drew me to civil engineering. I love figuring out how a structure goes up just as much as figuring out what holds it up.</p><p>I’m excited to see how much of a building we’ll be able to put together off site. I’d love to work on modular housing, where an entire room can travel down a highway and hang from a crane before it becomes part of someone’s home.</p><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p></div></section>
 <section id="skills" class="skills wrap"><h2>Skills</h2><div><dl class="skill-items">
 <div><dt>Structural analysis</dt><dd><strong>SAP2000 · Autodesk Robot Structural Analysis</strong>Guided SAP2000 gravity analysis and hand checks against Robot member forces</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
@@ -785,6 +796,8 @@ function build(){
  if(idx===0){
   for(let y of [-1.5,1.5]){
    for(let x of [-3,3]){
+    // Presentation geometry only. S-401 checks one footing, separately from the frame.
+    pad(x,y,-.30,1.10,1.10,.30,[165,175,186]);
     prism([x,y,0],[x,y,3],.127,.127,ink);
     angle([x,y,0],[-x,y,3],.0635,web);angle([x,y,0],[x,-y,3],.0635,web)
    }
@@ -793,7 +806,7 @@ function build(){
   }
   for(let i=-2;i<=2;i++)wide([1.5*i,-1.5,3],[1.5*i,1.5,3],.152,.152,.0066,ink);
   if(detail){tag([0,-1.5,3.84],'10 kN','#aa3d15');tag([.94,-1.5,2.77],'F5 · M₃','#00685f');tag([0,-.53,3.03],'F9','#153e5c')}
-  else{tag([0,-1.5,3.88],'10 kN','#ad4316');tag([0,1.5,3.88],'10 kN','#ad4316');tag([-3,-1.5,-.19],'B/1','#183f5b')}
+  else{tag([0,-1.5,3.88],'10 kN','#ad4316');tag([0,1.5,3.88],'10 kN','#ad4316');tag([-3,1.5,0],'B/1','#173954')}
  }else if(isBelt()){beltBuild()}else if(idx===1){
   const u=i=>[i*3-12,0,3],l=i=>[i*3-12,0,0],force=id=>DATA.T[alt].forces[id],color=id=>force(id)>.01?teal:force(id)<-.01?orange:web;
   for(let i=0;i<=8;i++){
@@ -842,15 +855,49 @@ if(gl){
  ['pos','rgb'].forEach((x,i)=>{let a=gl.getAttribLocation(program,x);gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,24,12*i)});
  gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL)
 }
+// Each icon is anchored to the projection of the actual steel base.
+const marks=$('supportMarks'), ns='http://www.w3.org/2000/svg';
+const supports=[[-3,1.5,0],[-3,-1.5,0],[3,1.5,0],[3,-1.5,0]].map((base,i)=>{
+ const g=document.createElementNS(ns,'g');
+ g.innerHTML='<path stroke="#174563" fill="none"/><g stroke="#163954" stroke-width="1.6" stroke-linejoin="round" fill="white"><path d="M0 0 L-6.5 9 H6.5 Z M-9 9 H9 M-7 9 l-3 3 M-2 9 l-3 3 M3 9 l-3 3 M8 9 l-3 3"/><circle r="2.2"/></g><text text-anchor="middle"></text>';
+ marks.append(g);
+ return {base,g,lead:g.children[0],symbol:g.children[1],label:g.children[2]}
+});
+function drawBases(project,w,h,scale){
+ const hide=idx!==0||detail||Math.abs(el)>1.42;
+ marks.style.display=hide?'none':'block';
+ if(hide)return;
+ const coords=supports.map(o=>project(o.base));
+ const gap=(i,j)=>Math.hypot(coords[i][0]-coords[j][0],coords[i][1]-coords[j][1]);
+ const size=Math.min(1.22,Math.max(.82,scale/54));
+ const side=Math.abs(el)<.001&&Math.abs(Math.sin(az))<.001;
+ const note=side?'Front and rear pins are shown in pairs.':'Four pinned steel bases.';
+ const key=$('baseKey');
+ if(key&&key.textContent!==note)key.textContent=note;
+ supports.forEach(({base,g,lead,symbol,label},i)=>{
+  const [x,y]=coords[i];
+  const j=coords.findIndex((_,k)=>i!==k&&gap(i,k)<23*size);
+  const offset=j<0?0:(x===coords[j][0]?Math.sign(i-j):Math.sign(x-coords[j][0]))*12*size;
+  g.setAttribute('transform','translate('+x+' '+y+')');
+  lead.setAttribute('d',offset?'M0 0 H'+offset:'');
+  symbol.setAttribute('transform','translate('+offset+' 0) scale('+size+')');
+  let caption=side?(i===0?'B/1 + A/1':i===2?'B/2 + A/2':''):i===0?'B/1':'';
+  const dy=Math.max(12*size,.30*scale*Math.cos(el)+.55*scale*Math.abs(Math.sin(el))*(Math.abs(Math.cos(az))+Math.abs(Math.sin(az))))+13;
+  if(caption&&x>=(side?29:12)&&x<w-(side?29:12)&&y+dy<h-2){
+   label.setAttribute('y',dy);
+  }else caption='';
+  if(label.textContent!==caption)label.textContent=caption;
+ });
+}
 function draw(){
  const w=can.clientWidth,h=can.clientHeight;if(!w||!h)return;
  ratio=Math.min(2,Math.max(gl?1.6:1,window.devicePixelRatio));let W=Math.round(w*ratio),H=Math.round(h*ratio);
  if(W!==can.width||H!==can.height){can.width=W;can.height=H}
  let r=[Math.cos(az),Math.sin(az),0],u=[-Math.sin(az)*Math.sin(el),Math.cos(az)*Math.sin(el),Math.cos(el)],depth=cross(r,u);
- const ext=idx===0?[3.12,1.63,2.19]:idx===1?(isBelt()?[12.89,1.99,2.30]:[12.22,.22,1.9]):[1.43,1.03,.718]
+ const ext=idx===0?[3.55,2.05,2.22]:idx===1?(isBelt()?[12.89,1.99,2.30]:[12.22,.22,1.9]):[1.43,1.03,.718]
  const span=v=>2*(Math.abs(v[0])*ext[0]+Math.abs(v[1])*ext[1]+Math.abs(v[2])*ext[2])
  const baseScale=Math.min(w/[8.1,isBelt()?25.4:26.8,3.85][idx],h/[6.33,isBelt()?14.25:13.3,2.84][idx])
- let scale=zoom*(detail?baseScale:Math.min(baseScale,(w-26)/span(r),(h-28)/span(u))),a=mul(r,scale*2/w),b=mul(u,scale*2/h),z=mul(depth,-1/42);
+ let scale=zoom*(detail?baseScale:Math.min(baseScale,(w-26)/span(r),(h-(idx===0?44:28))/span(u))),a=mul(r,scale*2/w),b=mul(u,scale*2/h),z=mul(depth,-1/42);
  let mat=[0,1,2].flatMap(i=>[a[i],b[i],z[i],0]).concat([-dot(focus,a),-dot(focus,b),-dot(focus,z),1]);
  let project=v=>{let t=sub(v,focus);return [w/2+scale*dot(t,r),h/2-scale*dot(t,u),dot(t,depth)]};
  if(isBelt()){
@@ -863,8 +910,10 @@ function draw(){
   for(let i=0;i<points.length;i+=36){let p=[0,6,12,30].map(k=>project(points.slice(i+k,i+k+3)));polys.push([(idx===2&&el>=0?(i<concreteEnd?-1000:i<tileEnd?-500:0):0)+p.reduce((s,v)=>s+v[2],0),p,'rgb('+points.slice(i+3,i+6).map(x=>Math.round(255*x)).join()+')'])}
   for(let [dep,p,c] of polys.sort((a,b)=>a[0]-b[0])){ctx.fillStyle=c;ctx.beginPath();for(let [x,y] of p)ctx.lineTo(x,y);ctx.closePath();ctx.fill();if(idx===2&&dep < -200){ctx.strokeStyle=c;ctx.lineWidth=.65;ctx.stroke()}}
  }
+ drawBases(project,w,h,scale);
  let labels=$('tags');let seen=[];
  for(let [pos,s,col] of tags){
+  if(idx===0&&s==='B/1'&&Math.abs(el)<=1.42)continue;
   let [x,y]=project(pos),bw=s.length*3.9+11;
   if(x<bw||x>w-bw||y<15||y>h-15||seen.some(([X,Y,l])=>Math.abs(Y-y)<28&&Math.abs(X-x)<l+bw))continue;
   seen.push([x,y,bw]);let t=labels.children[seen.length-1];if(!t){t=document.createElement('span');labels.appendChild(t)} if(t.textContent!==s)t.textContent=s;t.style.left=(x-bw)+'px';t.style.width=(bw*2)+'px';t.style.textAlign='center';t.style.top=(y-(w<620?11:12))+'px';t.style.color=col;
@@ -1042,13 +1091,14 @@ function beltSetup(){
 
 
 const studies=[
-{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'Switch to the lighter girders. The pair weighs 71.6 kg less, but each girder deflects 3.19 mm more under the same floor and equipment loads.',legend:'<b class="vstyle0">Blue girders</b>　·　Orange arrows show equipment only',labels:['W310×39','W310×33'],axes:['Pair mass','Service sag','Service moment','Factored moment'],pdf:'01-Platform'},
+{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'Switch to the lighter girders. The pair weighs 71.6 kg less, but each girder deflects 3.19 mm more under the same floor and equipment loads.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. Only B/1 has a separate hand check for the 1.10 m square pad. The other pads are illustrative.</span>',labels:['W310×39','W310×33'],axes:['Pair mass','Service sag','Service moment','Factored moment'],pdf:'01-Platform'},
 {kind:'Truss · 24 m span',title:'Conveyor gallery',code:'02 / 24 m · 8 panels',desc:'Move a load along the conveyor and watch the reactions change. Open the force diagram to compare the Pratt and Howe trusses under a uniform load.',legend:'ULS　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · ULS','U3–U4 · ULS','L4 vertical · SLS','Net mass per plane'],pdf:'02-Gallery'},
 {kind:'Concrete · Supplied study',title:'Equipment foundation',code:'03 / Supplied · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area, reducing peak pressure by 20.92 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
 ];
 function setStudy(n,s){
  stopBelt();if(idx!==n)plane=false;idx=n;alt=s;document.body.classList.toggle('conveyor',isBelt());$('stats').setAttribute('aria-live','polite');let d=studies[n],p=DATA.P[s],q=DATA.T[s],f=DATA.F[s?2:0];
  for(let k of ['kind','title','desc','code'])$(k).textContent=d[k];
+ if(n===0)$('view').setAttribute('aria-describedby','legend');else $('view').removeAttribute('aria-describedby');
  $('legend').innerHTML=d.legend;delete $('legend').dataset.tinted;
  document.querySelectorAll('.tabs button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===idx);b.setAttribute('aria-selected',i===idx);b.tabIndex=i===idx?0:-1;$('case').setAttribute('aria-labelledby','tab-'+(idx+1))});
  ['base','trial'].forEach((id,i)=>{$(id).textContent=d.labels[i];$(id).setAttribute('aria-pressed',s===i)});
@@ -1192,9 +1242,13 @@ $('dismissFigure').onclick=()=>$('figureWindow').close()
 $('figureWindow').onclick=e=>{if(e.target===$('figureWindow'))e.target.close()}
 function showReference(n,v){
  const group=media[n].slice()
+ if(n===0&&alt===0){
+  group.push(['Steel only',...group[0].slice(1)])
+  group[0]=['SAP2000','P1-W39-SAP2000-trial-footings.png','SAP2000 view of the steel platform with four pinned bases. The B/1 trial pad is repeated at the other corners for illustration.']
+ }
  if(!n && alt===1)group[0]=['SAP2000','P1-W33-trial-full.png','Supplied W310×33 trial geometry. The drawing and hand check use the original W310×39.']
  const  [name,file,description,windowBox]=group[v], isPhoto=!!windowBox;
- ;['firstImage','secondImage','thirdImage'].forEach((id,j)=>{let b=$(id);b.hidden=!group[j];if(!group[j])return;b.textContent=group[j][0];b.setAttribute('aria-pressed',j===v)})
+ ;['firstImage','secondImage','thirdImage','steelImage'].forEach((id,j)=>{let b=$(id);b.hidden=!group[j];if(!group[j])return;b.textContent=group[j][0];b.setAttribute('aria-pressed',j===v)})
  $('pic').href=$('raw').href=file;$('raw').textContent=isPhoto?'Full screenshot ↗':'Enlarge ↗'
  $('caption').textContent=description
  $('shot').hidden=isPhoto;$('modelPhoto').toggleAttribute('hidden',!isPhoto)
@@ -1216,7 +1270,7 @@ function showNotes(n){
  const detailPage=[3,2,3][n]
  $('openDetail').href=studies[n].pdf+'.pdf#page='+detailPage
  $('openDetail').textContent=['Footing check','Truss comparison','Schedule'][n]+' · page '+detailPage+' ↗'
- $('firstImage').onclick=()=>showReference(n,0);$('secondImage').onclick=()=>showReference(n,1);$('thirdImage').onclick=()=>showReference(n,2);showReference(n,0)
+ $('firstImage').onclick=()=>showReference(n,0);$('secondImage').onclick=()=>showReference(n,1);$('thirdImage').onclick=()=>showReference(n,2);$('steelImage').onclick=()=>showReference(n,3);showReference(n,0)
 }
 function credit(n){
  $('ownerLine').textContent=[
