@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-XQorEkh7fF+IPMh16B4I/Y6QBmlOoxMEakYm58bhlcM='; script-src 'sha256-ova4UR+UO3b7a230RBpp0M0VxFeyWbQ7if631vOcpuU='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-ROf+YpcZ7Cpt7useKvy1ULCoX3bJ541QHYbxBL7Sinw='; script-src 'sha256-ZC2fyiozkwfPTAu7zojVEkgSgm/5jq/jSbALPVk99nQ='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
@@ -30,7 +30,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-XQorEkh7fF+IPMh16B4I/Y6QBmlOoxMEakYm58bhlcM='; script-src 'sha256-ova4UR+UO3b7a230RBpp0M0VxFeyWbQ7if631vOcpuU='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-ROf+YpcZ7Cpt7useKvy1ULCoX3bJ541QHYbxBL7Sinw='; script-src 'sha256-ZC2fyiozkwfPTAu7zojVEkgSgm/5jq/jSbALPVk99nQ='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
@@ -55,7 +55,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-dKv6SObSi2Y7SKmHCElCsFTxntud2FLUJQkr5o7dNZ4='; script-src 'sha256-P0F6ELTnvPGLRl4UsuC9DEIz9bKBjLDnB+g3eOIHfXA='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-ROf+YpcZ7Cpt7useKvy1ULCoX3bJ541QHYbxBL7Sinw='; script-src 'sha256-ZC2fyiozkwfPTAu7zojVEkgSgm/5jq/jSbALPVk99nQ='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
