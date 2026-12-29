@@ -740,7 +740,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <figure class="plate"><div class="shots" data-slot="image-tabs" role="group" aria-label="Choose a reference image"><button id="firstImage"></button><button id="secondImage"></button><button id="thirdImage" hidden></button><button id="steelImage" hidden></button></div>
 <a id="pic" target="_blank" rel="noopener"><img id="shot" alt=""><svg id="modelPhoto" xmlns="http://www.w3.org/2000/svg" role="img" hidden><image id="rawScreen" width="1906" height="825"/></svg></a>
 <figcaption><span id="caption"></span><a id="raw" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></div>
-<div class="check"><div id="decision"></div><div class="why"><h3 id="miniTitle"></h3><p id="miniNote"></p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
+<div class="check"><div id="decision"></div><div class="why"><small id="padCase" hidden>W310×39 · SLS-GRAVITY</small><h3 id="miniTitle"></h3><p id="miniNote"></p><p id="padScope" hidden>With no site soil data, 40 kPa is an illustrative target for gross bearing pressure. This check covers one support and one service case. Concrete strength and settlement remain unchecked.</p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
 <div class="worknav"><button id="backStudy">↑ Back to model</button></div>
 <button class="next" id="nextStudy" data-next><span id="nextLabel">Next project</span><strong id="nextName" data-slot="next"></strong></button>
 </section></article></section>
@@ -1111,7 +1111,7 @@ function setStudy(n,s){
 function setExtra(n,s){
  let box=$('decision');
  box.innerHTML=[
- '<label>Trial pad · grid B/1 <select id="vary"><option value="1">1.00 m square</option><option value="1.10" selected>1.10 m square</option></select></label>',
+ '<label>Square pad · W310×39 <select id="vary"><option value="1">1.00 m square</option><option value="1.10" selected>1.10 m square</option></select></label>',
  '<label>Member · ULS 6.10 kN/m <select id="vary">'+Object.keys(DATA.T[s].forces).map(k=>'<option '+(k==='U3C'?'selected':'')+' value="'+k+'">'+(k.endsWith('C')?k.slice(0,2)+'–'+k[0]+(+k[1]+1):k)+'</option>').join('')+'</select></label>',
  '<label for="vary">Simulated drawing delay <span id="days"></span></label><input id="vary" type="range" min="0" max="5" step="1" value="3">'
  ][n]+'<output id="response" for="vary" aria-live="polite"></output><div id="plot"></div><small id="basis"></small>';
@@ -1119,7 +1119,7 @@ function setExtra(n,s){
   let k=$('vary').value,val=+k,ans='',note='';
   if(!n){let avg=32.143/(val*val)+7.2,step=6*.30*(2.479+1.245)/val**3;
    ans='Contact pressure '+(avg-step).toFixed(2)+' to '+(avg+step).toFixed(2)+' kPa';
-   note='W310×39 baseline only. The 300 mm pad carries 32.143 kN plus its weight. The assumed 40 kPa target is illustrative.'}
+   note='The hand check uses SAP2000 reactions at joint 5. The vertical load is 32.143 kN before adding the pad’s own weight. Both options assume a 300 mm thickness to isolate the effect of width.'}
   else if(n===1){let z=DATA.T[s].forces[k],loc=k.endsWith('C')?'Chord':k[0]==='V'?'Vertical at station '+k[1]:'Diagonal in panel '+(Number(k[1])+1);
    ans=(s?'Howe':'Pratt')+' · '+loc+' · '+(Math.abs(z)<.005?'0.00 kN':(z>0?'+':'−')+Math.abs(z).toFixed(2)+' kN '+(z>0?'tension':'compression'));
    note='SAP2000 force from the selected layout. Stations 0–8 run left to right in the elevation. Panels start at 1.'}
@@ -1142,7 +1142,7 @@ function plot(n,s,k){
    art+=txt(0,y+5,width.toFixed(2)+' m','start',c)+bar(62,y-4,224,8,'#dee6f0')+bar(62,y-4,224*q/50,8,on?blue:'#93a7c5')+txt(358,y+5,q.toFixed(2)+' kPa','end',c)
   }
   let x=62+224*40/50
-  art+=line(x,2,x,56,navy,1.4)+txt(x,72,'40 kPa target','middle')
+  art+=line(x,2,x,56,navy,1.4)+txt(x,72,'40 kPa trial target','middle')
  }else if(n===1){
   height=84;let active='',label=''
   function member(x,y,a,b,id){
@@ -1212,7 +1212,7 @@ const pageNotes=[
  'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. The three interior joists each transfer about 12.25 kN to it, with another 10 kN from the equipment at midspan.',
  'Including the beam’s own weight, I got 53.47 kN·m at midspan. My guided SAP2000 analysis gave the same moment to two decimal places.',
  'Before changing the section, I’d check the steel grade and how the ends are restrained. The drawing says 350W and the later check uses 345WM.'],
- 'Trial footing at B/1','The column transfers load to a square pad. The smaller pad averages under 40 kPa, but one corner exceeds it. Change the width to compare the peaks.','S-102 · page 2',2],
+ 'Trial footing at B/1','The 1.00 m square pad averaged 39.34 kPa but reached 46.05 kPa at one corner. Widening it to 1.10 m reduced the peak to 38.80 kPa and added 0.063 m³ of concrete per pad.','S-102 · page 2',2],
  ['S-301   /   Pratt truss','Force in the top chord',[
  'I checked seven members by hand. For U3–U4, I took moments about joint L4 and divided by the 3 m truss depth.',
  'I got −146.40 kN. Robot showed +146.40 kN. Both mean compression because the export and my calculation use opposite signs.',
@@ -1265,7 +1265,7 @@ function showNotes(n){
  $('story').replaceChildren(...paras.map(str=>{let p=document.createElement('p');p.textContent=str;return p}))
  $('nextName').textContent=['Conveyor gallery →','Equipment foundation →','Experience →'][n]
  $('nextLabel').textContent=n===2?'Continue to':'Next project'
- $('miniTitle').textContent=heading;$('miniNote').textContent=hint
+ $('miniTitle').textContent=heading;$('miniNote').textContent=hint;$('padCase').hidden=$('padScope').hidden=n!==0
  $('openSheet').href=studies[n].pdf+'.pdf#page='+pg;$('openSheet').textContent='View '+sheet+' ↗'
  const detailPage=[3,2,3][n]
  $('openDetail').href=studies[n].pdf+'.pdf#page='+detailPage
