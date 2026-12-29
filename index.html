@@ -746,22 +746,22 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 </section></article></section>
 <section class="files wrap" id="drawings">
 <h2>Drawings &amp; calculations</h2>
-<div><div class="rows"><a href="01-Platform.pdf" target="_blank" rel="noopener"><strong>Steel maintenance platform</strong><span>PDF · 5 pages ↗</span></a><a href="02-Gallery.pdf" target="_blank" rel="noopener"><strong>Conveyor gallery</strong><span>PDF · 3 pages ↗</span></a><a href="03-Equipment.pdf" target="_blank" rel="noopener"><strong>Equipment foundation</strong><span>PDF · 3 pages ↗</span></a><a href="Study-Checks.xlsx" download><strong>Calculation workbook</strong><span>XLSX ↓</span></a></div>
+<div><div class="rows"><a href="01-Platform.pdf" target="_blank" rel="noopener"><strong>Steel maintenance platform</strong><span>PDF · 5 pages ↗</span></a><a href="02-Gallery.pdf" target="_blank" rel="noopener"><strong>24 m conveyor gallery truss</strong><span>PDF · 3 pages ↗</span></a><a href="03-Equipment.pdf" target="_blank" rel="noopener"><strong>Concrete equipment foundation</strong><span>PDF · 3 pages ↗</span></a><a href="Study-Checks.xlsx" download><strong>Calculation workbook</strong><span>XLSX ↓</span></a></div>
 <p class="legal">Educational studies only. The drawings are unsuitable for construction.</p></div>
 </section>
 <section id="experience" class="jobs wrap"><h2>Experience</h2><div><article><h3>Project Coordinator</h3><p class="meta">Bay &amp; York Development Group <span>Jun – Sep 2026</span></p><ul>
 <li>I represented the developer on calls with structural, civil, geotechnical and environmental consultants for a mixed-use project in Vaughan.</li>
 <li>I set up meetings and followed up on drawings, environmental reports and soil test results using my notes and email threads.</li>
-<li>I helped coordinate responses to City comments. After calls, I let the owner know what had changed and which decisions needed his input.</li>
+<li>I coordinated responses to City comments. After calls, I let the owner know what had changed and which decisions needed his input.</li>
 </ul></article>
-<article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured a wall for exterior siding, estimated how much lumber we needed and bought it for the crew. I helped cut and install the framing, tied rebar and compacted gravel.</p></article></div></section>
-<section id="about" class="about wrap"><h2>About me</h2><div><p>Growing up, I was always curious about how the bridges and buildings around me were put together. That’s what drew me to civil engineering. I love figuring out how a structure goes up just as much as figuring out what holds it up.</p><p>I’m excited to see how much of a building we’ll be able to put together off site. I’d love to work on modular housing, where an entire room can travel down a highway and hang from a crane before it becomes part of someone’s home.</p><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p></div></section>
+<article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured an exterior wall, estimated quantities for two types of framing lumber and brought the lumber and tools to site. I cut and nailed the framing for the siding, tied rebar before a pour, spread gravel with a Bobcat and compacted the base.</p></article></div></section>
+<section id="about" class="about wrap"><h2>About me</h2><div><p>Growing up, I was always curious about how the bridges and buildings around me were put together. That’s what drew me to civil engineering. I love figuring out how a structure goes up just as much as figuring out what holds it up.</p><p>I’m excited to see how much of a building we’ll be able to put together off site. I’d love to work on modular housing, where an entire room can travel down a highway and hang from a crane before it becomes part of someone’s home.</p><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p><p class="muted">Coursework includes Strength of Materials II (CVL 420), Materials Science and Surveying.</p></div></section>
 <section id="skills" class="skills wrap"><h2>Skills</h2><div><dl class="skill-items">
-<div><dt>Structural analysis</dt><dd><strong>SAP2000 · Autodesk Robot Structural Analysis</strong>Guided SAP2000 gravity analysis and hand checks against Robot member forces</dd></div>
+<div><dt>Structural analysis</dt><dd><strong>SAP2000 · Autodesk Robot Structural Analysis</strong>Steel frames and trusses</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
 <div><dt>Calculations &amp; quantities</dt><dd><strong>Mathcad Prime · Microsoft Excel</strong>Mathcad girder checks and Excel steel quantity takeoffs</dd></div>
 <div><dt>Project coordination</dt><dd>Consultant follow-up, drawing revisions, meeting notes and outstanding decisions</dd></div>
-</dl><p class="more"><strong>Safety training</strong> &nbsp; Working at Heights · WHMIS for Workers · Worker Health and Safety Awareness in 4 Steps</p></div></section>
+</dl><p class="more"><strong>Certifications and training</strong>Ontario Class G driver’s licence<br>Working at Heights · WHMIS for Workers · Worker Health and Safety Awareness in 4 Steps</p></div></section>
 </main>
 <footer id="contact"><h2>Get in touch</h2><a class="email" href="mailto:abbas.k.saleh@gmail.com">abbas.k.saleh@gmail.com</a><p>Mississauga, Ontario <a href="https://www.linkedin.com/in/abbas-saleh-0a9540368/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#top">Back to top ↑</a></p></footer>
 <dialog id="figureWindow" aria-labelledby="largeCaption"><button type="button" id="dismissFigure" autofocus>Close ×</button><img id="largeFigure" alt=""><p id="largeCaption"></p></dialog>
@@ -1092,8 +1092,8 @@ function beltSetup(){
 
 const studies=[
 {kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'Switch to the lighter girders. The pair weighs 71.6 kg less, but each girder deflects 3.19 mm more under the same floor and equipment loads.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. Only B/1 has a separate hand check for the 1.10 m square pad. The other pads are illustrative.</span>',labels:['W310×39','W310×33'],axes:['Pair mass','Service sag','Service moment','Factored moment'],pdf:'01-Platform'},
-{kind:'Truss · 24 m span',title:'Conveyor gallery',code:'02 / 24 m · 8 panels',desc:'Move a load along the conveyor and watch the reactions change. Open the force diagram to compare the Pratt and Howe trusses under a uniform load.',legend:'ULS　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · ULS','U3–U4 · ULS','L4 vertical · SLS','Net mass per plane'],pdf:'02-Gallery'},
-{kind:'Concrete · Supplied study',title:'Equipment foundation',code:'03 / Supplied · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area, reducing peak pressure by 20.92 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
+{kind:'Truss · 24 m span',title:'24 m conveyor gallery truss',code:'02 / 24 m · 8 panels',desc:'Move a load along the conveyor and watch the reactions change. Open the force diagram to compare the Pratt and Howe trusses under a uniform load.',legend:'ULS　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · ULS','U3–U4 · ULS','L4 vertical · SLS','Net mass per plane'],pdf:'02-Gallery'},
+{kind:'Concrete · Mat foundations',title:'Concrete equipment foundation',code:'03 / 400 mm mat · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area, reducing peak pressure by 20.92 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
 ];
 function setStudy(n,s){
  stopBelt();if(idx!==n)plane=false;idx=n;alt=s;document.body.classList.toggle('conveyor',isBelt());$('stats').setAttribute('aria-live','polite');let d=studies[n],p=DATA.P[s],q=DATA.T[s],f=DATA.F[s?2:0];
@@ -1124,7 +1124,7 @@ function setExtra(n,s){
    ans=(s?'Howe':'Pratt')+' · '+loc+' · '+(Math.abs(z)<.005?'0.00 kN':(z>0?'+':'−')+Math.abs(z).toFixed(2)+' kN '+(z>0?'tension':'compression'));
    note='SAP2000 force from the selected layout. Stations 0–8 run left to right in the elevation. Panels start at 1.'}
   else{let due=3+val,start=Math.max(4,due);$('days').textContent=val+' workday'+(val===1?'':'s');ans='Inspection on day '+(start+5)+(start===4?' · On schedule':' · '+(start-4)+' workday'+(start===5?'':'s')+' late');
-   note='Supplied schedule simulation. Preparation ends on day 4. The template drawing arrives on day '+due+'. Count five more workdays after both the drawing and site preparation are ready.'}
+   note='Simulated schedule. Preparation ends on day 4. The template drawing arrives on day '+due+'. Count five more workdays after both the drawing and site preparation are ready.'}
   $('response').textContent=ans;$('basis').textContent=note;plot(n,s,k)
  }
  $('vary').oninput=update;update()
@@ -1210,24 +1210,24 @@ $('turn').onclick=()=>{az+=Math.PI/6;cameraMode('');draw()}
 const pageNotes=[
  ['S-102   /   Original W310×39','The 6 m girder',[
  'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. The three interior joists each transfer about 12.25 kN to it, with another 10 kN from the equipment at midspan.',
- 'Including the beam’s own weight, I got 53.47 kN·m at midspan. My guided SAP2000 analysis gave the same moment to two decimal places.',
- 'Before changing the section, I’d check the steel grade and how the ends are restrained. The drawing says 350W and the later check uses 345WM.'],
+ 'Including the beam’s own weight, I got 53.47 kN·m at midspan. The SAP2000 result matched my hand calculation to two decimal places.',
+ 'A separate R3 check for gravity and guard loads gave a CSA S16 ratio of 0.987 for 345WM steel, a 6 m unbraced length and assumed end twist restraint. S-201 lists 350W. The grade and restraint still need verification.'],
  'Trial footing at B/1','The 1.00 m square pad averaged 39.34 kPa but reached 46.05 kPa at one corner. Widening it to 1.10 m reduced the peak to 38.80 kPa and added 0.063 m³ of concrete per pad.','S-102 · page 2',2],
  ['S-301   /   Pratt truss','Force in the top chord',[
  'I checked seven members by hand. For U3–U4, I took moments about joint L4 and divided by the 3 m truss depth.',
  'I got −146.40 kN. Robot showed +146.40 kN. Both mean compression because the export and my calculation use opposite signs.',
  'This check uses 6.10 kN/m along the truss. The moving boxes above are a separate example.'],
- 'Member forces','Choose a member to see its force in the selected layout. Positive means tension. Negative means compression. The supplied comparison leaves out member self-weight.','S-301 · page 3',3],
- ['E-101   /   Supplied study','Concrete and formwork',[
+ 'Member forces','Choose a member to see its force in the selected layout. Positive means tension. Negative means compression. This comparison leaves out member self-weight.','S-301 · page 3',3],
+ ['E-101   /   Mat comparison','Concrete and formwork',[
  'Both mats are 400 mm thick. I compared the concrete volumes before waste. The larger one takes 2.240 m³ instead of 1.536 m³, an increase of 0.704 m³.',
  'The four sides need another 0.64 m² of formwork. They follow the perimeter, so the percentage change is different.',
  'The model uses assumed ground conditions. The map shows cell averages. The results above give peak pressures.'],
- 'Waiting for the anchor drawing','In this guided exercise I’d check the supplier’s lead time but hold the order until the drawing is approved. Try a one-day delay first. Site preparation still takes through day 4.','E-101 · page 1',1]
+ 'Waiting for the anchor drawing','In this simulation, I’d check the supplier’s lead time and wait for drawing approval before ordering. Try a one-day delay first. Site preparation still takes through day 4.','E-101 · page 1',1]
 ];
 const media=[
  [['SAP2000','P1-W39-Gravity03-full.png','Original W310×39 platform in SAP2000. The three interior joists span between the two long girders.'],['S-101','framing-plan.png','Original W310×39 framing plan. B1 marks both 6 m girders. Dimensions are in millimetres.'],['Hand check','girder.svg','Original W310×39. The midspan moment is 53.47 kN·m under the service loads.']],
- [['Robot','robot-forces.png','Pratt truss under 6.10 kN/m. The highlighted 146.40 kN is compression in this Robot export.'],['SAP2000','P2-elevation.jpg','Pratt elevation in SAP2000. Supplied model, eight 3 m panels.','572 320 1165 302'],['Diagonals','trusses.svg','Under gravity, the first diagonal changes from tension in the Pratt to compression in the Howe.']],
- [['SAP2000','E3-plate.jpg','Supplied SAP2000 model of the 2.80 m × 2.00 m mat with a 100 mm grid.','433 236 703 496'],['Plan & section','mat.svg','Larger mat with four equipment loads. The section shows the two front loads.']]
+ [['Robot','robot-forces.png','Pratt truss under 6.10 kN/m. The highlighted 146.40 kN is compression in this Robot export.'],['SAP2000','P2-elevation.jpg','Pratt reference model in SAP2000 with eight 3 m panels.','572 320 1165 302'],['Diagonals','trusses.svg','Under gravity, the first diagonal changes from tension in the Pratt to compression in the Howe.']],
+ [['SAP2000','E3-plate.jpg','SAP2000 reference model of the 2.80 m × 2.00 m mat with a 100 mm grid.','433 236 703 496'],['Plan & section','mat.svg','Larger mat with four equipment loads. The section shows the two front loads.']]
 ];
 function enlargeFigure(event){
  const d=$('figureWindow')
@@ -1246,7 +1246,7 @@ function showReference(n,v){
   group.push(['Steel only',...group[0].slice(1)])
   group[0]=['SAP2000','P1-W39-SAP2000-trial-footings.png','SAP2000 view of the steel platform with four pinned bases. The B/1 trial pad is repeated at the other corners for illustration.']
  }
- if(!n && alt===1)group[0]=['SAP2000','P1-W33-trial-full.png','Supplied W310×33 trial geometry. The drawing and hand check use the original W310×39.']
+ if(!n && alt===1)group[0]=['SAP2000','P1-W33-trial-full.png','W310×33 trial section in SAP2000. The drawing and hand check use the original W310×39.']
  const  [name,file,description,windowBox]=group[v], isPhoto=!!windowBox;
  ;['firstImage','secondImage','thirdImage','steelImage'].forEach((id,j)=>{let b=$(id);b.hidden=!group[j];if(!group[j])return;b.textContent=group[j][0];b.setAttribute('aria-pressed',j===v)})
  $('pic').href=$('raw').href=file;$('raw').textContent=isPhoto?'Full screenshot ↗':'Enlarge ↗'
@@ -1274,11 +1274,11 @@ function showNotes(n){
 }
 function credit(n){
  $('ownerLine').textContent=[
- 'I modelled the frame in Revit, revised the drawings and checked one girder by hand. I ran the SAP2000 gravity analysis with guidance and compared it with a supplied lighter section.',
- 'I drew the truss in AutoCAD and checked seven members against Robot. My takeoff covers 33 members on one side. The moving boxes and Howe comparison are supplied examples.',
- 'I compared the concrete volumes for two mat sizes in a supplied study. In a separate scheduling exercise, I worked through when a late anchor drawing would delay purchasing.'
+ 'I modelled the frame in Revit, revised S-101 and S-201 and checked a girder by hand against SAP2000. After I corrected the brace sections, the steel mass from Revit differed from my Excel takeoff by 29.5 kg (2.3%) across 19 members.',
+ 'I drew the Pratt truss in AutoCAD and checked seven member forces against Robot. My Excel takeoff came to 1,317.3 kg for 33 members in one truss, before the 10% connection allowance. The moving load and Howe comparison are separate examples.',
+ 'I compared two mat layouts and calculated the extra concrete before waste. In a schedule simulation, a three-day drawing delay used one day of float and moved inspection from day 9 to day 11.'
  ][n]
- $('panelLabel').textContent=['Selected section · '+studies[0].labels[alt],isBelt()?'Supplied payload example':'Supplied comparison · distributed load','Supplied mat example · selected size'][n]
+ $('panelLabel').textContent=['Selected section · '+studies[0].labels[alt],isBelt()?'Moving load simulation':'Pratt and Howe · uniform load','Selected mat size'][n]
  $('plan').disabled=n===1&&plane
  $('plan').title=n===1&&plane?'Switch to 3D conveyor for plan view':'View from above'
 }
