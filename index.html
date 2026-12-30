@@ -794,7 +794,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <div>
 <p class="rwLabel">SAP2000 &nbsp; / &nbsp; Personal project</p>
 <h2>Cantilever retaining wall</h2>
-<p>What caught my attention was how much the height of a load matters. In this worked example, both pressures push a one-metre strip of wall with 12 kN. Moving that push up just 40 cm increases the bending moment at the base by 50%.</p>
+<p>What caught my attention was how much the height of a load matters. In my wall study, both assumed pressure profiles push a one-metre strip of wall with 12 kN. Moving that push up just 40 cm increases the bending moment at the base by 50%.</p>
 <table aria-label="Applied moments for the one metre fixed-base strip">
 <thead><tr><th>Pressure</th><th>Force</th><th>Height</th><th>Moment</th></tr></thead>
 <tbody><tr><td>Triangular</td><td>12 kN</td><td>0.80 m</td><td>9.60 kN·m</td></tr>
@@ -806,7 +806,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <div><h3>How far does the top move?</h3><p>I read the numbers on each SAP2000 plot because the colours use different scales. In the 3 m shell model, the top moves 3.654 mm under triangular pressure and 5.310 mm under uniform pressure. Both plots exclude gravity.</p></div>
 <div><h3>Where does the pressure peak?</h3><p>With gravity included, I can see the peak shift from the heel (41.00 kPa) to the toe (43.30 kPa) as the load moves up. The stem and footing contain 3.06 m³ of concrete before waste.</p></div>
 </div>
-<div class="rwFoot"><p>I use this model to study load effects. The loads and soil springs are hypothetical. Site conditions, sliding, capacity and reinforcement design are outside the scope.</p><a href="#experience">Experience ↓</a></div>
+<div class="rwFoot"><p>I use this model to study load effects. I assumed the dimensions, 18 kN/m³ backfill, 24 kN/m³ concrete and a soil spring modulus of 25,000 kN/m³. The two lateral pressures are hypothetical. Site conditions, sliding, capacity and reinforcement design are outside the scope.</p><a href="#experience">Experience ↓</a></div>
 </article></section>
 <section class="files wrap" id="drawings">
 <h2>Drawings &amp; calculations</h2>
@@ -1159,7 +1159,7 @@ function beltSetup(){
 
 
 const studies=[
-{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'I followed the loads from three joists to one W310×39 girder. My hand calculation and SAP2000 both give 53.47 kN·m at midspan under service loads.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. Only B/1 has a separate hand check for the 1.10 m square pad. The other pads are illustrative.</span>',labels:['W310×39'],axes:['Pair mass','Service sag','Service moment','End reaction'],pdf:'01-Platform'},
+{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'I followed the loads from three joists to one W310×39 girder. Static equilibrium and SAP2000 both give 53.47 kN·m at midspan under service loads.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. Only B/1 has a separate hand check for the 1.10 m square pad. The other pads are illustrative.</span>',labels:['W310×39'],axes:['Pair mass','Service sag','Service moment','End reaction'],pdf:'01-Platform'},
 {kind:'Truss · 24 m span',title:'24 m conveyor gallery truss',code:'02 / 24 m · 8 panels',desc:'Move a load along the conveyor and watch the reactions change. Open the force diagram to compare the Pratt and Howe trusses under a uniform load.',legend:'ULS　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · ULS','U3–U4 · ULS','L4 vertical · SLS','Net mass per plane'],pdf:'02-Gallery'},
 {kind:'Concrete · Mat foundations',title:'Concrete equipment foundation',code:'03 / 400 mm mat · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area, reducing peak pressure by 20.92 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
 ];
@@ -1189,7 +1189,7 @@ function setExtra(n,s){
   let k=$('vary').value,val=+k,ans='',note='';
   if(!n){let avg=32.143/(val*val)+7.2,step=6*.30*(2.479+1.245)/val**3;
    ans='Contact pressure '+(avg-step).toFixed(2)+' to '+(avg+step).toFixed(2)+' kPa';
-   note='The hand check uses SAP2000 reactions at joint 5. The vertical load is 32.143 kN before adding the pad’s own weight. Both options assume a 300 mm thickness to isolate the effect of width.'}
+   note='The hand check uses SAP2000 reactions at joint 5. The vertical load is 32.143 kN before adding the pad’s own weight. I assumed 300 mm thick pads and 24 kN/m³ concrete. Horizontal reactions of 2.479 and 1.245 kN act 300 mm above the base.'}
   else if(n===1){let z=DATA.T[s].forces[k],loc=k.endsWith('C')?'Chord':k[0]==='V'?'Vertical at station '+k[1]:'Diagonal in panel '+(Number(k[1])+1);
    ans=(s?'Howe':'Pratt')+' · '+loc+' · '+(Math.abs(z)<.005?'0.00 kN':(z>0?'+':'−')+Math.abs(z).toFixed(2)+' kN '+(z>0?'tension':'compression'));
    note='SAP2000 force from the selected layout. Stations 0–8 run left to right in the elevation. Panels start at 1.'}
@@ -1280,24 +1280,24 @@ $('turn').onclick=()=>{az+=Math.PI/6;cameraMode('');draw()}
 const pageNotes=[
  ['S-102   /   Original W310×39','The 6 m girder',[
  'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. The three interior joists each transfer about 12.25 kN to it, with another 10 kN from the equipment at midspan.',
- 'Including the beam’s own weight, I got 53.47 kN·m at midspan. The SAP2000 result matched my hand calculation to two decimal places.',
- 'This checks equilibrium under service loads. It leaves girder strength, lateral stability and connection design open. The 350W grade on S-201 is a drawing assumption.'],
+ 'Including the beam’s own weight, the service moment is 53.47 kN·m at midspan by both equilibrium and SAP2000. The earlier Robot study reports a separate factored moment of 78.70 kN·m.',
+ 'This checks equilibrium under service loads. It leaves girder strength, lateral stability and connection design open. The W310×39 section and 350W grade are assumptions. The 11.10 mm SAP2000 displacement and earlier 10.72 mm Robot result belong to separate service models.'],
  'Footing example at B/1','The 1.00 m square pad averaged 39.34 kPa but reached 46.05 kPa at one corner. Widening it to 1.10 m reduced the peak to 38.80 kPa and added 0.063 m³ of concrete per pad.','S-102 · page 2',2],
  ['S-301   /   Pratt truss','Force in the top chord',[
- 'I checked seven members by hand. For U3–U4, I took moments about joint L4 and divided by the 3 m truss depth.',
+ 'I assumed 2.0 kN/m dead load and 2.4 kN/m live load on one truss. I checked seven members by hand. For U3–U4, I took moments about joint L4 and divided by the 3 m truss depth.',
  'I got −146.40 kN. Robot showed +146.40 kN. Both mean compression because the export and my calculation use opposite signs.',
  'This check uses 6.10 kN/m along the truss. The moving boxes above are a separate example.'],
  'Member forces','Choose a member to see its force in the selected layout. Positive means tension. Negative means compression. This comparison leaves out member self-weight.','S-301 · page 3',3],
  ['E-101   /   Mat comparison','Concrete and formwork',[
  'Both mats are 400 mm thick. I compared the concrete volumes before waste. The larger one takes 2.240 m³ instead of 1.536 m³, an increase of 0.704 m³.',
  'The four sides need another 0.64 m² of formwork. They follow the perimeter, so the percentage change is different.',
- 'The model uses assumed ground conditions. The map shows cell averages. The results above give peak pressures.'],
+ 'I assumed both mat dimensions, four vertical loads, a concrete unit weight of 24 kN/m³ and a 60 kPa comparison limit. The limit is illustrative. The map shows cell averages. The results above give peak pressures.'],
  'Waiting for the anchor drawing','In this simulation, I’d check the supplier’s lead time and wait for drawing approval before ordering. Try a one-day delay first. Site preparation still takes through day 4.','E-101 · page 1',1]
 ];
 const media=[
  [['SAP2000','P1-W39-Gravity03-full.png','Original W310×39 platform in SAP2000. The three interior joists span between the two long girders.'],['S-101','framing-plan.png','Original W310×39 framing plan. B1 marks both 6 m girders. Dimensions are in millimetres.'],['Hand check','girder.svg','Original W310×39. The midspan moment is 53.47 kN·m under the service loads.']],
- [['Robot','robot-forces.png','Pratt truss under 6.10 kN/m. The highlighted 146.40 kN is compression in this Robot export.'],['SAP2000','P2-elevation.jpg','Pratt reference model in SAP2000 with eight 3 m panels.','572 320 1165 302'],['Diagonals','trusses.svg','Under gravity, the first diagonal changes from tension in the Pratt to compression in the Howe.']],
- [['SAP2000','E3-plate.jpg','SAP2000 reference model of the 2.80 m × 2.00 m mat with a 100 mm grid.','433 236 703 496'],['Plan & section','mat.svg','Larger mat with four equipment loads. The section shows the two front loads.']]
+ [['Robot','robot-forces.png','Pratt truss under 6.10 kN/m. The highlighted 146.40 kN is compression in this Robot export.'],['SAP2000','P2-elevation.jpg','Pratt model in SAP2000 with eight 3 m panels.','572 320 1165 302'],['Diagonals','trusses.svg','Under gravity, the first diagonal changes from tension in the Pratt to compression in the Howe.']],
+ [['SAP2000','E3-plate.jpg','SAP2000 model of the 2.80 m × 2.00 m mat with a 100 mm grid.','433 236 703 496'],['Plan & section','mat.svg','Larger mat with four equipment loads. The section shows the two front loads.']]
 ];
 function enlargeFigure(event){
  const d=$('figureWindow')
@@ -1343,7 +1343,7 @@ function showNotes(n){
 }
 function credit(n){
  $('ownerLine').textContent=[
- 'I modelled the frame in Revit, revised S-101 and S-201 and checked a girder by hand against SAP2000. After I corrected the brace sections, the steel mass from Revit differed from my Excel takeoff by 29.5 kg (2.3%) across 19 members.',
+ 'I modelled the frame in Revit and revised S-101 and S-201. The service check compares the girder moment from equilibrium with SAP2000. After I corrected the brace sections, the steel mass from Revit differed from my Excel takeoff by 29.5 kg (2.3%) across 19 members.',
  'I drew the Pratt truss in AutoCAD and checked seven member forces against Robot. My Excel takeoff came to 1,317.3 kg for 33 members in one truss, before the 10% connection allowance. The moving load and Howe comparison are separate examples.',
  'I compared two mat layouts and calculated the extra concrete before waste. In a schedule simulation, a three-day drawing delay used one day of float and moved inspection from day 9 to day 11.'
  ][n]
