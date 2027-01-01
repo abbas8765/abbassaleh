@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Abbas Saleh, civil engineering student at Toronto Metropolitan University. Explore a steel platform, a conveyor truss, an equipment foundation and a retaining wall through interactive models, drawings and calculations."><link rel="canonical" href="https://abbassaleh.com/"><meta property="og:title" content="Abbas Saleh · Civil Engineering"><meta property="og:description" content="Interactive structural models, drawings and calculations by project."><meta name="theme-color" content="#114edb"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22 fill=%22%23112f46%22/%3E%3Cpath d=%22M6 25L16 6L26 25M10 18H22%22 stroke=%22white%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E"><title>Abbas Saleh · Civil Engineering Portfolio</title>
+<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Abbas Saleh, civil engineering student at Toronto Metropolitan University. Explore a steel platform, a conveyor truss, an equipment foundation and a retaining wall through interactive models, drawings and calculations."><link rel="canonical" href="https://abbassaleh.com/"><meta property="og:title" content="Abbas Saleh · Civil Engineering"><meta property="og:description" content="Interactive structural models, drawings and calculations by project."><meta name="theme-color" content="#425563"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22 fill=%22%23e84a37%22/%3E%3Cpath d=%22M6 25L16 6L26 25M10 18H22%22 stroke=%22white%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E"><title>Abbas Saleh · Civil Engineering Portfolio</title>
 <style>:root{--air:#dfe5e6;--sheet:#f5f7f7;--ink:#11191d;--mute:#4c5a60;--rule:#a9b5b8;--blue:#1746c7;--pad:clamp(20px,4.5vw,72px);--cond:"Avenir Next Condensed","Bahnschrift Condensed","Roboto Condensed","Arial Narrow",sans-serif-condensed,sans-serif;--text:"Avenir Next","Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -158,7 +158,7 @@ canvas:active{cursor:grabbing}
 #play{background:var(--blue);color:white}
 #totalLoad,#applied{color:var(--blue);font-weight:600}
 .runner{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:16px 0 6px;font-size:14px}
-.runner output,#days{float:right;font-weight:bold}
+.runner output{float:right;font-weight:bold}
 input[type=range]{display:block;margin:0;width:100%;height:44px}
 #hint{display:grid;gap:8px;margin-top:21px;font-size:14px}
 #hint output{font-variant-numeric:tabular-nums}
@@ -434,9 +434,9 @@ body.wide{overflow:hidden}
 }
 
 #tags span{transform:none}
-#decision label #days{display:inline-block;margin-left:6px}
+
 #decision label{line-height:1.65}
-@media(max-width:400px){#decision label #days{display:block;margin:0}}
+
 .nav a,.intro a{transition:color .16s,background .16s}
 @media(hover:hover){.link:hover,.nav a:hover{color:var(--blue)}.worknav :is(button,a):hover{text-decoration:underline}}
 button,a,select{touch-action:manipulation}
@@ -737,8 +737,130 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 .cvlabel{color:var(--blue);font-weight:650;white-space:nowrap;font-size:15px}
 #resume{scroll-margin-top:90px}
 @media(max-width:560px){.hero .actions{column-gap:20px}.hero .actions .link{display:none}.cvlist a{gap:12px}}
+.picks{display:flex;flex-wrap:wrap;gap:12px 22px;grid-column:1/-1}
+.picks label{flex:0 1 auto;min-width:0}
+#decision:has(.picks) #response{grid-column:1/-1;text-align:left}
+#wall .rwSoil{border-top:1px solid #c9d4e1;padding:28px 0 30px;display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(35px,5vw,90px);align-items:start}
+#wall .rwSoil label{display:block;font-size:15px;font-weight:600;margin:16px 0 0}
+#wall .rwSoil input{width:100%;display:block;min-height:34px}
+#wall .rwSoil select{max-width:100%}
+#soilPlot svg{width:100%;height:auto;display:block;stroke:none}
+#wall .rwSoil #soilNote{font-size:14px;color:var(--mute);margin-top:4px}
+#wall .rwSoil td.low{color:#aa3e13;font-weight:600}
+@media(max-width:780px){#wall .rwSoil{grid-template-columns:1fr;gap:24px}}
+
+#wall a.wallX:not(#rwZoom){display:block;width:fit-content;margin-top:0;padding-top:6px}
+#wall .rwSoil table{font-variant-numeric:tabular-nums}
+#wall .rwSoil td:last-child{min-width:7.8em}
+#wall .rwSoil td:first-child{padding-right:8px}
+#wall .rwSoil .low{color:#b4321f}
+#decision .picks{align-items:start}
+.check .why a.sourceLink{display:block;width:fit-content;margin-top:6px}
+#decision select{max-width:100%}
+.picks{min-width:0}
+.picks label{max-width:100%}
+#decision .picks label{white-space:normal}
+#decision #response{font-variant-numeric:tabular-nums}
+#decision #basis{grid-column:1/-1}
+#wall .rwSoil input{accent-color:#bb3321}
+/* AS / slate and coral */
+:root{--coral:#e84a37;--slate:#425563;--deep:#233541;--ink:#263944;--mute:#465967;--rule:#d2dadd;--blue:#b33222;--text:"Source Sans Pro","Segoe UI","Helvetica Neue",Arial,sans-serif;--cond:var(--text)}
+body{color:#363636}
+::selection{background:#ffd6cd;color:#1c2c37}
+h2,h3,.next strong,.email{color:var(--slate);font-weight:400;letter-spacing:-.028em}
+header.nav{background:var(--deep);color:#fff;border:none;height:86px}
+.nav .mono svg:not(#crop){color:var(--coral);width:64px;height:36px}
+#navlinks{border-block:1px solid #ffffff61;gap:clamp(24px,3vw,48px);padding:0 8px}
+#navlinks a{color:white;text-transform:lowercase;font-size:16px;font-weight:500}
+#navlinks a:last-child{border:none;border-radius:0;padding:8px 0;gap:6px}
+#navlinks a:last-child svg{color:#ff8b78}
+#navlinks a:hover,.hero .actions a:not(.btn):hover,footer p a:hover{color:#ffaf9f;text-decoration:underline;text-underline-offset:5px}
+.hero{background:linear-gradient(180deg,var(--deep),#314957 65%,var(--slate));color:white;border:0;min-height:clamp(480px,37vw,640px)}
+.hero .intro{padding-top:clamp(30px,3.4vw,60px);padding-bottom:clamp(50px,5.2vw,96px)}
+.hero .intro .field{color:#e4edf1;font:500 14px/1.4 var(--text);letter-spacing:.03em;text-transform:none;margin-bottom:18px;gap:10px}
+.field::before{content:"+";background:none;width:auto;height:auto;color:#ff7763;font:400 26px/1 var(--text)}
+.hero h1{font-weight:300;letter-spacing:-.048em;line-height:1.06;margin-bottom:20px}
+.hero .intro p.profile{color:#edf3f5;font-weight:350;letter-spacing:0;max-width:24.5em}
+.hero .location{color:#d6e2e7}
+.hero .actions a.btn{background:#c83b2a;border-radius:40px;padding:13px 24px;color:white;gap:16px;text-transform:lowercase;font-size:17px;font-weight:600}
+.hero .actions a.btn:hover{background:#ab2d1e}
+.hero .actions .cvjump,.hero .actions .link{color:white;font-weight:500}
+.hero .frame{filter:url(#steel-tone);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+@media(min-width:781px){.hero .frame{object-position:60% center;left:-7%;width:calc(107% + var(--pad));max-width:none}}
+.shead h2,.wrap h2,footer h2{font-weight:400;line-height:1.12;letter-spacing:-.025em}
+.shead a,.shead a:hover{color:var(--blue)}
+.tabs button{color:var(--slate);font-weight:400}
+.tabs button[aria-selected=true],.tabs button:hover{color:var(--blue);border-color:var(--coral);box-shadow:inset 0 -2px var(--coral)}
+.tabs button[aria-selected=true] b{font-weight:700}
+.eyebrow,#number,.introStudy .eyebrow,#wall .rwLabel{color:var(--blue)}
+.story,.why,#wall .rwBody{color:#363636}
+.work .tools button[aria-pressed=true],.work .tools button:hover{background:var(--slate);color:white}
+.work .shots button[aria-pressed=true],#wall .rwTabs button[aria-pressed=true]{border-bottom-color:var(--coral)}
+.nav :focus-visible,.hero :focus-visible,footer :focus-visible{outline:3px solid #fff;outline-offset:4px}
+footer#contact{background:var(--slate);color:white;border-top:0}
+footer#contact h2,footer#contact .email,footer#contact p{color:white}
+footer#contact .email{font-weight:350}
+footer#contact .email:hover{text-decoration-color:#ff8c7c}
+footer#contact p{border-color:#ffffff55}
+footer#contact h2:before{content:"+";color:#ff8774;margin-right:.28em}
+@media(max-width:1060px){
+ .hero .actions a.btn{padding:12px 18px;gap:10px;font-size:16px}
+ .hero .intro .field{font-size:13px}
+}
+@media(max-width:780px){
+ header.nav{height:auto;padding-block:16px}
+ #navlinks{gap:17px}
+ #navlinks a{font-size:14px}
+ .hero{min-height:0}
+ .hero .intro{padding:30px 0 0}
+ .hero .intro p.profile{max-width:32em}
+ .hero .frame{margin:0 calc(-1 * var(--pad));width:calc(100% + 2 * var(--pad));height:clamp(225px,62vw,370px);object-fit:cover;object-position:54% 45%;mask-image:linear-gradient(transparent,#000 33%)}
+}
+@media(max-width:620px){
+ header.nav{padding-block:10px 0;gap:10px}
+ .nav .mono svg:not(#crop){width:49px;height:27px}
+ #navlinks{padding:0;gap:10px;justify-content:space-between;width:100%}
+ #navlinks a{min-height:40px;font-size:clamp(13px,3.7vw,16px)}
+ #navlinks a:last-child{top:11px;right:var(--pad)}
+ .hero .intro{padding-top:26px}
+ .hero .intro .field{font-size:clamp(12px,3.15vw,14px);gap:6px;letter-spacing:0;margin-bottom:13px}
+ .hero h1{font-size:clamp(42px,12vw,66px);margin-bottom:15px}
+ .hero .location{margin-top:19px}
+ .hero .actions{margin-top:22px}
+ .hero .frame{margin-top:4px}
+ .shead h2{font-size:clamp(23px,6.4vw,33px)}
+ .shead a{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.nav .mono{display:flex;align-items:center}
+
+@media(min-width:781px){
+ .hero{background:linear-gradient(135deg,#20323f 5%,#354d5c 67%,#536b7a);padding-top:86px}
+ header.nav{position:absolute;background:transparent}
+ .hero .frame{top:-86px;height:calc(100% + 86px);left:-6%;width:calc(106% + var(--pad));object-position:53% 50%;mask-image:linear-gradient(90deg,transparent,#000 33%),linear-gradient(180deg,#0000,#0001 10%,#000 32%);mask-composite:intersect}
+}
+@media(max-width:780px){
+ .hero .frame{mask-image:linear-gradient(transparent,#000 30%)}
+}
+
+.work .shead a,#wall a:not(#rwZoom),.cvlabel{font-weight:550}
+.work .viewer .pane{background-color:#f6f8f9}
+.work .tools button[aria-pressed=true],.work .tools button:hover{border-radius:2px}
+@media(min-width:781px) and (max-width:970px){.hero .actions{column-gap:14px}.hero .actions a.btn{padding:11px 15px}}
+@media(forced-colors:active){.tabs button[aria-selected=true]{outline:2px solid Highlight}}
+
+@media(min-width:781px) and (max-width:1080px){
+ .hero .frame{object-position:83% center}
+ .hero .actions{column-gap:16px}
+ .hero .actions a,.hero .actions .cvjump{gap:5px}
+ .hero .intro .field{letter-spacing:0;font-size:12px;gap:6px}
+}
+@media(min-width:781px) and (max-width:870px){
+ .hero .actions .link{display:none}
+}
 </style></head><body id="top">
-<svg width="0" height="0" aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg"><defs>
+<svg width="0" height="0" aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg"><defs><filter id="steel-tone" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="-.14 -.09 1.14 0 .012   .64 .16 .17 0 .014   .84 .06 .12 0 .018   -7 -1 0 1 7"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.14 0.55 0.86 1"/></feComponentTransfer></filter>
 <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
 <symbol id="file" viewBox="0 0 24 24"><path d="M4 2h10l6 6v14H4zM14 2v6h6M8 13h8M8 17h6"/></symbol>
@@ -757,7 +879,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <main>
 <section class="hero">
 <div class="intro">
-<p class="field">Civil engineering · Summer 2027</p>
+<p class="field">Civil Engineering Student / Structural Engineering</p>
 <h1>Abbas Saleh</h1>
 <p class="profile">I’m a second-year civil engineering student at Toronto Metropolitan University. I’m looking for a four-month role in structural engineering or construction coordination in the GTA.</p>
 <div class="actions"><a class="btn" href="#projects">View projects <svg><use href="#down"/></svg></a><a class="cvjump" href="Abbas-Saleh-Resume.pdf" target="_blank" rel="noopener">Résumé <svg aria-hidden="true"><use href="#down"/></svg></a><a class="link" target="_blank" rel="noopener" href="https://www.linkedin.com/in/abbas-saleh-0a9540368/">LinkedIn <svg><use href="#up"/></svg></a></div>
@@ -773,7 +895,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <div class="bench">
 <div class="viewer visual" data-slot="viewer" role="group" aria-label="Interactive structural model"><div hidden id="beltMode"><button id="assembled">3D conveyor</button><button id="single">Force diagram</button></div><div class="pane"><div class="fig"><span id="code"></span><div class="viewbar" role="group" aria-label="Camera"><button data-camera="iso">3D</button><button id="plan" data-camera="plan">Plan</button><button data-camera="side">Side</button><button id="expand" title="Expand or close view" aria-label="Expand model" aria-pressed="false"><svg><use href="#expandIcon"/></svg></button></div></div><div class="vstyle3"><canvas id="view" tabindex="0" aria-label="Rotate the study with the arrow keys or drag. Zoom with plus or minus. Home resets the view."></canvas><svg id="supportMarks" aria-hidden="true"></svg><div id="tags"></div></div><div id="legend"></div></div>
 <div class="tools"><span><svg><use href="#cube"/></svg>Drag to rotate</span><button id="turn" title="Rotate 30 degrees" aria-label="Rotate 30 degrees"><svg><use href="#turnIcon"/></svg></button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="detail">Detail</button><button id="reset" aria-label="Reset view" title="Reset view"><svg><use href="#orbit"/></svg></button></div><div hidden id="beltControls">
- <p id="caseNote">Move the boxes to explore point loads. The hand check uses a separate distributed load of 6.10 kN/m.</p><div class="loadhead"><div id="choices" role="group" aria-label="Select a box"></div><span id="totalLoad"></span></div>
+ <p id="caseNote">Move the boxes to explore point loads. For my hand check I used a separate distributed load of 6.10 kN/m.</p><div class="loadhead"><div id="choices" role="group" aria-label="Select a box"></div><span id="totalLoad"></span></div>
  <div class="runner">
  <label>Weight <output id="kg" for="weight"></output><input id="weight" type="range" min="1" max="50" step="1" value="20" aria-label="Box load in kilonewtons"></label>
  <label>Position <output id="where" for="pos"></output><input id="pos" aria-label="Box centre in metres from left" type="range" min="0" max="24" step=".1" value="12"></label>
@@ -783,7 +905,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 
 <aside class="controls info" data-slot="controls" aria-label="Model results"><header class="introStudy"><span id="kind" class="eyebrow"></span><h2 id="title"></h2></header><p id="desc"></p><div id="panelLabel"></div><div class="sw" role="group" aria-label="Select a model"><button id="base"></button><button id="alternate"></button></div>
 <div class="stats" id="stats" aria-atomic="true" aria-live="polite"></div>
-<div id="hint" hidden><span id="beltSummary" class="sr" role="status" aria-atomic="true"></span><div class="eyebrow">Load at lower joints · one truss</div><output id="applied"></output><label><input type="checkbox" id="tint"> Colour members by force sign</label><details><summary>How the load is shared</summary><p>The two trusses share each box equally. Between panel points, its share splits between the two nearest joints by distance. The display combines linear SAP2000 results for nine unit loads on one plane. Negative chord force means compression. Negative vertical movement means downward.</p><p>Playback shows successive static positions. It excludes self-weight, other loads, impact and vibration. Belt hardware, end supports, cross-members and spacing are illustrative. The sliders set demonstration inputs, not rated capacities. The original 6.10 kN/m case stays in the force diagram.</p></details></div><div class="links"><a id="download" target="_blank" rel="noopener">Project PDF <svg><use href="#up"/></svg></a><a class="morelink" href="#evidence">Walk through the checks <svg><use href="#down"/></svg></a></div>
+<div id="hint" hidden><span id="beltSummary" class="sr" role="status" aria-atomic="true"></span><div class="eyebrow">Load at lower joints · one truss</div><output id="applied"></output><label><input type="checkbox" id="tint"> Colour members by force sign</label><details><summary>How the load is shared</summary><p>The two trusses share each box equally. Between panel points, its share splits between the two nearest joints by distance. I combined linear SAP2000 results for nine unit loads on one plane. Negative chord force means compression. Negative vertical movement means downward.</p><p>Playback shows successive static positions. I left out self-weight, other loads, impact and vibration. The vertical movement uses my original member sizes. Belt hardware, end supports and cross-members are illustrative. The sliders set demonstration inputs, not rated capacities. The 6.10 kN/m case stays in the force diagram, and it is what I used to check the members.</p></details></div><div class="links"><a id="download" target="_blank" rel="noopener">Project PDF <svg><use href="#up"/></svg></a><a class="morelink" href="#evidence">Walk through the checks <svg><use href="#down"/></svg></a></div>
 </aside>
 </div>
 <div class="role"><span>My part</span><p id="ownerLine"></p></div>
@@ -792,7 +914,7 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <figure class="plate"><div class="shots" data-slot="image-tabs" role="group" aria-label="Choose a reference image"><button id="firstImage"></button><button id="secondImage"></button><button id="thirdImage" hidden></button><button id="steelImage" hidden></button></div>
 <a id="pic" target="_blank" rel="noopener"><img id="shot" alt=""><svg id="modelPhoto" xmlns="http://www.w3.org/2000/svg" role="img" hidden><image id="rawScreen" width="1906" height="825"/></svg></a>
 <figcaption><span id="caption"></span><a id="raw" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></div>
-<div class="check"><div id="decision"></div><div class="why"><small id="padCase" hidden>W310×39 · SLS-GRAVITY</small><h3 id="miniTitle"></h3><p id="miniNote"></p><p id="padScope" hidden>With no site soil data, 40 kPa is an illustrative target for gross bearing pressure. This check covers one support and one service case. Concrete strength and settlement remain unchecked.</p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
+<div class="check"><div id="decision"></div><div class="why"><small id="padCase" hidden>Service loads · tension-only braces</small><h3 id="miniTitle"></h3><p id="miniNote"></p><p id="padScope" hidden>I have no soil data, so I picked 40 kPa as an illustrative target for gross bearing pressure. I have not checked wind, uplift, settlement, concrete strength or anchors.</p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
 <div class="worknav"><button id="backStudy">↑ Back to model</button></div>
 <button class="next" id="nextStudy" data-next><span id="nextLabel">Next project</span><strong id="nextName" data-slot="next"></strong></button>
 </section></article><article id="wall" role="tabpanel" aria-labelledby="tab-4" hidden>
@@ -804,34 +926,38 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <figcaption id="rwCaption" aria-live="polite"></figcaption>
 </figure>
 <div>
-<p class="rwLabel">SAP2000 &nbsp; / &nbsp; Personal project</p>
+<p class="rwLabel">SAP2000 &nbsp; / &nbsp; Wall study</p>
 <h2>Cantilever retaining wall</h2>
-<p>What caught my attention was how much the height of a load matters. In my wall study, both assumed pressure profiles push a one-metre strip of wall with 12 kN. Moving that push up just 40 cm increases the bending moment at the base by 50%.</p>
+<p>How much does the height of a load matter? On a one-metre strip of wall, moving the same 12 kN force up by 40 cm increases the bending moment at the base by 50%.</p>
 <table aria-label="Applied moments for the one metre fixed-base strip">
 <thead><tr><th>Pressure</th><th>Force</th><th>Height</th><th>Moment</th></tr></thead>
 <tbody><tr><td>Triangular</td><td>12 kN</td><td>0.80 m</td><td>9.60 kN·m</td></tr>
 <tr><td>Uniform</td><td>12 kN</td><td>1.20 m</td><td>14.40 kN·m</td></tr></tbody></table>
-<p>I start with the area of each pressure diagram. The triangle goes from zero at the top to 10 kPa at the base. The rectangle stays at 5 kPa. Both have the same area, but their centres sit at different heights.</p>
-<a id="rwDownload" href="04-Wall.pdf" target="_blank" rel="noopener">View the wall study (PDF) ↗</a>
+<p>I start with the area of each pressure diagram. The triangle goes from zero at the top to 10 kPa at the base. The rectangle stays at 5 kPa. Both have the same area, but their centres sit at different heights. Real dry soil pressure grows with depth, so the rectangle is only a comparison.</p>
+<a id="rwDownload" href="04-Wall.pdf" target="_blank" rel="noopener">View the wall study (PDF) ↗</a><a class="sourceLink wallX" href="Study-Checks.xlsx" download>Calculation workbook · Wall tab ↓</a>
 </div></div>
 <div class="rwNotes">
-<div><h3>How far does the top move?</h3><p>I read the numbers on each SAP2000 plot because the colours use different scales. In the 3 m shell model, the top moves 3.654 mm under triangular pressure and 5.310 mm under uniform pressure. Both plots exclude gravity.</p></div>
-<div><h3>Where does the pressure peak?</h3><p>With gravity included, I can see the peak shift from the heel (41.00 kPa) to the toe (43.30 kPa) as the load moves up. The stem and footing contain 3.06 m³ of concrete before waste.</p></div>
+<div><h3>How far does the top move?</h3><p>I read the numbers on each SAP2000 plot because the colours use different scales. In the 3 m shell model, the top moves 3.7 mm under the triangle and 5.3 mm under the uniform load, without gravity. About three quarters of that is the whole wall tipping on soil springs whose stiffness I assumed. The comparison is useful. The millimetres are not a prediction.</p></div>
+<div><h3>Where does the pressure peak?</h3><p>For the 12 kN triangle the peak is at the heel, 40.9 kPa. For the uniform load it moves to the toe, 43.2 kPa. These two examples use equal forces. The soil case below varies the force with the backfill properties. The 3 m length takes 3.06 m³ of concrete before waste.</p></div>
 </div>
-<div class="rwFoot"><p>I use this model to study load effects. I assumed the dimensions, 18 kN/m³ backfill, 24 kN/m³ concrete and a soil spring modulus of 25,000 kN/m³. The two lateral pressures are hypothetical. Site conditions, sliding, capacity and reinforcement design are outside the scope.</p><a href="#experience">Experience ↓</a></div>
+<div class="rwSoil"><div><h3>How does the assumed soil change the result?</h3><p>My 10 kPa triangle matches a strong backfill with a friction angle near 39°. I had no soil data, so I tried a range with Rankine’s theory. With no surcharge, below about 36.5° the peak moves to the toe, and sliding becomes the tightest check.</p>
+<label for="phi">Friction angle <output id="phiOut" for="phi"></output></label><input id="phi" type="range" min="26" max="40" step="1" value="30">
+<label for="sur">Load on top of the backfill<select id="sur"><option value="0">None</option><option value="5">5 kPa</option><option value="12">12 kPa</option></select></label></div>
+<div><table aria-label="Wall checks for the selected backfill" aria-live="polite"><thead><tr><th>Per metre of wall</th><th>Result</th></tr></thead><tbody id="soilRows"></tbody></table><div id="soilPlot"></div><p id="soilNote"></p></div></div>
+<div class="rwFoot"><p>I assumed every dimension, 18 kN/m³ backfill, 24 kN/m³ concrete, a base friction of 0.5 and soil springs of 25,000 kN/m³. There is no water behind the wall in these numbers. Drainage, bearing capacity, frost, earthquake and reinforcement are not designed.</p><a href="#experience">Experience ↓</a></div>
 </article></section>
 <section class="files wrap" id="drawings">
 <h2>Drawings &amp; calculations</h2>
-<div><div class="rows"><a href="01-Platform.pdf" target="_blank" rel="noopener"><strong>Steel maintenance platform</strong><span>PDF · 5 pages ↗</span></a><a href="02-Gallery.pdf" target="_blank" rel="noopener"><strong>24 m conveyor gallery truss</strong><span>PDF · 3 pages ↗</span></a><a href="03-Equipment.pdf" target="_blank" rel="noopener"><strong>Concrete equipment foundation</strong><span>PDF · 3 pages ↗</span></a><a href="04-Wall.pdf" target="_blank" rel="noopener"><strong>Cantilever retaining wall</strong><span>PDF · 4 pages ↗</span></a><a href="Study-Checks.xlsx" download><strong>Calculation workbook · Projects 01–03</strong><span>XLSX ↓</span></a></div>
-<p class="legal">Educational studies only. The drawings are unsuitable for construction.</p></div>
+<div><div class="rows"><a href="01-Platform.pdf" target="_blank" rel="noopener"><strong>Steel maintenance platform</strong><span>PDF · 6 pages ↗</span></a><a href="02-Gallery.pdf" target="_blank" rel="noopener"><strong>24 m conveyor gallery truss</strong><span>PDF · 4 pages ↗</span></a><a href="03-Equipment.pdf" target="_blank" rel="noopener"><strong>Concrete equipment foundation</strong><span>PDF · 2 pages ↗</span></a><a href="04-Wall.pdf" target="_blank" rel="noopener"><strong>Cantilever retaining wall</strong><span>PDF · 5 pages ↗</span></a><a href="Study-Checks.xlsx" download><strong>Calculation workbook · Projects 01–04</strong><span>XLSX ↓</span></a></div>
+<p class="legal">Educational studies only. The drawings are unsuitable for construction. Revised 1 January 2027. Open the Wall tab for Project 04. The Changes tab compares the earlier and current figures.</p></div>
 </section>
 <section id="experience" class="jobs wrap"><h2>Experience</h2><div><article><h3>Project Coordinator</h3><p class="meta">Bay &amp; York Development Group <span>Jun – Sep 2026</span></p><ul>
 <li>I represented the developer on calls with structural, civil, geotechnical and environmental consultants for a mixed-use project in Vaughan.</li>
 <li>I set up meetings and followed up on drawings, environmental reports and soil test results using my notes and email threads.</li>
 <li>I coordinated responses to City comments. After calls, I let the owner know what had changed and which decisions needed his input.</li>
 </ul></article>
-<article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured an exterior wall, estimated quantities for two types of framing lumber and brought the lumber and tools to site. I cut and nailed the framing for the siding, tied rebar before a pour, spread gravel with a Bobcat and compacted the base.</p></article></div></section>
-<section id="involvement" class="jobs wrap" aria-labelledby="involvement-title"><h2 id="involvement-title">Student involvement</h2><div><article><h3>TMU Steel Bridge Revival · Proposed President</h3><p class="meta">Toronto Metropolitan University <span>Dec 2026 – Present</span></p><p>I’m working with another civil engineering student to restart TMU’s steel bridge team. I researched competition rules and costs for our draft proposal and budget, met with the engineering society president and contacted faculty and competition organizers. I’ve proposed serving as president. Team recognition and the leadership role are still pending.</p></article>
+<article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured an exterior wall, estimated quantities for two types of framing lumber and brought the lumber and tools to site. I cut and nailed the framing for the siding, tied rebar before a pour, spread gravel with a Bobcat and compacted the granular base.</p></article></div></section>
+<section id="involvement" class="jobs wrap" aria-labelledby="involvement-title"><h2 id="involvement-title">Student involvement</h2><div><article><h3>TMU Steel Bridge | Revival Lead (Recognition Pending)</h3><p class="meta">Toronto Metropolitan University <span>Dec 2026 – Present</span></p><p>I’m leading the effort to restart TMU’s steel bridge team with another Civil student, aiming for the 2028 national competition. I researched rules and costs for a draft proposal and budget. I met with the engineering society president and contacted national competition organizers, who offered advice and an introduction to an established team.</p></article>
 <article><h3>Civil Committee Member</h3><p class="meta">Metropolitan Undergraduate Engineering Society <span>Dec 2026 – Present</span></p><ul>
 <li>I advocate for wider student access to SAP2000 and remote computing.</li>
 <li>I’m looking into the barriers students face when trying to use structural analysis software outside the lab.</li>
@@ -841,13 +967,13 @@ body.wide:has(.baseNote) .viewer canvas{height:max(190px,calc(100dvh - 290px))}
 <div><dt>Structural analysis</dt><dd><strong>SAP2000</strong>Steel framing, truss forces and concrete models on assumed soil springs</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
 <div><dt>Calculations &amp; quantities</dt><dd><strong>Microsoft Excel</strong>Steel takeoffs, concrete volumes and comparisons with drawing schedules</dd></div>
-<div><dt>Learning goal</dt><dd><strong>STAAD.Pro</strong>My next exercise is to rebuild the platform joist and compare the reactions and moments with my hand calculation and SAP2000 model as the load changes.</dd></div>
 <div><dt>Project coordination</dt><dd>Consultant follow-up, drawing revisions, meeting notes and outstanding decisions</dd></div>
 </dl><p class="more"><strong>Certifications and training</strong>Ontario Class G driver’s licence<br>Working at Heights · WHMIS for Workers · Worker Health and Safety Awareness in 4 Steps</p></div></section>
 <section class="wrap jobs" id="resume" aria-labelledby="cv-title"><h2 id="cv-title">Résumé</h2><div class="cvlist"><a href="Abbas-Saleh-Resume.pdf" target="_blank" rel="noopener"><span><strong>Abbas Saleh · Civil Engineering</strong><small>Experience, structural projects and student involvement · One page</small></span><span class="cvlabel">PDF ↗</span></a></div></section></main>
 <footer id="contact"><h2>Get in touch</h2><a class="email" href="mailto:abbas.k.saleh@gmail.com">abbas.k.saleh@gmail.com</a><p>Mississauga, Ontario <a href="https://www.linkedin.com/in/abbas-saleh-0a9540368/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#top">Back to top ↑</a></p></footer>
 <dialog id="figureWindow" aria-labelledby="largeCaption"><button type="button" id="dismissFigure" autofocus>Close ×</button><img id="largeFigure" alt=""><p id="largeCaption"></p></dialog>
 <script>const DATA={"P":[{"id":"P1-W39","mass":465.34799999999996,"nominal":468,"section":39,"SLS":{"total":128.5719156953377,"q":0.38029208146058746,"outer":12.254098916648585,"mid":22.254098916648587,"shear":24.522024619354642,"moment":53.47361111651836,"calc":53.473611116518406,"sag":11.102439348882902,"elasticMPa":97.39611151569474}}],"T":[{"id":"P2-Pratt","axial":-146.39999999999992,"diagonal":12.940054095713776,"enddiag":90.58037866999669,"mid":-15.75901976722616,"calc":-15.759019767226214,"peak":-15.75901976722616,"length":108.9411254969543,"mass":1317.2513936178273,"maxGap":1.0089706847793423e-12,"forces":{"V0":-64.04999999999993,"U0C":-64.05000000000007,"L0C":-4.695318208310557e-13,"D0":90.58037866999669,"V1":-45.75,"U1C":-109.80000000000007,"L1C":64.04999999999949,"D1":64.70027047856911,"V2":-27.450000000000273,"U2C":-137.25,"L2C":109.79999999999964,"D2":38.820162287141784,"V3":-9.150000000000091,"U3C":-146.39999999999992,"L3C":137.24999999999983,"D3":12.940054095713776,"V4":0.0,"U4C":-146.39999999999998,"L4C":137.25,"D4":12.94005409571389,"V5":-9.149999999999864,"U5C":-137.2499999999999,"L5C":109.7999999999999,"D5":38.820162287141386,"V6":-27.450000000000387,"U6C":-109.79999999999997,"L6C":64.04999999999984,"D6":64.70027047856917,"V7":-45.750000000000114,"U7C":-64.04999999999987,"L7C":0.0,"D7":90.58037866999649,"V8":-64.04999999999983},"sls":{"L0":0.0,"U0":-0.7475728155339795,"L1":-6.446510803333851,"U1":-6.980491385858123,"L2":-11.477885515074787,"U2":-11.798273864589353,"L3":-14.667399997291763,"U3":-14.774196113796622,"L4":-15.75901976722616,"U4":-15.75901976722616,"L5":-14.667399997291767,"U5":-14.774196113796622,"L6":-11.477885515074789,"U6":-11.798273864589353,"L7":-6.446510803333854,"U7":-6.980491385858124,"L8":0.0,"U8":-0.7475728155339788}},{"id":"P2-Howe","axial":-137.24999999999943,"diagonal":-12.940054095714117,"enddiag":-90.58037866999646,"mid":-15.865815883730948,"calc":-15.865815883731159,"peak":-15.865815883730948,"length":108.9411254969543,"mass":1317.2513936178273,"maxGap":2.2737367544323206e-12,"forces":{"V0":0.0,"U0C":0.0,"L0C":64.04999999999906,"D0":-90.58037866999646,"V1":64.04999999999967,"U1C":-64.04999999999973,"L1C":109.79999999999892,"D1":-64.70027047856883,"V2":45.74999999999977,"U2C":-109.79999999999973,"L2C":137.24999999999875,"D2":-38.82016228714116,"V3":27.4500000000005,"U3C":-137.24999999999943,"L3C":146.3999999999989,"D3":-12.940054095714117,"V4":18.299999999999955,"U4C":-137.24999999999977,"L4C":146.399999999999,"D4":-12.940054095713322,"V5":27.449999999999818,"U5C":-109.79999999999961,"L5C":137.24999999999932,"D5":-38.820162287141216,"V6":45.750000000000114,"U6C":-64.04999999999981,"L6C":109.79999999999939,"D6":-64.70027047856888,"V7":64.04999999999984,"U7C":0.0,"L7C":64.04999999999984,"D7":-90.58037866999646,"V8":0.0},"sls":{"L0":0.0,"U0":0.0,"L1":-6.446510803333829,"U1":-5.69893798779985,"L2":-11.477885515074739,"U2":-10.943904932550469,"L3":-14.667399997291696,"U3":-14.347011647777133,"L4":-15.865815883730948,"U4":-15.65222365072124,"L5":-14.667399997291712,"U5":-14.347011647777151,"L6":-11.477885515074753,"U6":-10.943904932550483,"L7":-6.446510803333838,"U7":-5.69893798779986,"L8":0.0,"U8":0.0}}],"F":[{"id":"E3-2400","L":2.4,"B":1.6,"h":0.2,"area":3.84,"vol":1.536,"form":3.2,"weight":36.864000000000004,"force":196.86400000017548,"xMoment":7.999999997068016,"yMoment":16.000000001605184,"avg":51.26666666666667,"low":33.03750000000001,"high":69.49583333333334,"max":[1.2,0.8,69.4784658812237],"min":[-1.2,-0.8,33.78940102456635],"uz":-2.7791386352489487,"grid":[[-1.2,-0.8,33.789401],[-1.2,-0.6,35.723257],[-1.2,-0.4,37.650574],[-1.2,-0.2,39.563927],[-1.2,0.0,41.469683],[-1.2,0.2,43.367847],[-1.2,0.4,45.251435],[-1.2,0.6,47.112042],[-1.2,0.8,48.961901],[-1.0,-0.8,35.349509],[-1.0,-0.6,37.294236],[-1.0,-0.4,39.224414],[-1.0,-0.2,41.133625],[-1.0,0.0,43.029365],[-1.0,0.2,44.939594],[-1.0,0.4,46.826622],[-1.0,0.6,48.681772],[-1.0,0.8,50.516151],[-0.8,-0.8,36.902786],[-0.8,-0.6,38.851266],[-0.8,-0.4,40.852972],[-0.8,-0.2,42.688891],[-0.8,0.0,44.580343],[-0.8,0.2,46.493226],[-0.8,0.4,48.474723],[-0.8,0.6,50.232063],[-0.8,0.8,52.059976],[-0.6,-0.8,38.451161],[-0.6,-0.6,40.396656],[-0.6,-0.4,42.325167],[-0.6,-0.2,44.231477],[-0.6,0.0,46.123198],[-0.6,0.2,48.028514],[-0.6,0.4,49.911179],[-0.6,0.6,51.762922],[-0.6,0.8,53.592974],[-0.4,-0.8,40.01664],[-0.4,-0.6,41.95152],[-0.4,-0.4,43.874633],[-0.4,-0.2,45.78324],[-0.4,0.0,47.681275],[-0.4,0.2,49.569171],[-0.4,0.4,51.443142],[-0.4,0.6,53.298706],[-0.4,0.8,55.141088],[-0.2,-0.8,41.626907],[-0.2,-0.6,43.560567],[-0.2,-0.4,45.481632],[-0.2,-0.2,47.389952],[-0.2,0.0,49.285943],[-0.2,0.2,51.169522],[-0.2,0.4,53.039475],[-0.2,0.6,54.895211],[-0.2,0.8,56.737906],[0.0,-0.8,43.303514],[0.0,-0.6,45.237467],[0.0,-0.4,47.158316],[0.0,-0.2,49.066314],[0.0,0.0,50.96154],[0.0,0.2,52.843823],[0.0,0.4,54.712563],[0.0,0.6,56.56773],[0.0,0.8,58.409663],[0.2,-0.8,45.05272],[0.2,-0.6,46.98761],[0.2,-0.4,48.909621],[0.2,-0.2,50.818379],[0.2,0.0,52.714454],[0.2,0.2,54.597949],[0.2,0.4,56.467464],[0.2,0.6,58.322254],[0.2,0.8,60.163719],[0.4,-0.8,46.868461],[0.4,-0.6,48.806256],[0.4,-0.4,50.731589],[0.4,-0.2,52.640628],[0.4,0.0,54.5386],[0.4,0.2,56.426559],[0.4,0.4,58.300098],[0.4,0.6,60.153442],[0.4,0.8,61.992909],[0.6,-0.8,48.726831],[0.6,-0.6,50.680004],[0.6,-0.4,52.612926],[0.6,-0.2,54.51857],[0.6,0.0,56.406981],[0.6,0.2,58.315608],[0.6,0.4,60.198938],[0.6,0.6,62.04627],[0.6,0.8,63.868644],[0.8,-0.8,50.597062],[0.8,-0.6,52.55526],[0.8,-0.4,54.586053],[0.8,-0.2,56.397507],[0.8,0.0,58.28465],[0.8,0.2,60.201842],[0.8,0.4,62.207805],[0.8,0.6,63.936057],[0.8,0.8,65.754252],[1.0,-0.8,52.455993],[1.0,-0.6,54.409906],[1.0,-0.4,56.345504],[1.0,-0.2,58.254497],[1.0,0.0,60.147005],[1.0,0.2,62.060466],[1.0,0.4,63.947712],[1.0,0.6,65.797442],[1.0,0.8,67.622635],[1.2,-0.8,54.305966],[1.2,-0.6,56.245743],[1.2,-0.4,58.177619],[1.2,-0.2,60.092029],[1.2,0.0,61.997773],[1.2,0.2,63.89595],[1.2,0.4,65.77848],[1.2,0.6,67.634528],[1.2,0.8,69.478466]]},{"id":"E3-2800","L":2.8,"B":2.0,"h":0.2,"area":5.6,"vol":2.2399999999999998,"form":3.84,"weight":53.760000000000005,"force":213.7600000002163,"xMoment":7.999999998129687,"yMoment":16.00000000113477,"avg":38.17142857142857,"low":27.76326530612245,"high":48.57959183673469,"max":[1.4,1.0,48.29348597850047],"min":[-1.4,-1.0,27.853292406876395],"uz":-1.9317394391400187,"grid":[[-1.4,-1.0,27.853292],[-1.4,-0.8,28.767182],[-1.4,-0.6,29.677586],[-1.4,-0.4,30.575726],[-1.4,-0.2,31.454851],[-1.4,0.0,32.311102],[-1.4,0.2,33.142282],[-1.4,0.4,33.946358],[-1.4,0.6,34.725455],[-1.4,0.8,35.487691],[-1.4,1.0,36.244982],[-1.2,-1.0,28.692316],[-1.2,-0.8,29.609678],[-1.2,-0.6,30.524624],[-1.2,-0.4,31.425966],[-1.2,-0.2,32.305166],[-1.2,0.0,33.162312],[-1.2,0.2,33.995704],[-1.2,0.4,34.801274],[-1.2,0.6,35.576807],[-1.2,0.8,36.333279],[-1.2,1.0,37.086047],[-1.0,-1.0,29.527481],[-1.0,-0.8,30.449386],[-1.0,-0.6,31.379416],[-1.0,-0.4,32.287402],[-1.0,-0.2,33.163597],[-1.0,0.0,34.012592],[-1.0,0.2,34.860838],[-1.0,0.4,35.671918],[-1.0,0.6,36.43908],[-1.0,0.8,37.175534],[-1.0,1.0,37.922259],[-0.8,-1.0,30.354388],[-0.8,-0.8,31.278892],[-0.8,-0.6,32.214528],[-0.8,-0.4,33.195345],[-0.8,-0.2,33.99946],[-0.8,0.0,34.845718],[-0.8,0.2,35.698788],[-0.8,0.4,36.605921],[-0.8,0.6,37.275585],[-0.8,0.8,38.004243],[-0.8,1.0,38.747333],[-0.6,-1.0,31.173973],[-0.6,-0.8,32.09639],[-0.6,-0.6,33.025664],[-0.6,-0.4,33.932265],[-0.6,-0.2,34.806929],[-0.6,0.0,35.654582],[-0.6,0.2,36.501899],[-0.6,0.4,37.312619],[-0.6,0.6,38.079827],[-0.6,0.8,38.816175],[-0.6,1.0,39.56171],[-0.4,-1.0,31.994113],[-0.4,-0.8,32.912233],[-0.4,-0.6,33.825589],[-0.4,-0.4,34.724248],[-0.4,-0.2,35.600607],[-0.4,0.0,36.455189],[-0.4,0.2,37.286719],[-0.4,0.4,38.091515],[-0.4,0.6,38.867323],[-0.4,0.8,39.623927],[-0.4,1.0,40.374827],[-0.2,-1.0,32.826775],[-0.2,-0.8,33.741658],[-0.2,-0.6,34.649641],[-0.2,-0.4,35.544202],[-0.2,-0.2,36.419667],[-0.2,0.0,37.272546],[-0.2,0.2,38.100865],[-0.2,0.4,38.903736],[-0.2,0.6,39.683405],[-0.2,0.8,40.446508],[-0.2,1.0,41.201573],[0.0,-1.0,33.681624],[0.0,-0.8,34.59669],[0.0,-0.6,35.50432],[0.0,-0.4,36.398555],[0.0,-0.2,37.273853],[0.0,0.0,38.126223],[0.0,0.2,38.953494],[0.0,0.4,39.755529],[0.0,0.6,40.535326],[0.0,0.8,41.299007],[0.0,1.0,42.05412],[0.2,-1.0,34.561764],[0.2,-0.8,35.480128],[0.2,-0.6,36.391842],[0.2,-0.4,37.289477],[0.2,-0.2,38.166784],[0.2,0.0,39.020234],[0.2,0.2,39.847982],[0.2,0.4,40.649011],[0.2,0.6,41.425606],[0.2,0.8,42.184978],[0.2,1.0,42.936562],[0.4,-1.0,35.461701],[0.4,-0.8,36.387248],[0.4,-0.6,37.308767],[0.4,-0.4,38.213908],[0.4,-0.2,39.093443],[0.4,0.0,39.948901],[0.4,0.2,40.779556],[0.4,0.4,41.581175],[0.4,0.6,42.350501],[0.4,0.8,43.098942],[0.4,1.0,43.842415],[0.6,-1.0,36.369244],[0.6,-0.8,37.302867],[0.6,-0.6,38.247594],[0.6,-0.4,39.164734],[0.6,-0.2,40.042592],[0.6,0.0,40.888254],[0.6,0.2,41.737562],[0.6,0.4,42.545089],[0.6,0.6,43.301757],[0.6,0.8,44.022653],[0.6,1.0,44.756981],[0.8,-1.0,37.270454],[0.8,-0.8,38.20877],[0.8,-0.6,39.163482],[0.8,-0.4,40.180626],[0.8,-0.2,40.964877],[0.8,0.0,41.808401],[0.8,0.2,42.664205],[0.8,0.4,43.591201],[0.8,0.6,44.22454],[0.8,0.8,44.934121],[0.8,1.0,45.663399],[1.0,-1.0,38.157539],[1.0,-0.8,39.093856],[1.0,-0.6,40.042222],[1.0,-0.4,40.963081],[1.0,-0.2,41.843991],[1.0,0.0,42.691523],[1.0,0.2,43.541232],[1.0,0.4,44.347597],[1.0,0.6,45.101885],[1.0,0.8,45.820004],[1.0,1.0,46.552317],[1.2,-1.0,39.032006],[1.2,-0.8,39.963241],[1.2,-0.6,40.892282],[1.2,-0.4,41.804945],[1.2,-0.2,42.690453],[1.2,0.0,43.549553],[1.2,0.2,44.380991],[1.2,0.4,45.180252],[1.2,0.6,45.944464],[1.2,0.8,46.686841],[1.2,1.0,47.425736],[1.4,-1.0,39.901796],[1.4,-0.8,40.828939],[1.4,-0.6,41.752435],[1.4,-0.4,42.661317],[1.4,-0.2,43.547209],[1.4,0.0,44.405691],[1.4,0.2,45.23464],[1.4,0.4,46.031949],[1.4,0.6,46.800304],[1.4,0.8,47.549448],[1.4,1.0,48.293486]]},{"id":"E3-2800-fine","L":2.8,"B":2.0,"h":0.1,"area":5.6,"vol":2.2399999999999998,"form":3.84,"weight":53.760000000000005,"force":213.75999999977745,"xMoment":8.000000001028333,"yMoment":16.000000004586617,"avg":38.17142857142857,"low":27.76326530612245,"high":48.57959183673469,"max":[1.4,1.0,48.41024494070082],"min":[-1.4,-1.0,27.75139336769688],"uz":-1.936409797628033,"grid":[[-1.4,-1.0,27.751393],[-1.4,-0.9,28.21413],[-1.4,-0.8,28.67711],[-1.4,-0.7,29.139407],[-1.4,-0.6,29.599857],[-1.4,-0.5,30.057185],[-1.4,-0.4,30.510251],[-1.4,-0.3,30.958247],[-1.4,-0.2,31.40077],[-1.4,-0.1,31.837706],[-1.4,0.0,32.269003],[-1.4,0.1,32.694451],[-1.4,0.2,33.113634],[-1.4,0.3,33.526067],[-1.4,0.4,33.931508],[-1.4,0.5,34.330239],[-1.4,0.6,34.723205],[-1.4,0.7,35.11188],[-1.4,0.8,35.497979],[-1.4,0.9,35.883113],[-1.4,1.0,36.268587],[-1.3,-1.0,28.173809],[-1.3,-0.9,28.636877],[-1.3,-0.8,29.100402],[-1.3,-0.7,29.563429],[-1.3,-0.6,30.024667],[-1.3,-0.5,30.482679],[-1.3,-0.4,30.93618],[-1.3,-0.3,31.384324],[-1.3,-0.2,31.82681],[-1.3,-0.1,32.263719],[-1.3,0.0,32.69517],[-1.3,0.1,33.121015],[-1.3,0.2,33.540719],[-1.3,0.3,33.953569],[-1.3,0.4,34.359082],[-1.3,0.5,34.757425],[-1.3,0.6,35.149613],[-1.3,0.7,35.537327],[-1.3,0.8,35.922513],[-1.3,0.9,36.306957],[-1.3,1.0,36.692007],[-1.2,-1.0,28.596007],[-1.2,-0.9,29.05965],[-1.2,-0.8,29.524168],[-1.2,-0.7,29.988584],[-1.2,-0.6,30.451408],[-1.2,-0.5,30.910805],[-1.2,-0.4,31.365092],[-1.2,-0.3,31.813291],[-1.2,-0.2,32.255354],[-1.2,-0.1,32.691873],[-1.2,0.0,33.12345],[-1.2,0.1,33.550087],[-1.2,0.2,33.971017],[-1.2,0.3,34.384926],[-1.2,0.4,34.790702],[-1.2,0.5,35.18822],[-1.2,0.6,35.578706],[-1.2,0.7,35.964398],[-1.2,0.8,36.347786],[-1.2,0.9,36.730936],[-1.2,1.0,37.115238],[-1.1,-1.0,29.017338],[-1.1,-0.9,29.481759],[-1.1,-0.8,29.947665],[-1.1,-0.7,30.414239],[-1.1,-0.6,30.879733],[-1.1,-0.5,31.341614],[-1.1,-0.4,31.797167],[-1.1,-0.3,32.245033],[-1.1,-0.2,32.685715],[-1.1,-0.1,33.121025],[-1.1,0.0,33.552471],[-1.1,0.1,33.980509],[-1.1,0.2,34.403877],[-1.1,0.3,34.820166],[-1.1,0.4,35.226726],[-1.1,0.5,35.622767],[-1.1,0.6,36.010064],[-1.1,0.7,36.392263],[-1.1,0.8,36.77281],[-1.1,0.9,37.154128],[-1.1,1.0,37.537404],[-1.0,-1.0,29.437086],[-1.0,-0.9,29.902332],[-1.0,-0.8,30.369778],[-1.0,-0.7,30.838964],[-1.0,-0.6,31.308851],[-1.0,-0.5,31.775143],[-1.0,-0.4,32.233154],[-1.0,-0.3,32.679365],[-1.0,-0.2,33.11663],[-1.0,-0.1,33.548966],[-1.0,0.0,33.979967],[-1.0,0.1,34.409852],[-1.0,0.2,34.837949],[-1.0,0.3,35.259245],[-1.0,0.4,35.668269],[-1.0,0.5,36.061168],[-1.0,0.6,36.442647],[-1.0,0.7,36.819011],[-1.0,0.8,37.196079],[-1.0,0.9,37.575338],[-1.0,1.0,37.957513],[-0.9,-1.0,29.85461],[-0.9,-0.9,30.320528],[-0.9,-0.8,30.78922],[-0.9,-0.7,31.260705],[-0.9,-0.6,31.734864],[-0.9,-0.5,32.213416],[-0.9,-0.4,32.674505],[-0.9,-0.3,33.118086],[-0.9,-0.2,33.543701],[-0.9,-0.1,33.972736],[-0.9,0.0,34.403096],[-0.9,0.1,34.834717],[-0.9,0.2,35.267674],[-0.9,0.3,35.704725],[-0.9,0.4,36.117337],[-0.9,0.5,36.506138],[-0.9,0.6,36.87124],[-0.9,0.7,37.241865],[-0.9,0.8,37.615823],[-0.9,0.9,37.993387],[-0.9,1.0,38.374646],[-0.8,-1.0,30.269605],[-0.8,-0.9,30.735857],[-0.8,-0.8,31.205045],[-0.8,-0.7,31.677411],[-0.8,-0.6,32.153664],[-0.8,-0.5,32.635065],[-0.8,-0.4,33.165273],[-0.8,-0.3,33.53966],[-0.8,-0.2,33.962426],[-0.8,-0.1,34.389543],[-0.8,0.0,34.81952],[-0.8,0.1,35.251766],[-0.8,0.2,35.687233],[-0.8,0.3,36.127954],[-0.8,0.4,36.632668],[-0.8,0.5,36.929148],[-0.8,0.6,37.290304],[-0.8,0.7,37.658011],[-0.8,0.8,38.030698],[-0.8,0.9,38.407531],[-0.8,1.0,38.788306],[-0.7,-1.0,30.682319],[-0.7,-0.9,31.148485],[-0.7,-0.8,31.617222],[-0.7,-0.7,32.088587],[-0.7,-0.6,32.562506],[-0.7,-0.5,33.04074],[-0.7,-0.4,33.501468],[-0.7,-0.3,33.944674],[-0.7,-0.2,34.369919],[-0.7,-0.1,34.798602],[-0.7,0.0,35.228643],[-0.7,0.1,35.659988],[-0.7,0.2,36.092727],[-0.7,0.3,36.529629],[-0.7,0.4,36.942163],[-0.7,0.5,37.330944],[-0.7,0.6,37.696054],[-0.7,0.7,38.066669],[-0.7,0.8,38.44054],[-0.7,0.9,38.817876],[-0.7,1.0,39.198706],[-0.6,-1.0,31.093637],[-0.6,-0.9,31.559364],[-0.6,-0.8,32.026883],[-0.6,-0.7,32.495817],[-0.6,-0.6,32.965216],[-0.6,-0.5,33.430869],[-0.6,-0.4,33.888163],[-0.6,-0.3,34.333632],[-0.6,-0.2,34.770168],[-0.6,-0.1,35.20181],[-0.6,0.0,35.632175],[-0.6,0.1,36.061509],[-0.6,0.2,36.489167],[-0.6,0.3,36.910163],[-0.6,0.4,37.319032],[-0.6,0.5,37.711901],[-0.6,0.6,38.093415],[-0.6,0.7,38.469786],[-0.6,0.8,38.84671],[-0.6,0.9,39.225546],[-0.6,1.0,39.606891],[-0.5,-1.0,31.504975],[-0.5,-0.9,31.970076],[-0.5,-0.8,32.436054],[-0.5,-0.7,32.90222],[-0.5,-0.6,33.366963],[-0.5,-0.5,33.827881],[-0.5,-0.4,34.282371],[-0.5,-0.3,34.72915],[-0.5,-0.2,35.168768],[-0.5,-0.1,35.603064],[-0.5,0.0,36.03357],[-0.5,0.1,36.460779],[-0.5,0.2,36.883478],[-0.5,0.3,37.299307],[-0.5,0.4,37.70564],[-0.5,0.5,38.10166],[-0.5,0.6,38.489056],[-0.5,0.7,38.871328],[-0.5,0.8,39.251734],[-0.5,0.9,39.632492],[-0.5,1.0,40.014597],[-0.4,-1.0,31.91803],[-0.4,-0.9,32.382507],[-0.4,-0.8,32.847058],[-0.4,-0.7,33.310878],[-0.4,-0.6,33.772668],[-0.4,-0.5,34.230779],[-0.4,-0.4,34.683677],[-0.4,-0.3,35.130483],[-0.4,-0.2,35.571195],[-0.4,-0.1,36.006418],[-0.4,0.0,36.436772],[-0.4,0.1,36.862299],[-0.4,0.2,37.282311],[-0.4,0.3,37.695583],[-0.4,0.4,38.101057],[-0.4,0.5,38.49859],[-0.4,0.6,38.889291],[-0.4,0.7,39.275194],[-0.4,0.8,39.658525],[-0.4,0.9,40.041064],[-0.4,1.0,40.423935],[-0.3,-1.0,32.334488],[-0.3,-0.9,32.79849],[-0.3,-0.8,33.261968],[-0.3,-0.7,33.724186],[-0.3,-0.6,34.184097],[-0.3,-0.5,34.640507],[-0.3,-0.4,35.092331],[-0.3,-0.3,35.538838],[-0.3,-0.2,35.97976],[-0.3,-0.1,36.415157],[-0.3,0.0,36.845133],[-0.3,0.1,37.269586],[-0.3,0.2,37.688096],[-0.3,0.3,38.100099],[-0.3,0.4,38.505226],[-0.3,0.5,38.903646],[-0.3,0.6,39.296226],[-0.3,0.7,39.684371],[-0.3,0.8,40.069671],[-0.3,0.9,40.453547],[-0.3,1.0,40.837012],[-0.2,-1.0,32.755799],[-0.2,-0.9,33.219548],[-0.2,-0.8,33.682394],[-0.2,-0.7,34.143672],[-0.2,-0.6,34.602509],[-0.2,-0.5,35.057948],[-0.2,-0.4,35.509105],[-0.2,-0.3,35.955311],[-0.2,-0.2,36.396163],[-0.2,-0.1,36.831463],[-0.2,0.0,37.261089],[-0.2,0.1,37.684865],[-0.2,0.2,38.102541],[-0.2,0.3,38.513877],[-0.2,0.4,38.91883],[-0.2,0.5,39.317725],[-0.2,0.6,39.711316],[-0.2,0.7,40.100713],[-0.2,0.8,40.487165],[-0.2,0.9,40.871839],[-0.2,1.0,41.255638],[-0.1,-1.0,33.183027],[-0.1,-0.9,33.646775],[-0.1,-0.8,34.109425],[-0.1,-0.7,34.57035],[-0.1,-0.6,35.028765],[-0.1,-0.5,35.483815],[-0.1,-0.4,35.934703],[-0.1,-0.3,36.380777],[-0.1,-0.2,36.82157],[-0.1,-0.1,37.256774],[-0.1,0.0,37.68617],[-0.1,0.1,38.109565],[-0.1,0.2,38.526786],[-0.1,0.3,38.937742],[-0.1,0.4,39.342537],[-0.1,0.5,39.741563],[-0.1,0.6,40.135537],[-0.1,0.7,40.525433],[-0.1,0.8,40.912342],[-0.1,0.9,41.297302],[-0.1,1.0,41.681146],[0.0,-1.0,33.616777],[0.0,-0.9,34.080788],[0.0,-0.8,34.543663],[0.0,-0.7,35.00478],[0.0,-0.6,35.463356],[0.0,-0.5,35.918552],[0.0,-0.4,36.369576],[0.0,-0.3,36.815769],[0.0,-0.2,37.256647],[0.0,-0.1,37.691875],[0.0,0.0,38.121212],[0.0,0.1,38.544464],[0.0,0.2,38.961478],[0.0,0.3,39.372204],[0.0,0.4,39.77678],[0.0,0.5,40.175622],[0.0,0.6,40.569444],[0.0,0.7,40.959198],[0.0,0.8,41.345948],[0.0,0.9,41.73071],[0.0,1.0,42.114305],[0.1,-1.0,34.057171],[0.1,-0.9,34.521711],[0.1,-0.8,34.985239],[0.1,-0.7,35.447085],[0.1,-0.6,35.906404],[0.1,-0.5,36.362275],[0.1,-0.4,36.813846],[0.1,-0.3,37.260433],[0.1,-0.2,37.70157],[0.1,-0.1,38.136966],[0.1,0.0,38.566423],[0.1,0.1,38.989757],[0.1,0.2,39.406786],[0.1,0.3,39.817399],[0.1,0.4,40.22168],[0.1,0.5,40.620023],[0.1,0.6,41.013176],[0.1,0.7,41.402168],[0.1,0.8,41.788156],[0.1,0.9,42.172239],[0.1,1.0,42.55529],[0.2,-1.0,34.503827],[0.2,-0.9,34.96917],[0.2,-0.8,35.433797],[0.2,-0.7,35.896955],[0.2,-0.6,36.357642],[0.2,-0.5,36.814755],[0.2,-0.4,37.267287],[0.2,-0.3,37.714508],[0.2,-0.2,38.156017],[0.2,-0.1,38.59167],[0.2,0.0,39.021405],[0.2,0.1,39.445072],[0.2,0.2,39.862394],[0.2,0.3,40.273073],[0.2,0.4,40.677012],[0.2,0.5,41.074531],[0.2,0.6,41.466449],[0.2,0.7,41.853996],[0.2,0.8,42.238568],[0.2,0.9,42.621461],[0.2,1.0,43.003665],[0.3,-1.0,34.95586],[0.3,-0.9,35.422277],[0.3,-0.8,35.888488],[0.3,-0.7,36.353626],[0.3,-0.6,36.816425],[0.3,-0.5,37.275436],[0.3,-0.4,37.729352],[0.3,-0.3,38.177334],[0.3,-0.2,38.61915],[0.3,-0.1,39.054989],[0.3,0.0,39.485094],[0.3,0.1,39.909419],[0.3,0.2,40.327486],[0.3,0.3,40.738596],[0.3,0.4,41.142247],[0.3,0.5,41.538574],[0.3,0.6,41.928555],[0.3,0.7,42.313811],[0.3,0.8,42.696192],[0.3,0.9,43.077334],[0.3,1.0,43.458384],[0.4,-1.0,35.411904],[0.4,-0.9,35.879633],[0.4,-0.8,36.347936],[0.4,-0.7,36.81584],[0.4,-0.6,37.281723],[0.4,-0.5,37.743504],[0.4,-0.4,38.199256],[0.4,-0.3,38.647918],[0.4,-0.2,39.089596],[0.4,-0.1,39.525195],[0.4,0.0,39.955634],[0.4,0.1,40.381075],[0.4,0.2,40.800712],[0.4,0.3,41.213018],[0.4,0.4,41.616635],[0.4,0.5,42.011315],[0.4,0.6,42.398347],[0.4,0.7,42.780157],[0.4,0.8,43.159403],[0.4,0.9,43.538189],[0.4,1.0,43.917809],[0.5,-1.0,35.87018],[0.5,-0.9,36.339364],[0.5,-0.8,36.810165],[0.5,-0.7,37.281747],[0.5,-0.6,37.752063],[0.5,-0.5,38.218009],[0.5,-0.4,38.676211],[0.5,-0.3,39.125057],[0.5,-0.2,39.565366],[0.5,-0.1,39.999671],[0.5,0.0,40.430095],[0.5,0.1,40.857386],[0.5,0.2,41.280076],[0.5,0.3,41.695214],[0.5,0.4,42.09948],[0.5,0.5,42.491788],[0.5,0.6,42.874157],[0.5,0.7,43.250856],[0.5,0.8,43.625844],[0.5,0.9,44.00178],[0.5,1.0,44.379802],[0.6,-1.0,36.328676],[0.6,-0.9,36.799269],[0.6,-0.8,37.272655],[0.6,-0.7,37.748414],[0.6,-0.6,38.225365],[0.6,-0.5,38.697983],[0.6,-0.4,39.1602],[0.6,-0.3,39.607474],[0.6,-0.2,40.043734],[0.6,-0.1,40.474427],[0.6,0.0,40.904431],[0.6,0.1,41.334127],[0.6,0.2,41.762734],[0.6,0.3,42.184005],[0.6,0.4,42.591069],[0.6,0.5,42.979014],[0.6,0.6,43.353565],[0.6,0.7,43.722383],[0.6,0.8,44.092482],[0.6,0.9,44.465451],[0.6,1.0,44.84193],[0.7,-1.0,36.785429],[0.7,-0.9,37.257133],[0.7,-0.8,37.732618],[0.7,-0.7,38.212044],[0.7,-0.6,38.695393],[0.7,-0.5,39.185094],[0.7,-0.4,39.652128],[0.7,-0.3,40.096541],[0.7,-0.2,40.517805],[0.7,-0.1,40.944502],[0.7,0.0,41.373883],[0.7,0.1,41.805888],[0.7,0.2,42.240614],[0.7,0.3,42.681496],[0.7,0.4,43.092823],[0.7,0.5,43.475298],[0.7,0.6,43.828941],[0.7,0.7,44.190126],[0.7,0.8,44.555936],[0.7,0.9,44.926524],[0.7,1.0,45.301816],[0.8,-1.0,37.238895],[0.8,-0.9,37.711185],[0.8,-0.8,38.187694],[0.8,-0.7,38.668827],[0.8,-0.6,39.155613],[0.8,-0.5,39.649808],[0.8,-0.4,40.209695],[0.8,-0.3,40.562499],[0.8,-0.2,40.980538],[0.8,-0.1,41.405148],[0.8,0.0,41.834359],[0.8,0.1,42.26737],[0.8,0.2,42.705345],[0.8,0.3,43.150793],[0.8,0.4,43.677089],[0.8,0.5,43.943891],[0.8,0.6,44.292253],[0.8,0.7,44.649428],[0.8,0.8,45.013347],[0.8,0.9,45.38286],[0.8,1.0,45.757595],[0.9,-1.0,37.688252],[0.9,-0.9,38.160516],[0.9,-0.8,38.636733],[0.9,-0.7,39.117016],[0.9,-0.6,39.601291],[0.9,-0.5,40.091927],[0.9,-0.4,40.559853],[0.9,-0.3,41.005069],[0.9,-0.2,41.427017],[0.9,-0.1,41.854256],[0.9,0.0,42.284022],[0.9,0.1,42.716237],[0.9,0.2,43.15099],[0.9,0.3,43.591708],[0.9,0.4,44.002685],[0.9,0.5,44.38465],[0.9,0.6,44.737668],[0.9,0.7,45.098177],[0.9,0.8,45.463336],[0.9,0.9,45.833375],[0.9,1.0,46.208288],[1.0,-1.0,38.133537],[1.0,-0.9,38.605265],[1.0,-0.8,39.080134],[1.0,-0.7,39.557628],[1.0,-0.6,40.036452],[1.0,-0.5,40.510954],[1.0,-0.4,40.974959],[1.0,-0.3,41.423838],[1.0,-0.2,41.861459],[1.0,-0.1,42.293228],[1.0,0.0,42.723996],[1.0,0.1,43.154115],[1.0,0.2,43.582777],[1.0,0.3,44.003718],[1.0,0.4,44.410074],[1.0,0.5,44.796978],[1.0,0.6,45.170247],[1.0,0.7,45.537676],[1.0,0.8,45.906435],[1.0,0.9,46.278271],[1.0,1.0,46.653964],[1.1,-1.0,38.575501],[1.1,-0.9,39.046423],[1.1,-0.8,39.519496],[1.1,-0.7,39.993737],[1.1,-0.6,40.46691],[1.1,-0.5,40.935717],[1.1,-0.4,41.396612],[1.1,-0.3,41.847855],[1.1,-0.2,42.290182],[1.1,-0.1,42.726081],[1.1,0.0,43.157638],[1.1,0.1,43.585565],[1.1,0.2,44.008345],[1.1,0.3,44.422988],[1.1,0.4,44.826172],[1.1,0.5,45.216869],[1.1,0.6,45.59724],[1.1,0.7,45.971761],[1.1,0.8,46.344641],[1.1,0.9,46.718792],[1.1,1.0,47.095567],[1.2,-1.0,39.015305],[1.2,-0.9,39.485414],[1.2,-0.8,39.956836],[1.2,-0.7,40.428383],[1.2,-0.6,40.898164],[1.2,-0.5,41.363818],[1.2,-0.4,41.823177],[1.2,-0.3,42.27501],[1.2,-0.2,42.719327],[1.2,-0.1,43.156998],[1.2,0.0,43.588921],[1.2,0.1,44.015211],[1.2,0.2,44.434989],[1.2,0.3,44.846645],[1.2,0.4,45.248787],[1.2,0.5,45.641233],[1.2,0.6,46.025463],[1.2,0.7,46.404197],[1.2,0.8,46.780454],[1.2,0.9,47.1567],[1.2,1.0,47.534536],[1.3,-1.0,39.454151],[1.3,-0.9,39.923641],[1.3,-0.8,40.393882],[1.3,-0.7,40.863718],[1.3,-0.6,41.331522],[1.3,-0.5,41.795462],[1.3,-0.4,42.253901],[1.3,-0.3,42.705787],[1.3,-0.2,43.150797],[1.3,-0.1,43.589124],[1.3,0.0,44.021028],[1.3,0.1,44.446421],[1.3,0.2,44.864706],[1.3,0.3,45.275032],[1.3,0.4,45.676803],[1.3,0.5,46.070208],[1.3,0.6,46.456467],[1.3,0.7,46.837616],[1.3,0.8,47.215993],[1.3,0.9,47.593721],[1.3,1.0,47.972348],[1.4,-1.0,39.893052],[1.4,-0.9,40.362186],[1.4,-0.8,40.831798],[1.4,-0.7,41.300767],[1.4,-0.6,41.767629],[1.4,-0.5,42.230767],[1.4,-0.4,42.688733],[1.4,-0.3,43.140525],[1.4,-0.2,43.585684],[1.4,-0.1,44.024147],[1.4,0.0,44.45594],[1.4,0.1,44.880892],[1.4,0.2,45.298548],[1.4,0.3,45.708345],[1.4,0.4,46.109989],[1.4,0.5,46.503821],[1.4,0.6,46.890977],[1.4,0.7,47.273239],[1.4,0.8,47.652666],[1.4,0.9,48.031169],[1.4,1.0,48.410245]]}],"belt":[[{"V0":0.0,"U0C":0.0,"L0C":0.0,"D0":0.0,"V1":0.0,"U1C":0.0,"L1C":0.0,"D1":0.0,"V2":0.0,"U2C":0.0,"L2C":0.0,"D2":0.0,"V3":0.0,"U3C":0.0,"L3C":0.0,"D3":0.0,"V4":0.0,"U4C":0.0,"L4C":0.0,"D4":0.0,"V5":0.0,"U5C":0.0,"L5C":0.0,"D5":0.0,"V6":0.0,"U6C":0.0,"L6C":0.0,"D6":0.0,"V7":0.0,"U7C":0.0,"L7C":0.0,"D7":0.0,"V8":0.0,"left":1.0,"right":0.0,"uz":0.0},{"V0":-0.875,"U0C":-0.875,"L0C":-0.0,"D0":1.237436867076,"V1":0.125,"U1C":-0.75,"L1C":0.875,"D1":-0.176776695297,"V2":0.125,"U2C":-0.625,"L2C":0.75,"D2":-0.176776695297,"V3":0.125,"U3C":-0.5,"L3C":0.625,"D3":-0.176776695297,"V4":0.0,"U4C":-0.5,"L4C":0.375,"D4":0.176776695297,"V5":-0.125,"U5C":-0.375,"L5C":0.25,"D5":0.176776695297,"V6":-0.125,"U6C":-0.25,"L6C":0.125,"D6":0.176776695297,"V7":-0.125,"U7C":-0.125,"L7C":0.0,"D7":0.176776695297,"V8":-0.125,"left":0.875,"right":0.125,"uz":-0.082698467419},{"V0":-0.75,"U0C":-0.75,"L0C":-0.0,"D0":1.06066017178,"V1":-0.75,"U1C":-1.5,"L1C":0.75,"D1":1.06066017178,"V2":0.25,"U2C":-1.25,"L2C":1.5,"D2":-0.353553390593,"V3":0.25,"U3C":-1.0,"L3C":1.25,"D3":-0.353553390593,"V4":0.0,"U4C":-1.0,"L4C":0.75,"D4":0.353553390593,"V5":-0.25,"U5C":-0.75,"L5C":0.5,"D5":0.353553390593,"V6":-0.25,"U6C":-0.5,"L6C":0.25,"D6":0.353553390593,"V7":-0.25,"U7C":-0.25,"L7C":0.0,"D7":0.353553390593,"V8":-0.25,"left":0.75,"right":0.25,"uz":-0.158931417597},{"V0":-0.625,"U0C":-0.625,"L0C":-0.0,"D0":0.883883476483,"V1":-0.625,"U1C":-1.25,"L1C":0.625,"D1":0.883883476483,"V2":-0.625,"U2C":-1.875,"L2C":1.25,"D2":0.883883476483,"V3":0.375,"U3C":-1.5,"L3C":1.875,"D3":-0.53033008589,"V4":0.0,"U4C":-1.5,"L4C":1.125,"D4":0.53033008589,"V5":-0.375,"U5C":-1.125,"L5C":0.75,"D5":0.53033008589,"V6":-0.375,"U6C":-0.75,"L6C":0.375,"D6":0.53033008589,"V7":-0.375,"U7C":-0.375,"L7C":0.0,"D7":0.53033008589,"V8":-0.375,"left":0.625,"right":0.375,"uz":-0.222233333292},{"V0":-0.5,"U0C":-0.5,"L0C":-0.0,"D0":0.707106781187,"V1":-0.5,"U1C":-1.0,"L1C":0.5,"D1":0.707106781187,"V2":-0.5,"U2C":-1.5,"L2C":1.0,"D2":0.707106781187,"V3":-0.5,"U3C":-2.0,"L3C":1.5,"D3":0.707106781187,"V4":0.0,"U4C":-2.0,"L4C":1.5,"D4":0.707106781187,"V5":-0.5,"U5C":-1.5,"L5C":1.0,"D5":0.707106781187,"V6":-0.5,"U6C":-1.0,"L6C":0.5,"D6":0.707106781187,"V7":-0.5,"U7C":-0.5,"L7C":0.0,"D7":0.707106781187,"V8":-0.5,"left":0.5,"right":0.5,"uz":-0.266138697263},{"V0":-0.375,"U0C":-0.375,"L0C":-0.0,"D0":0.53033008589,"V1":-0.375,"U1C":-0.75,"L1C":0.375,"D1":0.53033008589,"V2":-0.375,"U2C":-1.125,"L2C":0.75,"D2":0.53033008589,"V3":-0.375,"U3C":-1.5,"L3C":1.125,"D3":0.53033008589,"V4":0.0,"U4C":-1.5,"L4C":1.875,"D4":-0.53033008589,"V5":0.375,"U5C":-1.875,"L5C":1.25,"D5":0.883883476483,"V6":-0.625,"U6C":-1.25,"L6C":0.625,"D6":0.883883476483,"V7":-0.625,"U7C":-0.625,"L7C":0.0,"D7":0.883883476483,"V8":-0.625,"left":0.375,"right":0.625,"uz":-0.222233333292},{"V0":-0.25,"U0C":-0.25,"L0C":-0.0,"D0":0.353553390593,"V1":-0.25,"U1C":-0.5,"L1C":0.25,"D1":0.353553390593,"V2":-0.25,"U2C":-0.75,"L2C":0.5,"D2":0.353553390593,"V3":-0.25,"U3C":-1.0,"L3C":0.75,"D3":0.353553390593,"V4":0.0,"U4C":-1.0,"L4C":1.25,"D4":-0.353553390593,"V5":0.25,"U5C":-1.25,"L5C":1.5,"D5":-0.353553390593,"V6":0.25,"U6C":-1.5,"L6C":0.75,"D6":1.06066017178,"V7":-0.75,"U7C":-0.75,"L7C":0.0,"D7":1.06066017178,"V8":-0.75,"left":0.25,"right":0.75,"uz":-0.158931417597},{"V0":-0.125,"U0C":-0.125,"L0C":-0.0,"D0":0.176776695297,"V1":-0.125,"U1C":-0.25,"L1C":0.125,"D1":0.176776695297,"V2":-0.125,"U2C":-0.375,"L2C":0.25,"D2":0.176776695297,"V3":-0.125,"U3C":-0.5,"L3C":0.375,"D3":0.176776695297,"V4":0.0,"U4C":-0.5,"L4C":0.625,"D4":-0.176776695297,"V5":0.125,"U5C":-0.625,"L5C":0.75,"D5":-0.176776695297,"V6":0.125,"U6C":-0.75,"L6C":0.875,"D6":-0.176776695297,"V7":0.125,"U7C":-0.875,"L7C":0.0,"D7":1.237436867076,"V8":-0.875,"left":0.125,"right":0.875,"uz":-0.082698467419},{"V0":0.0,"U0C":0.0,"L0C":0.0,"D0":0.0,"V1":0.0,"U1C":0.0,"L1C":0.0,"D1":0.0,"V2":0.0,"U2C":0.0,"L2C":0.0,"D2":0.0,"V3":0.0,"U3C":0.0,"L3C":0.0,"D3":0.0,"V4":0.0,"U4C":0.0,"L4C":0.0,"D4":0.0,"V5":0.0,"U5C":0.0,"L5C":0.0,"D5":0.0,"V6":0.0,"U6C":0.0,"L6C":0.0,"D6":0.0,"V7":0.0,"U7C":0.0,"L7C":0.0,"D7":0.0,"V8":0.0,"left":0.0,"right":1.0,"uz":0.0}],[{"V0":0.0,"U0C":0.0,"L0C":0.0,"D0":0.0,"V1":0.0,"U1C":0.0,"L1C":0.0,"D1":0.0,"V2":0.0,"U2C":0.0,"L2C":0.0,"D2":0.0,"V3":0.0,"U3C":0.0,"L3C":0.0,"D3":0.0,"V4":0.0,"U4C":0.0,"L4C":0.0,"D4":0.0,"V5":0.0,"U5C":0.0,"L5C":0.0,"D5":0.0,"V6":0.0,"U6C":0.0,"L6C":0.0,"D6":0.0,"V7":0.0,"U7C":0.0,"L7C":0.0,"D7":0.0,"V8":0.0,"left":1.0,"right":0.0,"uz":0.0},{"V0":0.0,"U0C":0.0,"L0C":0.875,"D0":-1.237436867076,"V1":0.875,"U1C":-0.875,"L1C":0.75,"D1":0.176776695297,"V2":-0.125,"U2C":-0.75,"L2C":0.625,"D2":0.176776695297,"V3":-0.125,"U3C":-0.625,"L3C":0.5,"D3":0.176776695297,"V4":0.0,"U4C":-0.375,"L4C":0.5,"D4":-0.176776695297,"V5":0.125,"U5C":-0.25,"L5C":0.375,"D5":-0.176776695297,"V6":0.125,"U6C":-0.125,"L6C":0.25,"D6":-0.176776695297,"V7":0.125,"U7C":0.0,"L7C":0.125,"D7":-0.176776695297,"V8":0.0,"left":0.875,"right":0.125,"uz":-0.082698467419},{"V0":0.0,"U0C":0.0,"L0C":0.75,"D0":-1.06066017178,"V1":0.75,"U1C":-0.75,"L1C":1.5,"D1":-1.06066017178,"V2":0.75,"U2C":-1.5,"L2C":1.25,"D2":0.353553390593,"V3":-0.25,"U3C":-1.25,"L3C":1.0,"D3":0.353553390593,"V4":0.0,"U4C":-0.75,"L4C":1.0,"D4":-0.353553390593,"V5":0.25,"U5C":-0.5,"L5C":0.75,"D5":-0.353553390593,"V6":0.25,"U6C":-0.25,"L6C":0.5,"D6":-0.353553390593,"V7":0.25,"U7C":0.0,"L7C":0.25,"D7":-0.353553390593,"V8":0.0,"left":0.75,"right":0.25,"uz":-0.158931417597},{"V0":0.0,"U0C":0.0,"L0C":0.625,"D0":-0.883883476483,"V1":0.625,"U1C":-0.625,"L1C":1.25,"D1":-0.883883476483,"V2":0.625,"U2C":-1.25,"L2C":1.875,"D2":-0.883883476483,"V3":0.625,"U3C":-1.875,"L3C":1.5,"D3":0.53033008589,"V4":0.0,"U4C":-1.125,"L4C":1.5,"D4":-0.53033008589,"V5":0.375,"U5C":-0.75,"L5C":1.125,"D5":-0.53033008589,"V6":0.375,"U6C":-0.375,"L6C":0.75,"D6":-0.53033008589,"V7":0.375,"U7C":0.0,"L7C":0.375,"D7":-0.53033008589,"V8":0.0,"left":0.625,"right":0.375,"uz":-0.222233333292},{"V0":0.0,"U0C":0.0,"L0C":0.5,"D0":-0.707106781187,"V1":0.5,"U1C":-0.5,"L1C":1.0,"D1":-0.707106781187,"V2":0.5,"U2C":-1.0,"L2C":1.5,"D2":-0.707106781187,"V3":0.5,"U3C":-1.5,"L3C":2.0,"D3":-0.707106781187,"V4":1.0,"U4C":-1.5,"L4C":2.0,"D4":-0.707106781187,"V5":0.5,"U5C":-1.0,"L5C":1.5,"D5":-0.707106781187,"V6":0.5,"U6C":-0.5,"L6C":1.0,"D6":-0.707106781187,"V7":0.5,"U7C":0.0,"L7C":0.5,"D7":-0.707106781187,"V8":0.0,"left":0.5,"right":0.5,"uz":-0.27422931215},{"V0":0.0,"U0C":0.0,"L0C":0.375,"D0":-0.53033008589,"V1":0.375,"U1C":-0.375,"L1C":0.75,"D1":-0.53033008589,"V2":0.375,"U2C":-0.75,"L2C":1.125,"D2":-0.53033008589,"V3":0.375,"U3C":-1.125,"L3C":1.5,"D3":-0.53033008589,"V4":0.0,"U4C":-1.875,"L4C":1.5,"D4":0.53033008589,"V5":0.625,"U5C":-1.25,"L5C":1.875,"D5":-0.883883476483,"V6":0.625,"U6C":-0.625,"L6C":1.25,"D6":-0.883883476483,"V7":0.625,"U7C":0.0,"L7C":0.625,"D7":-0.883883476483,"V8":0.0,"left":0.375,"right":0.625,"uz":-0.222233333292},{"V0":0.0,"U0C":0.0,"L0C":0.25,"D0":-0.353553390593,"V1":0.25,"U1C":-0.25,"L1C":0.5,"D1":-0.353553390593,"V2":0.25,"U2C":-0.5,"L2C":0.75,"D2":-0.353553390593,"V3":0.25,"U3C":-0.75,"L3C":1.0,"D3":-0.353553390593,"V4":0.0,"U4C":-1.25,"L4C":1.0,"D4":0.353553390593,"V5":-0.25,"U5C":-1.5,"L5C":1.25,"D5":0.353553390593,"V6":0.75,"U6C":-0.75,"L6C":1.5,"D6":-1.06066017178,"V7":0.75,"U7C":0.0,"L7C":0.75,"D7":-1.06066017178,"V8":0.0,"left":0.25,"right":0.75,"uz":-0.158931417597},{"V0":0.0,"U0C":0.0,"L0C":0.125,"D0":-0.176776695297,"V1":0.125,"U1C":-0.125,"L1C":0.25,"D1":-0.176776695297,"V2":0.125,"U2C":-0.25,"L2C":0.375,"D2":-0.176776695297,"V3":0.125,"U3C":-0.375,"L3C":0.5,"D3":-0.176776695297,"V4":0.0,"U4C":-0.625,"L4C":0.5,"D4":0.176776695297,"V5":-0.125,"U5C":-0.75,"L5C":0.625,"D5":0.176776695297,"V6":-0.125,"U6C":-0.875,"L6C":0.75,"D6":0.176776695297,"V7":0.875,"U7C":0.0,"L7C":0.875,"D7":-1.237436867076,"V8":0.0,"left":0.125,"right":0.875,"uz":-0.082698467419},{"V0":0.0,"U0C":0.0,"L0C":0.0,"D0":0.0,"V1":0.0,"U1C":0.0,"L1C":0.0,"D1":0.0,"V2":0.0,"U2C":0.0,"L2C":0.0,"D2":0.0,"V3":0.0,"U3C":0.0,"L3C":0.0,"D3":0.0,"V4":0.0,"U4C":0.0,"L4C":0.0,"D4":0.0,"V5":0.0,"U5C":0.0,"L5C":0.0,"D5":0.0,"V6":0.0,"U6C":0.0,"L6C":0.0,"D6":0.0,"V7":0.0,"U7C":0.0,"L7C":0.0,"D7":0.0,"V8":0.0,"left":0.0,"right":1.0,"uz":0.0}]]};
+const R2= {"N":[32.14297891421774,33.49964558088441,35.195478914217745],"truss":{"pratt":{"mass":1318,"sag":17.7,"m":{"L0C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U0C":[-64.05,-70.9995,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D0":[90.58,-0.0,100.408425,256,24.388663808377736,292.005,1,"L76x76x6.4"],"L1C":[64.05,-0.0,70.9995,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U1C":[-109.8,-121.713375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D1":[64.7,-0.0,73.62950000000001,256,24.388663808377736,292.005,1,"L76x76x6.4"],"L2C":[109.8,-0.0,121.713375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U2C":[-137.25,-152.141625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D2":[38.82,-0.0,48.759675,256,24.388663808377736,292.005,1,"L76x76x6.4"],"L3C":[137.25,-0.0,152.141625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U3C":[-146.4,-162.2845,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D3":[12.94,-6.6258799999999995,25.799149999999997,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L4C":[137.25,-0.0,152.141625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U4C":[-146.4,-162.2845,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D4":[12.94,-6.6258799999999995,25.799149999999997,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L5C":[109.8,-0.0,121.713375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U5C":[-137.25,-152.141625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D5":[38.82,-0.0,48.759675,256,24.388663808377736,292.005,1,"L76x76x6.4"],"L6C":[64.05,-0.0,70.9995,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U6C":[-109.8,-121.713375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D6":[64.7,-0.0,73.62950000000001,256,24.388663808377736,292.005,1,"L76x76x6.4"],"L7C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U7C":[-64.05,-70.9995,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D7":[90.58,-0.0,100.408425,256,24.388663808377736,292.005,1,"L76x76x6.4"],"V0":[-64.05,-71.657375,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V1":[-45.75,-53.056625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V2":[-27.45,-35.471125,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V3":[-9.15,-19.235500000000002,3.970439999999999,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V4":[0.0,-0.8035000000000001,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V5":[-9.15,-19.235500000000002,3.970439999999999,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V6":[-27.45,-35.471125,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V7":[-45.75,-53.056625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V8":[-64.05,-71.657375,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"]}},"howe":{"mass":1318,"sag":17.7,"m":{"L0C":[64.05,-0.0,70.9995,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U0C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D0":[-90.58,-100.408425,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L1C":[109.8,-0.0,121.713375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U1C":[-64.05,-70.9995,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D1":[-64.7,-73.62950000000001,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L2C":[137.25,-0.0,152.141625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U2C":[-109.8,-121.713375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D2":[-38.82,-48.759675,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L3C":[146.4,-0.0,162.2845,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U3C":[-137.25,-152.141625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D3":[-12.94,-25.799149999999997,6.6258799999999995,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L4C":[146.4,-0.0,162.2845,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U4C":[-137.25,-152.141625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D4":[-12.94,-25.799149999999997,6.6258799999999995,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L5C":[137.25,-0.0,152.141625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U5C":[-109.8,-121.713375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D5":[-38.82,-48.759675,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L6C":[109.8,-0.0,121.713375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U6C":[-64.05,-70.9995,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D6":[-64.7,-73.62950000000001,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"L7C":[64.05,-0.0,70.9995,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U7C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D7":[-90.58,-100.408425,0.0,256,24.388663808377736,292.005,0,"L76x76x6.4"],"V0":[0.0,-0.468625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V1":[64.05,-0.0,70.006625,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V2":[45.75,-0.0,51.071125,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V3":[27.45,-0.0,33.4855,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V4":[18.3,-0.0,19.1035,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V5":[27.45,-0.0,33.4855,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V6":[45.75,-0.0,51.071125,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V7":[64.05,-0.0,70.006625,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V8":[0.0,-0.468625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"]}},"pratt_alt":{"mass":1381,"sag":16.9,"m":{"L0C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U0C":[-64.05,-71.32387499999999,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D0":[90.58,-0.0,100.867175,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L1C":[64.05,-0.0,71.32387499999999,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U1C":[-109.8,-122.2695,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D1":[64.7,-0.0,73.95725,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L2C":[109.8,-0.0,122.2695,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U2C":[-137.25,-152.836875,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D2":[38.82,-0.0,48.9563,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L3C":[137.25,-0.0,152.836875,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U3C":[-146.4,-163.026,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D3":[12.94,-6.5786299999999995,25.864775,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L4C":[137.25,-0.0,152.836875,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U4C":[-146.4,-163.026,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D4":[12.94,-6.5786299999999995,25.864775,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L5C":[109.8,-0.0,122.2695,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U5C":[-137.25,-152.836875,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D5":[38.82,-0.0,48.9563,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L6C":[64.05,-0.0,71.32387499999999,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U6C":[-109.8,-122.2695,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D6":[64.7,-0.0,73.95725,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"L7C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U7C":[-64.05,-71.32387499999999,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D7":[90.58,-0.0,100.867175,179,54.69633285036891,333.9,1,"HSS64x64x4.8"],"V0":[-64.05,-72.02812499999999,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V1":[-45.75,-53.33475,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V2":[-27.45,-35.6565,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V3":[-9.15,-19.32825,3.9036599999999995,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V4":[0.0,-0.82275,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V5":[-9.15,-19.32825,3.9036599999999995,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V6":[-27.45,-35.6565,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V7":[-45.75,-53.33475,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"],"V8":[-64.05,-72.02812499999999,0.0,127,99.48589288159538,333.9,1,"HSS64x64x4.8"]}},"howe_alt":{"mass":1484,"sag":15.8,"m":{"L0C":[64.05,-0.0,71.889625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U0C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D0":[-90.58,-101.66729999999998,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L1C":[109.8,-0.0,123.239375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U1C":[-64.05,-71.889625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D1":[-64.7,-74.52875,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L2C":[137.25,-0.0,154.04925,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U2C":[-109.8,-123.239375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D2":[-38.82,-49.2993,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L3C":[146.4,-0.0,164.31925,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U3C":[-137.25,-154.04925,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D3":[-12.94,-25.979025,6.49637,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L4C":[146.4,-0.0,164.31925,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U4C":[-137.25,-154.04925,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D4":[-12.94,-25.979025,6.49637,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L5C":[137.25,-0.0,154.04925,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U5C":[-109.8,-123.239375,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D5":[-38.82,-49.2993,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L6C":[109.8,-0.0,123.239375,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U6C":[-64.05,-71.889625,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D6":[-64.7,-74.52875,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"L7C":[64.05,-0.0,71.889625,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"U7C":[0.0,-0.0,0.0,78,418.2317172008596,730.8,1,"HSS102x102x6.4"],"D7":[-90.58,-101.66729999999998,0.0,125,149.00546400164248,488.25,1,"HSS89x89x4.8"],"V0":[0.0,-0.468625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V1":[64.05,-0.0,70.76975,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V2":[45.75,-0.0,51.579750000000004,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V3":[27.45,-0.0,33.739875,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V4":[18.3,-0.0,19.1035,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V5":[27.45,-0.0,33.739875,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V6":[45.75,-0.0,51.579750000000004,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V7":[64.05,-0.0,70.76975,191,42.7186758703493,292.005,1,"L76x76x6.4"],"V8":[0.0,-0.468625,0.0,191,42.7186758703493,292.005,1,"L76x76x6.4"]}}}};
 'use strict';
 const $=id=>document.getElementById(id);
 const add=(p,q)=>p.map((x,i)=>x+q[i]), mul=(a,k)=>a.map(x=>x*k),sub=(a,b)=>add(a,mul(b,-1)), cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x],unit=p=>mul(p,1/Math.hypot(...p)),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
@@ -878,7 +1004,7 @@ function build(){
  if(idx===0){
   for(let y of [-1.5,1.5]){
    for(let x of [-3,3]){
-    // Presentation geometry only. S-401 checks one footing, separately from the frame.
+    // S-401 uses the same 1.10 m pad at all four posts.
     pad(x,y,-.30,1.10,1.10,.30,[165,175,186]);
     prism([x,y,0],[x,y,3],.127,.127,ink);
     angle([x,y,0],[-x,y,3],.0635,web);angle([x,y,0],[x,-y,3],.0635,web)
@@ -976,7 +1102,7 @@ function draw(){
  ratio=Math.min(2,Math.max(gl?1.6:1,window.devicePixelRatio));let W=Math.round(w*ratio),H=Math.round(h*ratio);
  if(W!==can.width||H!==can.height){can.width=W;can.height=H}
  let r=[Math.cos(az),Math.sin(az),0],u=[-Math.sin(az)*Math.sin(el),Math.cos(az)*Math.sin(el),Math.cos(el)],depth=cross(r,u);
- const ext=idx===0?[3.55,2.05,2.22]:idx===1?(isBelt()?[12.89,1.99,2.30]:[12.22,.22,1.9]):[1.43,1.03,.718]
+ const ext=idx===0?[3.55,2.05,2.22]:idx===1?(isBelt()?[12.89,1.57,2.30]:[12.22,.22,1.9]):[1.43,1.03,.718]
  const span=v=>2*(Math.abs(v[0])*ext[0]+Math.abs(v[1])*ext[1]+Math.abs(v[2])*ext[2])
  const baseScale=Math.min(w/[8.1,isBelt()?25.4:26.8,3.85][idx],h/[6.33,isBelt()?14.25:13.3,2.84][idx])
  let scale=zoom*(detail?baseScale:Math.min(baseScale,(w-26)/span(r),(h-(idx===0?44:28))/span(u))),a=mul(r,scale*2/w),b=mul(u,scale*2/h),z=mul(depth,-1/42);
@@ -1046,7 +1172,7 @@ function gantry(){
  const beam=[39,67,106],tie=[84,110,153],metal=[153,171,179],rubber=[49,60,67],sun=[243,176,48],dark=[27,53,70];
  const color=(id,c)=>!forceTint?c:live[id]>.005?teal:live[id]<-.005?orange:grey;
  for(let side of [-1,1]){
-  let y=side*1.8,u=i=>[3*i-12,y,3],l=i=>[3*i-12,y,0];
+  let y=side*1,u=i=>[3*i-12,y,3],l=i=>[3*i-12,y,0];
   for(let i=0;i<=8;i++){
    prism(l(i),u(i),.09,.09,color('V'+i,tie));
    if(i<8){
@@ -1059,47 +1185,47 @@ function gantry(){
   for(let x of [-12,12]){
    pad(x,y,-.84,1.26,1.12,.56,[165,181,188]);pad(x,y,-.28,.7,.62,.11,dark);pad(x,y,-.17,.44,.46,.14,sun)
   }
-  pad(0,side*.94,.18,24,.12,.25,ink);
-  pad(0,side*.94,.43,24,.14,.05,sun);
-  for(let i=-11;i<=11;i+=1)pad(i,side*.94,.47,.075,.11,.29,metal);
-  pad(0,side*.94,.745,24,.085,.065,metal)
+  pad(0,side*.47,.18,24,.07,.25,ink);
+  pad(0,side*.47,.43,24,.08,.05,sun);
+  for(let i=-11;i<=11;i+=1)pad(i,side*.47,.47,.075,.06,.29,metal);
+  pad(0,side*.47,.745,24,.05,.065,metal)
  }
  for(let i=-12;i<=12;i+=3){
-  wide([i,-1.8,0],[i,1.8,0],.155,.29,.024,ink);
-  prism([i,-1.8,3],[i,1.8,3],.085,.09,web);
-  if(i!==12)prism([i,1.8*(i%2===0?1:-1),-.09],[i+3,1.8*(i%2===0?-1:1),-.09],.06,.06,tie)
+  wide([i,-1,0],[i,1,0],.155,.29,.024,ink);
+  prism([i,-1,3],[i,1,3],.085,.09,web);
+  if(i!==12)prism([i,(i%2===0?1:-1),-.09],[i+3,(i%2===0?-1:1),-.09],.06,.06,tie)
  }
- pad(0,0,.275,24,1.68,.045,rubber);
+ pad(0,0,.275,24,.84,.045,rubber);
  for(let x of [-12,12]){
-  drum(x,.57,.295,1.68,rubber);
-  drum(x,.57,.228,1.86,sun);drum(x,.57,.093,2.18,ink)
+  drum(x,.57,.295,.84,rubber);
+  drum(x,.57,.228,.92,sun);drum(x,.57,.093,1.1,ink)
  }
  for(let x=-11.5;x<12;x+=1){
-  prism([x,-1,.71],[x,1,.71],.18,.185,metal)
+  prism([x,-.48,.71],[x,.48,.71],.18,.185,metal)
  }
- pad(0,0,.8,24,1.68,.065,rubber);
- for(let s of [-1,1])pad(0,s*.805,.865,24,.05,.009,[204,163,79])
+ pad(0,0,.8,24,.84,.065,rubber);
+ for(let s of [-1,1])pad(0,s*.395,.865,24,.035,.009,[204,163,79])
 }
 function beltBuild(){
  const stamp=alt+':'+forceTint+':'+(forceTint?Object.keys(DATA.T[alt].forces).map(k=>Math.abs(live[k])<=.005?0:Math.sign(live[k])).join(','):'');
  if(stamp!==staticHash){gantry();staticPart=points;staticHash=stamp}
  points=gl?[]:staticPart.slice();
- for(let i=-12+(beltShift%1+1)%1;i<11.99;i++)pad(i,0,.865,.018,1.53,.009,[88,102,109]);
+ for(let i=-12+(beltShift%1+1)%1;i<11.99;i++)pad(i,0,.865,.018,.75,.009,[88,102,109]);
  for(let obj of truck){
-  let x=obj.x-12,h=1.04,panel=obj.id===selected?[236,140,46]:[194,126,64],trim=[116,75,40],band=[44,65,76];
-  pad(x,0,.876,1.56,1.39,.105,trim);pad(x,0,.981,1.44,1.32,h,panel);
+  let x=obj.x-12,h=.74,panel=obj.id===selected?[236,140,46]:[194,126,64],trim=[116,75,40],band=[44,65,76];
+  pad(x,0,.876,1.2,.74,.105,trim);pad(x,0,.981,1.1,.69,h,panel);
   for(let s of [-1,1]){
-   pad(x,0,1.005+(s+1)*.45,1.48,1.35,.083,[252,188,92]);
-   pad(x+.47*s,0,.979,.065,1.375,h+.063,band)
+   pad(x,0,1.005+(s+1)*.31,1.13,.71,.07,[252,188,92]);
+   pad(x+.36*s,0,.979,.055,.725,h+.05,band)
   }
-  pad(x,-.665,1.36,.43,.014,.27,[251,239,195]);
-  pad(x+.025,0,2.022,.31,.37,.01,[252,233,186]);
-  for(let k=1;k<4;k++)pad(x,-.678,1.38+.045*k,.33,.008,.013,trim);
+  pad(x,-.351,1.24,.36,.014,.24,[251,239,195]);
+  pad(x+.02,0,1.722,.26,.3,.01,[252,233,186]);
+  for(let k=1;k<4;k++)pad(x,-.361,1.255+.045*k,.28,.008,.013,trim);
   if(obj.id===selected){
-   tag([x,0,2.58],obj.p+' kN','#963a10')
+   tag([x,0,2.25],obj.p+' kN','#963a10')
   }
  }
- if(!detail){tag([-12,1.8,-1.25],'L0','#12334f');tag([12,-1.8,-1.46],'L8','#12334f')}
+ if(!detail){tag([-12,1,-1.25],'L0','#12334f');tag([12,-1,-1.46],'L8','#12334f')}
 }
 function statsBelt(){
  live=responseFor(alt,truck);
@@ -1112,9 +1238,9 @@ function statsBelt(){
  $('play').textContent=rolling?'Ⅱ  Pause':'▶  Run belt';
  $('play').setAttribute('aria-pressed',rolling);
  $('play').disabled=!num||Math.max(...truck.map(t=>t.x))-Math.min(...truck.map(t=>t.x))>=23.999;
- for(let [k,x] of [['lrx',live.left],['rrx',live.right],['beamres',live.U3C],['drift',live.uz]])$(k).textContent=fmt(x,k==='drift'?3:2)+(k==='drift'?' mm':' kN');
+ for(let [k,x] of [['lrx',live.left],['rrx',live.right],['beamres',live.U3C],['drift',live.uz]])$(k).textContent=fmt(x,2)+(k==='drift'?' mm':' kN');
  $('applied').textContent=Array.from(live.weights,(x,i)=>x>.004?'L'+i+' · '+fmt(x)+' kN':'').filter(Boolean).join('    /    ')||'Belt empty';
- if($('legend').dataset.tinted!==String(forceTint)){$('legend').dataset.tinted=String(forceTint);$('legend').innerHTML=forceTint?'<b class="vstyle0">Tension</b> · <b class="vstyle1">Compression</b> · Grey ≈ zero · Payload only':'Twin trusses · Illustrative 3.6 m spacing · Centred belt';}
+ if($('legend').dataset.tinted!==String(forceTint)){$('legend').dataset.tinted=String(forceTint);$('legend').innerHTML=forceTint?'<b class="vstyle0">Tension</b> · <b class="vstyle1">Compression</b> · Grey ≈ zero · Payload only':'Two trusses, 2.0 m apart · Belt on the centreline';}
  if(detail)focus[0]=v?v.x-12:0;if(!rolling)$('beltSummary').textContent=live.sum+' kN payload. Left reaction '+$('lrx').textContent+', right reaction '+$('rrx').textContent+', chord force '+$('beamres').textContent+', vertical movement '+$('drift').textContent+'.';
 }
 function tabsBelt(){
@@ -1173,9 +1299,9 @@ function beltSetup(){
 
 
 const studies=[
-{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'I followed the loads from three joists to one W310×39 girder. Static equilibrium and SAP2000 both give 53.47 kN·m at midspan under service loads.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. Only B/1 has a separate hand check for the 1.10 m square pad. The other pads are illustrative.</span>',labels:['W310×39'],axes:['Pair mass','Service sag','Service moment','End reaction'],pdf:'01-Platform'},
-{kind:'Truss · 24 m span',title:'24 m conveyor gallery truss',code:'02 / 24 m · 8 panels',desc:'Move a load along the conveyor and watch the reactions change. Open the force diagram to compare the Pratt and Howe trusses under a uniform load.',legend:'ULS　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · ULS','U3–U4 · ULS','L4 vertical · SLS','Net mass per plane'],pdf:'02-Gallery'},
-{kind:'Concrete · Mat foundations',title:'Concrete equipment foundation',code:'03 / 400 mm mat · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area, reducing peak pressure by 20.92 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
+{kind:'Girders · 6 m span',title:'Steel maintenance platform',code:'01 / 6 × 3 m · 19 members',desc:'I followed the loads from three joists to one W310×39 girder. A hand calculation and SAP2000 both give 53.47 kN·m at midspan under service loads. The footing check below treats the braces as tension-only.',legend:'<b class="vstyle0">Blue girders</b> · Equipment loads in orange<span class="baseNote"><span id="baseKey">Four pinned steel bases.</span> The steel analysis stops at the pins. The 1.10 m trial pad is repeated at all four corners for illustration.</span>',labels:['W310×39'],axes:['Pair mass','Service sag','Service moment','End reaction'],pdf:'01-Platform'},
+{kind:'Truss · 24 m span',title:'24 m conveyor gallery truss',code:'02 / 24 m · 8 panels',desc:'Compare the Pratt and Howe layouts, or move a load along the conveyor. The 6.10 kN/m force diagram excludes truss self-weight. The service sag and member checks include it.',legend:'6.10 kN/m　 <b class="vstyle0">+ Tension</b>　 <b class="vstyle2">− Compression</b>　 Grey ≈ zero',labels:['Pratt','Howe'],axes:['Outer diagonal · 6.10 kN/m','U3–U4 · 6.10 kN/m','L4 sag with self-weight','Original members that do not work'],pdf:'02-Gallery'},
+{kind:'Concrete · Mat foundations',title:'Concrete equipment foundation',code:'03 / 400 mm mat · 4 loads',desc:'The larger mat needs 0.704 m³ more concrete. It spreads the load over a wider area and lowers the peak pressure from 69.50 to 48.58 kPa in the rigid base calculation.',legend:'Top pressure <span class="scale">25 <i class="stripe"></i> 72 kPa</span>',labels:['2.4 × 1.6 m','2.8 × 2.0 m'],axes:['Rigid peak','Shell peak','Concrete volume','Four formed sides'],pdf:'03-Equipment'}
 ];
 function setStudy(n,s){
  if(n===0)s=0;
@@ -1186,52 +1312,84 @@ function setStudy(n,s){
  $('legend').innerHTML=d.legend;delete $('legend').dataset.tinted;
  document.querySelectorAll('.tabs button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===idx);b.setAttribute('aria-selected',i===idx);b.tabIndex=i===idx?0:-1;$('case').setAttribute('aria-labelledby','tab-'+(idx+1))});
  ['base','alternate'].forEach((id,i)=>{$(id).textContent=d.labels[i]||"";$(id).setAttribute('aria-pressed',s===i)});
- let vals=[[p.mass.toFixed(1)+' kg',p.SLS.sag.toFixed(3)+' mm',p.SLS.moment.toFixed(3)+' kN·m',p.SLS.shear.toFixed(3)+' kN'],[(q.enddiag>0?'+':'')+q.enddiag.toFixed(2)+' kN',q.axial.toFixed(2)+' kN',q.mid.toFixed(3)+' mm','1,317.3 kg'],[f.high.toFixed(2)+' kPa',f.max[2].toFixed(2)+' kPa',f.vol.toFixed(3)+' m³',f.form.toFixed(3)+' m²']][idx];
+ let vals=[[p.mass.toFixed(1)+' kg',p.SLS.sag.toFixed(2)+' mm',p.SLS.moment.toFixed(2)+' kN·m',p.SLS.shear.toFixed(2)+' kN'],[(q.enddiag>0?'+':'')+q.enddiag.toFixed(2)+' kN',q.axial.toFixed(2)+' kN',R2.truss[s?'howe':'pratt'].sag.toFixed(1)+' mm',failCount(s,0)+' of 33'],[f.high.toFixed(2)+' kPa',f.max[2].toFixed(2)+' kPa',f.vol.toFixed(3)+' m³',f.form.toFixed(2)+' m²']][idx];
  $('stats').innerHTML=vals.map((v,i)=>'<div><strong>'+v+'</strong><span>'+d.axes[i]+'</span></div>').join('');
  $('download').href=d.pdf+'.pdf';showNotes(n);
  $('view').setAttribute('aria-label',d.title+' · '+d.labels[alt]+'. Drag or use arrow keys to rotate. Plus and minus zoom. Home resets.');
  setExtra(n,s);beltSetup();credit(n);home(false)
 }
+const memberName=k=>k.endsWith('C')?k.slice(0,2)+'–'+k[0]+(+k[1]+1):k
+function memberCheck(s,sized,k){
+ const [f,cmax,tmax,kl,cr,tr,ok,sec]=R2.truss[(s?'howe':'pratt')+(sized?'_alt':'')].m[k]
+ const c=Math.max(0,-cmax),t=Math.max(0,tmax),uc=c/cr,ut=t/tr,comp=uc>=ut
+ return {f,sec,kl,comp,force:comp?c:t,res:comp?cr:tr,ratio:Math.max(uc,ut),slender:!ok&&c>.05,works:uc<=1&&ut<=1&&(ok||c<=.05)}
+}
+function failCount(s,sized){return Object.keys(DATA.T[s].forces).filter(k=>!memberCheck(s,sized,k).works).length}
+
+
+
+
+
+
+
+
+
+
+
+
+
+const padPressure=(width,load)=>R2.N[load]/width**2+7.2
 function setExtra(n,s){
  let box=$('decision');
+ if(n===2){
+  box.innerHTML='<div class="picks"><label>Pressure model <select id="vary"><option value="high">Rigid base</option><option value="shell">SAP2000 shell</option></select></label></div><output id="response" for="vary"></output><small id="basis"></small>';
+  const updateMat=()=>{
+   const shell=$('vary').value==='shell',f=DATA.F[s?2:0]
+   $('response').textContent=(shell?f.max[2]:f.high).toFixed(2)+' kPa peak'
+   $('basis').textContent=shell?'SAP2000 shell on assumed soil springs. Mesh spacing '+(s?'100':'200')+' mm.':'The rigid calculation adds the effects of both moments to an average pressure of '+(160/(s?5.6:3.84)+9.6).toFixed(2)+' kPa.'
+  }
+  $('vary').oninput=updateMat;updateMat();return
+ }
  box.innerHTML=[
- '<label>Square pad · W310×39 <select id="vary"><option value="1">1.00 m square</option><option value="1.10" selected>1.10 m square</option></select></label>',
- '<label>Member · ULS 6.10 kN/m <select id="vary">'+Object.keys(DATA.T[s].forces).map(k=>'<option '+(k==='U3C'?'selected':'')+' value="'+k+'">'+(k.endsWith('C')?k.slice(0,2)+'–'+k[0]+(+k[1]+1):k)+'</option>').join('')+'</select></label>',
- '<label for="vary">Simulated drawing delay <span id="days"></span></label><input id="vary" type="range" min="0" max="5" step="1" value="3">'
+ '<div class="picks"><label>Square pad <select id="vary"><option value="1">1.00 m square</option><option value="1.10" selected>1.10 m square</option></select></label><label>Service load <select id="other"><option value="0">Gravity only</option><option value="1">Gravity + 1.0 kN on the guard</option><option value="2" selected>Gravity + 0.75 kN/m on the guard</option></select></label></div>',
+ '<div class="picks"><label>Member <select id="vary">'+Object.keys(DATA.T[s].forces).map(k=>'<option '+(k===(s?'D0':'V0')?'selected':'')+' value="'+k+'">'+memberName(k)+'</option>').join('')+'</select></label><label>Web members <select id="other"><option value="0">Original angles</option><option value="1">Resized</option></select></label></div>',
+
  ][n]+'<output id="response" for="vary" aria-live="polite"></output><div id="plot"></div><small id="basis"></small>';
  function update(){
-  let k=$('vary').value,val=+k,ans='',note='';
-  if(!n){let avg=32.143/(val*val)+7.2,step=6*.30*(2.479+1.245)/val**3;
-   ans='Contact pressure '+(avg-step).toFixed(2)+' to '+(avg+step).toFixed(2)+' kPa';
-   note='The hand check uses SAP2000 reactions at joint 5. The vertical load is 32.143 kN before adding the pad’s own weight. I assumed 300 mm thick pads and 24 kN/m³ concrete. Horizontal reactions of 2.479 and 1.245 kN act 300 mm above the base.'}
-  else if(n===1){let z=DATA.T[s].forces[k],loc=k.endsWith('C')?'Chord':k[0]==='V'?'Vertical at station '+k[1]:'Diagonal in panel '+(Number(k[1])+1);
-   ans=(s?'Howe':'Pratt')+' · '+loc+' · '+(Math.abs(z)<.005?'0.00 kN':(z>0?'+':'−')+Math.abs(z).toFixed(2)+' kN '+(z>0?'tension':'compression'));
-   note='SAP2000 force from the selected layout. Stations 0–8 run left to right in the elevation. Panels start at 1.'}
-  else{let due=3+val,start=Math.max(4,due);$('days').textContent=val+' workday'+(val===1?'':'s');ans='Inspection on day '+(start+5)+(start===4?' · On schedule':' · '+(start-4)+' workday'+(start===5?'':'s')+' late');
-   note='Simulated schedule. Preparation ends on day 4. The template drawing arrives on day '+due+'. Count five more workdays after both the drawing and site preparation are ready.'}
-  $('response').textContent=ans;$('basis').textContent=note;plot(n,s,k)
+  let k=$('vary').value,o=n<2?+$('other').value:0,ans='',note='';
+  if(!n){const q=padPressure(+k,o);
+   ans=q.toFixed(2)+' kPa gross · '+(q>40?'Over':'Under')+' the assumed 40 kPa';
+   note='Post load '+R2.N[o].toFixed(2)+' kN. The 300 mm pad adds 7.20 kPa. This separate check assumes uniform contact pressure under the most heavily loaded post. The original linear-brace model is shown only for comparison in the workbook.'}
+  else if(n===1){const m=memberCheck(s,o,k);
+   ans=memberName(k)+' · '+(m.force<.05?'No force':m.force.toFixed(1)+' kN '+(m.comp?'compression':'tension')+' · '+(m.slender?'Too slender':Math.round(100*m.ratio)+'% of resistance'));
+   note=m.sec.replace(/x/g,'×')+'. At 6.10 kN/m without self-weight, the force is '+(Math.abs(m.f)<.005?'zero':(m.f>0?'+':'−')+Math.abs(m.f).toFixed(2)+' kN')+'. The result above is the worst case with self-weight and partial live load. '+(m.force<.05?'':m.comp?'Resistance is '+m.res.toFixed(1)+' kN at KL/r = '+m.kl+'. S16 stops at 200 for compression.':'Yield resistance is '+m.res.toFixed(0)+' kN.')}
+
+
+
+
+  $('response').textContent=ans;$('basis').textContent=note;plot(n,s,k,o)
  }
- $('vary').oninput=update;update()
+ $('vary').oninput=update;if($('other'))$('other').oninput=update;update()
 }
-function plot(n,s,k){
- const out=$('plot'),navy='#405677',blue='#104bda',soft='#c9d6e9',gray='#657892'
+function plot(n,s,k,o){
+ const out=$('plot'),navy='#405677',blue='#425563',soft='#c9d6e9',gray='#657892',red='#bd3624'
  let art='',height=95,caption=''
- const txt=(x,y,t,anchor='start',color=navy)=>'<text x="'+x+'" y="'+y+'" font-size="12" font-family="Arial,sans-serif" text-anchor="'+anchor+'" fill="'+color+'">'+t+'</text>'
+ const txt=(x,y,t,anchor='start',color=navy,size=12)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" font-family="Arial,sans-serif" text-anchor="'+anchor+'" fill="'+color+'">'+t+'</text>'
  const line=(x,y,a,b,c=gray,w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" stroke-width="'+w+'"/>'
  const bar=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="2"/>'
  if(!n){
-  height=81;caption='Square pad peak pressure compared with the assumed target.'
+  height=81;caption='Pad pressure compared with the assumed 40 kPa target.'
   for(const [j,width] of [1,1.1].entries()){
-   let q=32.143/(width**2)+7.2+6*.30*(2.479+1.245)/(width**3),y=14+26*j,on=Number(k)===width,c=on?blue:gray
-   art+=txt(0,y+5,width.toFixed(2)+' m','start',c)+bar(62,y-4,224,8,'#dee6f0')+bar(62,y-4,224*q/50,8,on?blue:'#93a7c5')+txt(358,y+5,q.toFixed(2)+' kPa','end',c)
+   let q=padPressure(width,o),y=14+26*j,on=Number(k)===width,c=q>40?red:on?blue:gray
+   art+=txt(0,y+5,width.toFixed(2)+' m','start',c)+bar(62,y-4,224,8,'#dee6f0')+bar(62,y-4,224*q/50,8,on?(q>40?red:blue):'#93a7c5')+txt(358,y+5,q.toFixed(2)+' kPa','end',c)
   }
   let x=62+224*40/50
   art+=line(x,2,x,56,navy,1.4)+txt(x,72,'40 kPa assumption','middle')
  }else if(n===1){
-  height=84;let active='',label=''
+  height=84;let bad=[]
   function member(x,y,a,b,id){
-   if(k===id){active=line(x,y,a,b,blue,4.2);label=k.endsWith('C')?k.slice(0,2)+'–'+k[0]+(+k[1]+1):id}
-   else art+=line(x,y,a,b,'#8c9eb9',1.6)
+   const fail=!memberCheck(s,o,id).works;if(fail)bad.push(memberName(id))
+   art+=(k===id?line(x,y,a,b,'#a9c3f5',9):'')+line(x,y,a,b,fail?red:k===id?blue:'#8c9eb9',fail?2.6:k===id?3.4:1.6)
   }
   for(let i=0;i<=8;i++){
    let x=12+42*i;member(x,9,x,51,'V'+i)
@@ -1240,20 +1398,34 @@ function plot(n,s,k){
    let forward=(i<4)!==!!s
    member(x,forward?9:51,x+42,forward?51:9,'D'+i)
   }
-  art+=active
   for(let i=0;i<=8;i++)art+=txt(12+42*i,72,''+i,'middle')
-  caption=(s?'Howe':'Pratt')+' truss. Selected member '+label+' in blue.'
-  $('response').textContent=$('response').textContent.replace(' · ', ' · '+label+' · ')
+  caption=(s?'Howe':'Pratt')+' truss. '+(bad.length?'Members that do not work: '+bad.join(', '):'Every member passes this check')+'. Selected member '+memberName(k)+'.'
  }else{
-  height=149;caption='Simulated workdays for the template drawing, site preparation, procurement, receipt, layout and inspection.'
-  let t=3+Number(k),o=Math.max(4,t)
-  let seq=[['Drawing',0,t],['Site prep',0,4],['Procure',o,2],['Receive',o+2,1],['Layout',o+3,1],['Inspection',o+4,1]]
-  for(let i=0;i<=13;i++){art+=line(98+i*20,22,98+i*20,143,soft);if(i<13)art+=txt(108+i*20,14,''+(i+1),'middle')}
-  seq.forEach(([label,start,len],i)=>{let y=i*20+26;art+=txt(0,y+10,label)+bar(99+20*start,y,20*len-2,11,i===1?'#8195b4':blue)})
-  art+=line(278,21,278,143,'#b45425',1.8)
+
+
+
+
+
+
  }
- out.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 '+height+'" role="img" aria-label="'+caption+'">'+art+'</svg>'+(n===2?'<small>Simulated workdays · Orange line marks the original day 9 inspection.</small>':'')
+ out.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 '+height+'" role="img" aria-label="'+caption+'">'+art+'</svg>'+(n===1?'<small>Red members do not work with the selected sections.</small>':'')
 }
+// Retaining wall: Rankine pressure on the full 2.70 m height, per metre of wall.
+function soilWall(phi,q){
+ const K=Math.tan(Math.PI/4-phi*Math.PI/360)**2,H=2.7,h=2.4,g=18,B=1.8,N=67.68,W=75.888
+ const soil=K*g*H*H/2,top=K*q*H,F=soil+top,Mo=soil*H/3+top*H/2,x=(W-Mo)/N,e=B/2-x
+ const full=Math.abs(e)<=B/6,toe=full?N/B*(1+6*e/B):2*N/(3*x),heel=full?N/B*(1-6*e/B):0
+ return {K,F,toe,heel,base:K*(g*h+q),M:K*(g*h**3/6+q*h*h/2),slide:.5*N/F,over:W/Mo,full,len:full?B:3*x}
+}
+function soilUpdate(){
+ const phi=+$('phi').value,q=+$('sur').value,r=soilWall(phi,q),low=(x,t)=>x<t?' class="low"':''
+ $('phiOut').textContent=phi+'°'
+ $('soilRows').innerHTML=[['Push on the full height',r.F.toFixed(1)+' kN'],['Bending at the base of the stem',r.M.toFixed(1)+' kN·m'],['Peak pressure',Math.max(r.toe,r.heel).toFixed(1)+' kPa at the '+(r.toe>r.heel?'toe':'heel')],['Sliding ratio',r.slide.toFixed(2),low(r.slide,1.5)],['Overturning ratio',r.over.toFixed(2),low(r.over,2)]].map(([a,b,c=''])=>'<tr><td>'+a+'</td><td'+c+'>'+b+'</td></tr>').join('')
+ const X=t=>40+t*258,Y=p=>16+p*.9,x1=r.len/1.8
+ $('soilPlot').innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 374 '+(26+Math.max(r.toe,r.heel)*.9).toFixed(0)+'" role="img" aria-label="Base pressure from '+r.heel.toFixed(1)+' kPa at the heel to '+r.toe.toFixed(1)+' kPa at the toe"><path fill="#dbe7fb" d="M'+X(1)+' 16V'+Y(r.toe)+'L'+X(1-x1)+' '+Y(r.heel)+'V16Z"/><path fill="none" stroke="#425563" stroke-width="2" d="M'+X(1-x1)+' '+Y(r.heel)+'L'+X(1)+' '+Y(r.toe)+'"/><path stroke="#172836" stroke-width="3" d="M40 16H298"/><g font-family="Arial,sans-serif" font-size="12" fill="#405677"><text x="40" y="10">Heel</text><text x="298" y="10" text-anchor="end">Toe</text><text x="34" y="'+(Y(r.heel)+4)+'" text-anchor="end">'+r.heel.toFixed(1)+'</text><text x="304" y="'+(Y(r.toe)+4)+'">'+r.toe.toFixed(1)+' kPa</text></g></svg>'
+ $('soilNote').textContent='Unfactored ratios. The study uses 1.5 for sliding and 2.0 for overturning as examples only. '+(r.full?'The model assumes full contact.':'Partial contact. The heel has lifted in this model.')
+}
+$('phi').oninput=$('sur').oninput=soilUpdate;soilUpdate()
 const menu=$('navlinks')
 function activeLink(){
  const links=[...menu.querySelectorAll('a')];let el
@@ -1293,23 +1465,23 @@ cameraButtons.forEach(b=>b.onclick=()=>{
 $('turn').onclick=()=>{az+=Math.PI/6;cameraMode('');draw()}
 const pageNotes=[
  ['S-102   /   Original W310×39','The 6 m girder',[
- 'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. The three interior joists each transfer about 12.25 kN to it, with another 10 kN from the equipment at midspan.',
- 'Including the beam’s own weight, the service moment is 53.47 kN·m at midspan by both equilibrium and SAP2000.',
- 'This service-load check leaves girder strength, lateral stability and connections open. I assumed a W310×39 section and 350W grade. The SAP2000 model gives 11.10 mm of vertical displacement.'],
- 'Footing example at B/1','The platform column pad is separate from the equipment mat. Changing the pad width from 1.00 to 1.10 m adds 0.063 m³ of concrete per pad at the assumed thickness. Pressure depends on how the braces and lateral loads are modelled.','S-102 · page 2',2],
+ 'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. Each interior joist carries a 1.5 m strip of floor and passes 12.25 kN to it. The equipment adds 10 kN at midspan. With the beam’s own weight, the moment is 53.47 kN·m.',
+ 'The girder deflects 11.10 mm at midspan. Bending accounts for 10.716 mm and shear adds about 0.387 mm. The total uses the unrounded values.',
+ 'The strength check depends on how the top flange is held in place. The demand-to-resistance ratio ranges from 0.42 to 1.32 across the restraint cases on page 3. The joist connection still needs checking.'],
+ 'How much does pad width change the pressure?','With gravity alone, the 1.00 m square pad carries 39.34 kPa. Adding 0.75 kN/m along the guard raises it to 42.40 kPa. Under that same load, the 1.10 m pad carries 36.29 kPa and uses 0.063 m³ more concrete.','S-102 · page 2',2],
  ['S-301   /   Pratt truss','Force in the top chord',[
- 'I assumed 2.0 kN/m dead load and 2.4 kN/m live load on one truss. I checked seven members by hand. For U3–U4, I took moments about joint L4 and divided by the 3 m truss depth.',
- 'The top chord carries 146.40 kN in compression. My hand check takes tension as positive. The reference plot uses the opposite sign convention.',
- 'This check uses 6.10 kN/m along the truss. The moving boxes above are a separate example.'],
- 'Member forces','Choose a member to see its force in the selected layout. Positive means tension. Negative means compression. This comparison leaves out member self-weight.','S-301 · page 3',3],
+ 'The trusses are 2.0 m apart, so each takes 1.0 m of floor and half the conveyor. I assumed 2.0 kN/m dead load and 2.4 kN/m live load. For U3–U4, I took moments about joint L4 and divided by the 3 m depth.',
+ 'Before truss self-weight, each support takes 73.20 kN and the Pratt top chord U3–U4 carries 146.40 kN in compression. The hand check uses a negative sign for compression. Robot uses a positive sign.',
+ 'Including factored steel self-weight raises each support reaction to 81.28 kN and U3–U4 compression to 162.3 kN for the original Pratt. The member selector also checks partial live loading.'],
+ 'What changes with larger webs?','The revised trial sections bring the Pratt to 1,381 kg per truss and the Howe to 1,484 kg. The plots compare individual members. Wind, snow, vibration and connections are outside the study.','S-301 · page 1',1],
  ['E-101   /   Mat comparison','Concrete and formwork',[
  'Both mats are 400 mm thick. I compared the concrete volumes before waste. The larger one takes 2.240 m³ instead of 1.536 m³, an increase of 0.704 m³.',
  'The four sides need another 0.64 m² of formwork. They follow the perimeter, so the percentage change is different.',
- 'I assumed both mat dimensions, four vertical loads, a concrete unit weight of 24 kN/m³ and a 60 kPa comparison limit. The limit is illustrative. The map shows cell averages. The results above give peak pressures.'],
- 'Waiting for the anchor drawing','In this simulation, I’d check the supplier’s lead time and wait for drawing approval before ordering. Try a one-day delay first. Site preparation still takes through day 4.','E-101 · page 1',1]
+ 'The SAP2000 mat sits on springs of 25,000 kN/m³. I assumed that value. It controls how much the mat settles, so I do not quote a settlement. The 60 kPa limit is also assumed. The map shows cell averages and the results above give peaks.'],
+ 'Peak pressure under the mat','The rigid calculation assumes a flat base. The shell model lets the concrete bend. On the 2.80 m mat, refining the mesh from 200 to 100 mm changes the shell peak from 48.29 to 48.41 kPa. The rigid calculation gives 48.58 kPa.','E-101 · page 1',1]
 ];
 const media=[
- [['SAP2000','P1-W39-Gravity03-full.png','Original W310×39 platform in SAP2000. The three interior joists span between the two long girders.'],['S-101','framing-plan.png','Original W310×39 framing plan. B1 marks both 6 m girders. Dimensions are in millimetres.'],['Hand check','girder.svg','Original W310×39. The midspan moment is 53.47 kN·m under the service loads.']],
+ [['SAP2000','P1-W39-Gravity03-full.png','Original W310×39 platform in SAP2000. The three interior joists span between the two long girders.'],['S-101','framing-plan.png','S-101 revision 4. B1 marks both 6 m girders. Dimensions are in millimetres.'],['Hand check','girder.svg','Original W310×39. The midspan moment is 53.47 kN·m under the service loads.']],
  [['Robot','robot-forces.png','Pratt truss under 6.10 kN/m. The highlighted 146.40 kN is compression in this Robot export.'],['SAP2000','P2-elevation.jpg','Pratt model in SAP2000 with eight 3 m panels.','572 320 1165 302'],['Diagonals','trusses.svg','Under gravity, the first diagonal changes from tension in the Pratt to compression in the Howe.']],
  [['SAP2000','E3-plate.jpg','SAP2000 model of the 2.80 m × 2.00 m mat with a 100 mm grid.','433 236 703 496'],['Plan & section','mat.svg','Larger mat with four equipment loads. The section shows the two front loads.']]
 ];
@@ -1328,7 +1500,7 @@ function showReference(n,v){
  const group=media[n].slice()
  if(n===0&&alt===0){
   group.push(['Steel only',...group[0].slice(1)])
-  group[0]=['SAP2000','P1-W39-SAP2000-footings.png','SAP2000 view of the steel platform with four pinned bases. The B/1 pad is repeated at the other corners for illustration.']
+  group[0]=['SAP2000','P1-W39-SAP2000-footings.png','SAP2000 view of the steel platform. The pads are drawn for illustration. The steel model ends at four pinned bases.']
  }
  const  [name,file,description,windowBox]=group[v], isPhoto=!!windowBox;
  ;['firstImage','secondImage','thirdImage','steelImage'].forEach((id,j)=>{let b=$(id);b.hidden=!group[j];if(!group[j])return;b.textContent=group[j][0];b.setAttribute('aria-pressed',j===v)})
@@ -1350,26 +1522,26 @@ function showNotes(n){
  $('nextLabel').textContent='Next project'
  $('miniTitle').textContent=heading;$('miniNote').textContent=hint;$('padCase').hidden=$('padScope').hidden=n!==0
  $('openSheet').href=studies[n].pdf+'.pdf#page='+pg;$('openSheet').textContent='View '+sheet+' ↗'
- const detailPage=[3,2,3][n]
+ const detailPage=[4,2,2][n]
  $('openDetail').href=studies[n].pdf+'.pdf#page='+detailPage
- $('openDetail').textContent=['Footing check','Truss comparison','Schedule'][n]+' · page '+detailPage+' ↗'
+ $('openDetail').textContent=['Footing check','Member checks','Pressure comparison'][n]+' · page '+detailPage+' ↗'
  $('firstImage').onclick=()=>showReference(n,0);$('secondImage').onclick=()=>showReference(n,1);$('thirdImage').onclick=()=>showReference(n,2);$('steelImage').onclick=()=>showReference(n,3);showReference(n,0)
 }
 function credit(n){
  $('ownerLine').textContent=[
  'I modelled the frame in Revit and revised S-101 and S-201. I tracked 15 issues through the first revision, with 13 recorded as closed and two still open. The service check compares the girder moment from equilibrium with SAP2000. After I corrected the brace sections, the steel mass from Revit differed from my Excel takeoff by 29.5 kg (2.3%) across 19 members.',
  'I drew the Pratt truss in AutoCAD and checked seven member forces by hand. My Excel takeoff covered 33 members and came to about 1,318 kg per truss before connections. The moving load and Howe comparison are separate examples.',
- 'I compared two mat layouts and calculated the extra concrete before waste. In a schedule simulation, a three-day drawing delay used one day of float and moved inspection from day 9 to day 11.'
+ 'I compared two mat layouts and calculated the extra concrete before waste.'
  ][n]
- $('panelLabel').textContent=['Girder · '+studies[0].labels[alt],isBelt()?'Moving load simulation':'Pratt and Howe · uniform load','Selected mat size'][n]
+ $('panelLabel').textContent=['Girder · '+studies[0].labels[alt],isBelt()?'Moving load simulation':'Pratt and Howe · member checks','Selected mat size'][n]
  $('plan').disabled=n===1&&plane
  $('plan').title=n===1&&plane?'Switch to 3D conveyor for plan view':'View from above'
 }
 
 const rwViews=[
  ['RW-Model.jpg','SAP2000 shell mesh for a 3 m wall segment. The stem is 2.40 m high and the footing is 1.80 m wide. Support symbols are hidden.'],
- ['RW-TRI-Ux.jpg','Triangular pressure alone. Maximum horizontal movement at the crest is 3.654 mm. Exaggerated shape, individual scale in mm (10⁻³ m). Gravity excluded.'],
- ['RW-UNIFORM-Ux.jpg','Uniform pressure alone. Maximum horizontal movement at the crest is 5.310 mm. Exaggerated shape, individual scale in mm (10⁻³ m). Gravity excluded.']
+ ['RW-TRI-Ux.jpg','Triangular pressure alone. The top moves 3.7 mm. Exaggerated shape, individual scale in mm (10⁻³ m). Gravity excluded.'],
+ ['RW-UNIFORM-Ux.jpg','Uniform pressure alone. The top moves 5.3 mm. Exaggerated shape, individual scale in mm (10⁻³ m). Gravity excluded.']
 ]
 function rwView(i){
  const [file,caption]=rwViews[i]

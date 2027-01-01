@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-E/u2DsdjGSIHcD/NM5WuAKansIG3y/NEZzGxiwZipdk='; script-src 'sha256-AxPnsq5TES5SGFFyVQKI5vrbrjQTKByB3T2qnf8Zotk='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-0Nm2BxLDQ29gu5Vi1yP552Qk2DQnMMilS5gkBvpeRPk='; script-src 'sha256-kDIAX4lq+gucFBKEqA742BcgTyb0rxEcR1u0WdHkbsc='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
@@ -30,7 +30,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-E/u2DsdjGSIHcD/NM5WuAKansIG3y/NEZzGxiwZipdk='; script-src 'sha256-AxPnsq5TES5SGFFyVQKI5vrbrjQTKByB3T2qnf8Zotk='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-0Nm2BxLDQ29gu5Vi1yP552Qk2DQnMMilS5gkBvpeRPk='; script-src 'sha256-kDIAX4lq+gucFBKEqA742BcgTyb0rxEcR1u0WdHkbsc='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
@@ -55,7 +55,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-dKv6SObSi2Y7SKmHCElCsFTxntud2FLUJQkr5o7dNZ4='; script-src 'sha256-KtqqooQ6y9EMICJvq6L2ENF48gvymebLN2U/naB7NYg='; connect-src 'none'"
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; style-src 'sha256-dKv6SObSi2Y7SKmHCElCsFTxntud2FLUJQkr5o7dNZ4='; script-src 'sha256-bG07XOPRrVCR9nuWuEiekSv9EWltvRmbkhwjWMwBFFo='; connect-src 'none'"
         },
         {
           "key": "Referrer-Policy",
@@ -79,7 +79,47 @@
   "redirects": [
     {
       "source": "/assets/pdf/Abbas_Saleh_Resume.pdf",
-      "destination": "/#experience",
+      "destination": "/Abbas-Saleh-Resume.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/AS-P1-RPT-001_R1_Technical-Brief.pdf",
+      "destination": "/01-Platform.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/AS-P1_Calculations_CAL-001-004_MTO-001_R1.pdf",
+      "destination": "/01-Platform.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/AS-P1_Drawings_S-101_S-201_R3_S-301_R0.pdf",
+      "destination": "/01-Platform.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/AS-P2_Calculations_CAL-001_MTO-001.pdf",
+      "destination": "/02-Gallery.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/AS-P2_Drawing_S-301.pdf",
+      "destination": "/02-Gallery.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/Abbas_Saleh_Portfolio.pdf",
+      "destination": "/#drawings",
+      "permanent": false
+    },
+    {
+      "source": "/assets/pdf/Abbas_Saleh_Portfolio_Summary.pdf",
+      "destination": "/#drawings",
+      "permanent": false
+    },
+    {
+      "source": "/platform.html",
+      "destination": "/?study=1#projects",
       "permanent": false
     }
   ]
