@@ -982,16 +982,17 @@ footer#contact h2:before{content:"+";color:#ff8774;margin-right:.28em}
 <li>I coordinated responses to City comments. After calls, I let the owner know what had changed and which decisions needed his input.</li>
 </ul></article>
 <article><h3>Construction Site Placement</h3><p class="meta">Zee Design &amp; Build Inc. <span>Apr – Jun 2026</span></p><p>I worked on a two-storey medical office in Hamilton. I measured an exterior wall, estimated quantities for two types of framing lumber and brought the lumber and tools to site. I cut and nailed the framing for the siding, tied rebar before a pour, spread gravel with a Bobcat and compacted the granular base.</p></article></div></section>
-<section id="involvement" class="jobs wrap" aria-labelledby="involvement-title"><h2 id="involvement-title">Student involvement</h2><div><article><h3>TMU Steel Bridge | Revival Lead &amp; Prospective President (Recognition&nbsp;Pending)</h3><p class="meta">Toronto Metropolitan University <span>Dec 2026 – Present</span></p><p>I’m leading a small team of civil engineering students to re-establish TMU’s Steel Bridge team, with the goal of competing nationally in 2028. I’ve researched competition requirements and costs to develop our initial proposal and budget. I’ve also met with the engineering society president and connected with national competition organizers, who offered guidance and an introduction to an established team.</p></article>
+<section id="involvement" class="jobs wrap" aria-labelledby="involvement-title"><h2 id="involvement-title">Student involvement</h2><div><article><h3>TMU Steel Bridge | Revival Lead &amp; Prospective President (Recognition&nbsp;Pending)</h3><p class="meta">Toronto Metropolitan University <span>Dec 2026 – Present</span></p><p>I’m working with another civil engineering student to restart TMU’s Steel Bridge team. Our goal is to compete nationally in 2028. I’ve researched competition requirements and costs to develop our initial proposal and budget. I’ve also met with the engineering society president and connected with national competition organizers, who offered guidance and an introduction to an established team.</p></article>
 <article><h3>Civil Committee Member</h3><p class="meta">Metropolitan Undergraduate Engineering Society <span>Dec 2026 – Present</span></p><ul>
 <li>I advocate for wider student access to SAP2000 and remote computing.</li>
 <li>I’m looking into the barriers students face when trying to use structural analysis software outside the lab.</li>
 </ul></article></div></section>
 <section id="education" class="about wrap"><h2>Education</h2><div><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p><p class="muted">Coursework includes Strength of Materials II, Fluid Mechanics, Surveying and Materials Science.</p></div></section>
 <section id="skills" class="skills wrap"><h2>Skills</h2><div><dl class="skill-items">
-<div><dt>Structural analysis</dt><dd><strong>SAP2000</strong>Steel framing, truss forces and concrete models on assumed soil springs</dd></div>
+<div><dt>Structural analysis</dt><dd><strong>SAP2000 · STAAD.Pro</strong>Steel frames, truss forces and concrete models in SAP2000. Simply supported beam analysis in STAAD.Pro.</dd></div>
+<div><dt>Beam study</dt><dd><strong>3 m W150×22 · STAAD.Pro</strong>On a separate practice beam, I doubled the uniform load from 8 to 16 kN/m. The reaction at each support rose from 12 to 24 kN and the midspan moment from 9 to 18 kN·m.</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
-<div><dt>Calculations &amp; quantities</dt><dd><strong>Microsoft Excel</strong>Steel takeoffs, concrete volumes and comparisons with drawing schedules</dd></div>
+<div><dt>Calculations &amp; quantities</dt><dd><strong>Microsoft Excel</strong>Steel takeoffs, girder mass and deflection comparisons, and concrete volumes</dd></div>
 <div><dt>Project coordination</dt><dd>Consultant follow-up, drawing revisions, meeting notes and outstanding decisions</dd></div>
 </dl><p class="more"><strong>Certifications and training</strong>Ontario Class G driver’s licence<br>Working at Heights · WHMIS for Workers · Worker Health and Safety Awareness in 4 Steps</p></div></section>
 <section class="wrap jobs" id="resume" aria-labelledby="cv-title"><h2 id="cv-title">Résumé</h2><div class="cvlist"><a href="Abbas-Saleh-Resume.pdf" target="_blank" rel="noopener"><span><strong>Abbas Saleh · Civil Engineering</strong><small>Experience, structural projects and student involvement · One page</small></span><span class="cvlabel">PDF ↗</span></a></div></section></main>
@@ -1491,7 +1492,7 @@ $('turn').onclick=()=>{az+=Math.PI/6;cameraMode('');draw()}
 const pageNotes=[
  ['S-102   /   Original W310×39','The 6 m girder',[
  'I followed one of the long beams from the model to the framing plan. It’s marked B1 on S-101. Each interior joist carries a 1.5 m strip of floor and passes 12.25 kN to it. The equipment adds 10 kN at midspan. With the beam’s own weight, the moment is 53.47 kN·m.',
- 'The girder deflects 11.10 mm at midspan. Bending accounts for 10.716 mm and shear adds about 0.387 mm. The total uses the unrounded values.',
+ 'The W310×39 model gives 11.10 mm at midspan including shear. In a separate SAP2000 and Excel comparison, the W310×33 pair weighed 396 kg versus 468 kg. The worksheet deflections were 13.95 mm versus 10.71 mm, about 30% higher for the lighter section. This comparison does not establish strength or stability.',
  'The strength check depends on how the top flange is held in place. The demand-to-resistance ratio ranges from 0.42 to 1.32 across the restraint cases on page 3. The joist connection still needs checking.'],
  'How much does pad width change the pressure?','With gravity alone, the 1.00 m square pad carries 39.34 kPa. Adding 0.75 kN/m along the guard raises it to 42.40 kPa. Under that same load, the 1.10 m pad carries 36.29 kPa and uses 0.063 m³ more concrete.','S-102 · page 2',2],
  ['S-301   /   Pratt truss','Force in the top chord',[
@@ -1554,7 +1555,7 @@ function showNotes(n){
 }
 function credit(n){
  $('ownerLine').textContent=[
- 'I modelled the frame in Revit and revised S-101 and S-201. I tracked 15 issues through the first revision, with 13 recorded as closed and two still open. The service check compares the girder moment from equilibrium with SAP2000. After I corrected the brace sections, the steel mass from Revit differed from my Excel takeoff by 29.5 kg (2.3%) across 19 members.',
+ 'I modelled the frame in Revit, corrected brace sections and revised S-101 and S-201. I tracked 15 issues through the first revision, with 13 closed and two open. My Excel takeoff differed from Revit by 29.5 kg (2.3%) across 19 members.',
  'I drew the Pratt truss in AutoCAD and checked seven member forces by hand. My Excel takeoff covered 33 members and came to about 1,318 kg per truss before connections. The moving load and Howe comparison are separate examples.',
  'I compared two mat layouts and calculated the extra concrete before waste.'
  ][n]
