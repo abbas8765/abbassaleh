@@ -859,6 +859,31 @@ footer#contact h2:before{content:"+";color:#ff8774;margin-right:.28em}
 @media(min-width:781px) and (max-width:870px){
  .hero .actions .link{display:none}
 }
+
+#about.hero{scroll-margin-top:160px}
+.hero .intro .bio{max-width:57ch}
+.hero .intro .bio p{margin:0;color:#f2f6f8;font-size:clamp(17px,1.22vw,20px);line-height:1.54;font-weight:400;letter-spacing:-.01em;text-wrap:pretty}
+.hero .intro .bio p+p{margin-top:.82em}
+.hero .intro .field{margin-bottom:12px}
+.hero .intro .actions{margin-top:26px}
+#education .muted:first-child{margin-top:0;font-size:clamp(18px,1.45vw,22px);line-height:1.4;color:var(--ink)}
+#education .muted+.muted{margin-top:10px;max-width:58ch;font-size:16px}
+@media(min-width:781px){
+ .hero .intro{padding-top:clamp(26px,2.5vw,50px);padding-bottom:clamp(42px,3.7vw,76px)}
+ .hero h1{font-size:clamp(48px,5.4vw,90px);margin-bottom:18px}
+ .hero .location{margin-top:21px}
+}
+@media(min-width:781px) and (max-width:1080px){
+ .hero{grid-template-columns:54% 46%}
+ .hero .intro .bio p{font-size:16.5px;line-height:1.48}
+ .hero .frame{object-position:71% center}
+}
+@media(max-width:780px){
+ .hero .intro .bio{max-width:62ch}
+ .hero .intro .bio p{font-size:clamp(16px,3.9vw,18px);line-height:1.52}
+ .hero .intro .actions{margin-top:21px}
+ .hero .intro .location{margin-top:16px}
+}
 </style></head><body id="top">
 <svg width="0" height="0" aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg"><defs><filter id="steel-tone" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="-.14 -.09 1.14 0 .012   .64 .16 .17 0 .014   .84 .06 .12 0 .018   -7 -1 0 1 7"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.14 0.55 0.86 1"/></feComponentTransfer></filter>
 <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
@@ -874,13 +899,14 @@ footer#contact h2:before{content:"+";color:#ff8774;margin-right:.28em}
 <a href="#projects" class="skip">Skip to projects</a>
 <header class="nav">
 <a class="mono" href="#top" aria-label="Abbas Saleh home"><svg aria-hidden="true"><use href="#mark"/></svg></a>
-<nav id="navlinks" aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Get in touch <svg aria-hidden="true"><use href="#up"/></svg></a></nav>
+<nav id="navlinks" aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Get in touch <svg aria-hidden="true"><use href="#up"/></svg></a></nav>
 </header>
 <main>
-<section class="hero">
+<section class="hero" id="about" aria-labelledby="ownerName">
 <div class="intro">
-<p class="field">Civil Engineering Student / Structural Engineering</p>
-<h1>Abbas Saleh</h1>
+<p class="field">About me</p>
+<h1 id="ownerName">Abbas Saleh</h1>
+<div class="bio"><p>I’m a civil engineering student at Toronto Metropolitan University with a passion for structural design and construction. Growing up, I was fascinated by the buildings and infrastructure that shape our communities.</p><p>That curiosity has grown into an interest in the future of construction, particularly modular building systems and prefabrication. I hope to contribute to a generation of engineers finding smarter, more efficient and sustainable ways to build the places we call home.</p></div>
 <div class="actions"><a class="btn" href="#projects">View projects <svg><use href="#down"/></svg></a><a class="cvjump" href="Abbas-Saleh-Resume.pdf" target="_blank" rel="noopener">Résumé <svg aria-hidden="true"><use href="#down"/></svg></a><a class="link" target="_blank" rel="noopener" href="https://www.linkedin.com/in/abbas-saleh-0a9540368/">LinkedIn <svg><use href="#up"/></svg></a></div>
 
 <div class="location"><svg aria-hidden="true"><use href="#pin"/></svg>Mississauga, Ontario</div>
@@ -961,7 +987,7 @@ footer#contact h2:before{content:"+";color:#ff8774;margin-right:.28em}
 <li>I advocate for wider student access to SAP2000 and remote computing.</li>
 <li>I’m looking into the barriers students face when trying to use structural analysis software outside the lab.</li>
 </ul></article></div></section>
-<section id="about" class="about wrap"><h2>About me</h2><div><p>I’m a civil engineering student at Toronto Metropolitan University with a passion for structural design and construction. Growing up, I was fascinated by the buildings and infrastructure that shape our communities. That curiosity has grown into an interest in the future of construction, particularly modular building systems and prefabrication. I hope to contribute to a generation of engineers finding smarter, more efficient and sustainable ways to build the places we call home.</p><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p><p class="muted">Coursework includes Strength of Materials II, Fluid Mechanics, Surveying and Materials Science.</p></div></section>
+<section id="education" class="about wrap"><h2>Education</h2><div><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p><p class="muted">Coursework includes Strength of Materials II, Fluid Mechanics, Surveying and Materials Science.</p></div></section>
 <section id="skills" class="skills wrap"><h2>Skills</h2><div><dl class="skill-items">
 <div><dt>Structural analysis</dt><dd><strong>SAP2000</strong>Steel framing, truss forces and concrete models on assumed soil springs</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
