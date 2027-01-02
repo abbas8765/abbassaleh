@@ -889,6 +889,20 @@ header.nav .mono img{width:148px;height:auto;display:block}
 @media(max-width:970px){header.nav .mono img{width:122px}}
 @media(max-width:780px){header.nav .mono img{width:104px}}
 @media(max-width:620px){header.nav .mono img{width:114px}#navlinks a:last-child{top:14px}}
+
+#projects .compare{grid-column:1/-1;display:none;grid-template-columns:minmax(0,1.25fr) repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,54px);align-items:center;padding:clamp(30px,3.7vw,60px) 0;border-bottom:1px solid var(--rule)}
+#projects:has(#tab-1[aria-selected=true]) .comp1,#projects:has(#tab-2[aria-selected=true]) .comp2,#projects:has(#tab-3[aria-selected=true]) .comp3,#projects #wall .comp4{display:grid}
+#projects .compare small{font:600 13px/1.3 var(--text);color:var(--blue);letter-spacing:.08em;text-transform:uppercase}
+#projects .compare h3{font:650 clamp(22px,2.15vw,34px)/1.1 var(--text);color:var(--ink);letter-spacing:-.025em;margin:10px 0 14px}
+#projects .compare p{font:16px/1.5 var(--text);color:var(--mute);margin:0;max-width:61ch}
+#projects .compare a{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:12px;color:var(--ink);text-decoration:none;min-width:0}
+#projects .compare img{display:block;width:100%;height:clamp(170px,15vw,255px);object-fit:contain;background:white}
+#projects .compare span{display:flex;justify-content:space-between;gap:5px;padding-top:10px;border-top:1px solid var(--rule);font:600 14px/1.35 var(--text)}
+#projects .compare span:after{content:'↗';color:var(--blue)}
+#projects .compare a:hover span,#projects .compare a:focus-visible span{border-color:var(--blue);color:var(--blue)}
+#projects .comp4{border-top:1px solid var(--rule);border-bottom:none;margin-top:28px;padding-bottom:0}
+@media(max-width:940px){#projects .compare{grid-template-columns:repeat(2,minmax(0,1fr))}#projects .compare>div{grid-column:1/-1}}
+@media(max-width:560px){#projects .compare{grid-template-columns:minmax(0,1fr);gap:24px}#projects .compare img{height:190px}#projects .comp2 img{height:auto}}
 </style></head><body id="top">
 <svg width="0" height="0" aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg"><defs><filter id="steel-tone" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="-.14 -.09 1.14 0 .012   .64 .16 .17 0 .014   .84 .06 .12 0 .018   -7 -1 0 1 7"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.14 0.55 0.86 1"/></feComponentTransfer></filter>
 <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
@@ -945,6 +959,9 @@ header.nav .mono img{width:148px;height:auto;display:block}
 <a id="pic" target="_blank" rel="noopener"><img id="shot" alt=""><svg id="modelPhoto" xmlns="http://www.w3.org/2000/svg" role="img" hidden><image id="rawScreen" width="1906" height="825"/></svg></a>
 <figcaption><span id="caption"></span><a id="raw" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></div>
 <div class="check"><div id="decision"></div><div class="why"><small id="padCase" hidden>Service loads · tension-only braces</small><h3 id="miniTitle"></h3><p id="miniNote"></p><p id="padScope" hidden>I have no soil data, so I picked 40 kPa as an illustrative target for gross bearing pressure. I have not checked wind, uplift, settlement, concrete strength or anchors.</p><a class="sourceLink" href="Study-Checks.xlsx" download>Calculation workbook ↓</a><a class="sourceLink" id="openDetail" target="_blank" rel="noopener"></a></div></div>
+<section class="compare comp1" aria-labelledby="comparison-1"><div><small>STAAD.Pro comparison</small><h3 id="comparison-1">9.19 kN·m at midspan</h3><p>For the 3 m W150×22 joist under service loads, the hand check, SAP2000 and STAAD.Pro agree on the midspan moment to two decimal places. Each support takes 12.25 kN by hand and in SAP2000, compared with 12.26 kN in STAAD.Pro. The views show the full platform.</p></div><a href="staad/platform.png" target="_blank" rel="noopener"><img alt="Isometric view of the steel platform with cross-braced bays" src="staad/platform.png" loading="lazy"><span>Platform framing</span></a><a href="staad/platform-moments.png" target="_blank" rel="noopener"><img alt="Bending moment diagrams on the platform framing under service loads" src="staad/platform-moments.png" loading="lazy"><span>Service moments · Case 101</span></a></section>
+<section class="compare comp2" aria-labelledby="comparison-2"><div><small>STAAD.Pro comparison</small><h3 id="comparison-2">146.40 kN in compression</h3><p>For one 24 m Pratt truss, a factored 6.10 kN/m load acts at the panel points. The hand check and STAAD.Pro agree on the force in top chord U3–U4. This case excludes self-weight and is separate from the moving loads above.</p></div><a href="staad/truss-loads.png" target="_blank" rel="noopener"><img alt="Downward forces applied at the panel points of the Pratt truss" src="staad/truss-loads.png" loading="lazy"><span>Panel loads · Case 2</span></a><a href="staad/truss-axial.png" target="_blank" rel="noopener"><img alt="Axial force diagram for the truss chords and web members" src="staad/truss-axial.png" loading="lazy"><span>Axial forces · Case 2</span></a></section>
+<section class="compare comp3" aria-labelledby="comparison-3"><div><small>STAAD.Pro comparison</small><h3 id="comparison-3">48.4 kPa peak pressure</h3><p>The 2.8 m × 2.0 m mat carries 160 kN of equipment plus its own weight. With the soil spring stiffness set to 25,000 kN/m³, the refined meshes in SAP2000 and STAAD.Pro give the same peak pressure to one decimal place. The rigid-base estimate is 48.6 kPa.</p></div><a href="staad/mat-base.png" target="_blank" rel="noopener"><img alt="Plan view of the initial rectangular equipment mat mesh" src="staad/mat-base.png" loading="lazy"><span>Original mesh</span></a><a href="staad/mat-fine.png" target="_blank" rel="noopener"><img alt="Plan view of the same mat with twice as many divisions along each edge" src="staad/mat-fine.png" loading="lazy"><span>Refined mesh</span></a></section>
 <div class="worknav"><button id="backStudy">↑ Back to model</button></div>
 <button class="next" id="nextStudy" data-next><span id="nextLabel">Next project</span><strong id="nextName" data-slot="next"></strong></button>
 </section></article><article id="wall" role="tabpanel" aria-labelledby="tab-4" hidden>
@@ -975,6 +992,7 @@ header.nav .mono img{width:148px;height:auto;display:block}
 <label for="sur">Load on top of the backfill<select id="sur"><option value="0">None</option><option value="5">5 kPa</option><option value="12">12 kPa</option></select></label></div>
 <div><table aria-label="Wall checks for the selected backfill" aria-live="polite"><thead><tr><th>Per metre of wall</th><th>Result</th></tr></thead><tbody id="soilRows"></tbody></table><div id="soilPlot"></div><p id="soilNote"></p></div></div>
 <div class="rwFoot"><p>I assumed every dimension, 18 kN/m³ backfill, 24 kN/m³ concrete, a base friction of 0.5 and soil springs of 25,000 kN/m³. There is no water behind the wall in these numbers. Drainage, bearing capacity, frost, earthquake and reinforcement are not designed.</p><a href="#experience">Experience ↓</a></div>
+<section class="compare comp4" aria-labelledby="comparison-4"><div><small>STAAD.Pro comparison</small><h3 id="comparison-4">Same force, more movement</h3><p>For the 3 m wall segment, each pressure profile applies 12 kN per metre of wall. Moving the resultant higher increases top displacement from 3.65 mm to 5.31 mm in both programs, rounded to two decimals. These lateral cases use assumed soil springs and exclude gravity.</p></div><a href="staad/wall-loads.png" target="_blank" rel="noopener"><img alt="Lateral loads increasing towards the foot of the wall stem" src="staad/wall-loads.png" loading="lazy"><span>Triangular pressure · Case 2</span></a><a href="staad/wall-displacement.png" target="_blank" rel="noopener"><img alt="Displaced shape of the wall and footing under triangular pressure" src="staad/wall-displacement.png" loading="lazy"><span>Displaced shape · Case 2</span></a></section>
 </article></section>
 <section class="files wrap" id="drawings">
 <h2>Drawings &amp; calculations</h2>
@@ -994,7 +1012,7 @@ header.nav .mono img{width:148px;height:auto;display:block}
 </ul></article></div></section>
 <section id="education" class="about wrap"><h2>Education</h2><div><p class="muted">Toronto Metropolitan University · BEng in Civil Engineering, expected April 2029</p><p class="muted">Coursework includes Strength of Materials II, Fluid Mechanics, Surveying and Materials Science.</p></div></section>
 <section id="skills" class="skills wrap"><h2>Skills</h2><div><dl class="skill-items">
-<div><dt>Structural analysis</dt><dd><strong>SAP2000 · STAAD.Pro</strong>Steel frames, truss forces and concrete models in SAP2000. Simply supported beam analysis in STAAD.Pro.</dd></div>
+<div><dt>Structural analysis</dt><dd><strong>SAP2000 · STAAD.Pro</strong>Steel frames, trusses and concrete models in SAP2000. STAAD.Pro comparisons of joist moments, chord forces, bearing pressures and wall movement.</dd></div>
 <div><dt>Drawings &amp; modelling</dt><dd><strong>AutoCAD · Revit</strong>Framing plans, sections, steel models and member schedules</dd></div>
 <div><dt>Calculations &amp; quantities</dt><dd><strong>Microsoft Excel</strong>Steel takeoffs, girder mass and deflection comparisons, and concrete volumes</dd></div>
 <div><dt>Project coordination</dt><dd>Consultant follow-up, drawing revisions, meeting notes and outstanding decisions</dd></div>
