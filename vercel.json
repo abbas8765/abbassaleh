@@ -74,6 +74,24 @@
           "value": "camera=(), microphone=(), geolocation=()"
         }
       ]
+    },
+    {
+      "source": "/Abbas-Saleh-Resume.pdf",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
+    },
+    {
+      "source": "/cv/:revision/Abbas-Saleh-Resume.pdf",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
     }
   ],
   "redirects": [
@@ -121,6 +139,12 @@
       "source": "/platform.html",
       "destination": "/?study=1#projects",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/cv/:revision/Abbas-Saleh-Resume.pdf",
+      "destination": "/Abbas-Saleh-Resume.pdf"
     }
   ]
 }
